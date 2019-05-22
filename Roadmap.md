@@ -20,8 +20,8 @@ In-browser emulation is the best way to accomplish these goals:
 Rust was chosen as the programming language because:
  * Rust is a systems programming language, giving the tools and performance necessary for emulation.
  * Rust is the best way to target WebAssembly. Rust considers WebAssembly [a primary platform](https://forge.rust-lang.org/platform-support.html), allowing Ruffle to run in the browser with high speed.
- * [https://insights.stackoverflow.com/survey/2019#most-loved-dreaded-and-wanted](Rust has a thriving community), which is key for attracting contributors.
- * Rust has a large focus on [https://blog.gds-gov.tech/appreciating-rust-memory-safety-438301fee097](memory safety), avoiding bugs and easing traditional concerns about the security of Flash content.
+ * [Rust has a thriving community](https://insights.stackoverflow.com/survey/2019#most-loved-dreaded-and-wanted), which is key for attracting contributors.
+ * Rust has a large focus on [memory safety](https://blog.gds-gov.tech/appreciating-rust-memory-safety-438301fee097), avoiding bugs and easing traditional concerns about the security of Flash content.
 
 There have been existing efforts to re-implement the Flash Player, including Gnash, Shumway, and Lightspark. Of these, only Lightspark is still maintained. Porting one of the existing C++ projects to Web using Emscripten is another path forward, and, in fact, may be the fastest way to getting a large amount of content running quickly. This project's goal is a fresh start in a modern codebase with the web as a primary platform.
 
