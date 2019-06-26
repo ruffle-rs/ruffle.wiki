@@ -111,3 +111,7 @@ Adobe provided true support for GPU rendering with the Stage3D API. This was a p
 ## Alchemy/FlashCC/Crossbridge
 
 In the early days of LLVM, Adobe provided a toolkit called Alchemy (now called Crossbridge) to cross-compile C code to AS3 bytecode. This involved some special fast-memory opcodes added to the AVM2 virtual machine. Implementing these bytecodes should be the only step needed to support Alchemy content. Notably used by [Flash Doom Triple Pack](https://www.newgrounds.com/portal/view/470460).
+
+## Haxe-generated SWFs
+
+[Haxe](https://haxe.org/) is a popular programming language that was used to cross-compile to AS2/AS3. Haxe-generated SWFs perform many tricks to inject the Haxe standard library functionality (for example, adding properties to the prototype of core Flash objects). Very accurate emulation of the AVM1 and AVM2 will be necessary to support these files. Additionally, some Haxe frameworks like HaxeFlixel use other advanced features such as Stage3D.
