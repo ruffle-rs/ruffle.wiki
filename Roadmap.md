@@ -13,7 +13,7 @@ Ruffle has 4 goals, roughly in order of priority:
 In-browser emulation is the best way to accomplish these goals:
  * Manual conversion to modern platforms is time-consuming and simply not possible given the vast amount of SWF content.
  * Automatic conversion is possible, but still requires user intervention. Ideally users can run the SWF content directly without a conversion process.
- * Desktop players and plug-ins have the best performance, but most users do not want to install extra software or plug-ins. Ruffle offers a desktop player, but the primary focus is on the web client.
+ * Desktop players and plug-ins have the best performance, but most users do not want to install extra software. Ruffle offers a desktop player, but the primary focus is on the web client.
  * Accurate emulation of the majority of SWF content is possible given the current state of web APIs.
  * WebAssembly has opened to door for better performance in the browser.
  
@@ -56,3 +56,12 @@ There have been existing efforts to re-implement the Flash Player, including Gna
    * Implementation of key AS3 APIs (DisplayObject, MovieClip, EventListener, etc.)
    * Example SWFs:
      * [Madness: Rising](https://www.newgrounds.com/portal/view/512343) (Scripted effects, animations)
+
+# Rendering
+
+Ruffle could support multiple rendering backends:
+
+ * GPU rendering via tessellation using [lyon](https://github.com/nical/lyon). This is the current method used in the Ruffle desktop player. Tessellation is performed via [lyon](https://github.com/nical/lyon).
+ * GPU rendering via [Pathfinder](https://github.com/servo/pathfinder). This offers high-quality vector art rasterization and anti-aliasing. Long-term, this will probably be the best rendering solution for both desktop and web.
+ * Rendering using the [web Canvas APIs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is the current method used by the Web player.
+ * Pure software rendering. It would be good to have a pure software renderer for reference. Ideally, this could be a pixel-perfect match to the official Flash Player renderer, which may be necessary for 100% accuracy in some cases.
