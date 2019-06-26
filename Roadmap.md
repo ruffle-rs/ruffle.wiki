@@ -5,7 +5,7 @@ The Flash Player has existed since 1996, and there are millions of pieces of Fla
 Ruffle's chief goal is to preserve this legacy content and keep it accessible for the future. Ruffle is an Adobe Flash Player written in the Rust programming language, compiling both to the desktop and to the web.
 
 Ruffle has 4 goals, roughly in order of priority:
-1) **Ease of Use**: SWF content should remain easily accessible. Ruffle's HTML5 client is a first-class citizen, allowing the playback of SWFs without external software.
+1) **Ease of Use**: SWF content should remain easily accessible. Ruffle's HTML5 client is a first-class citizen, allowing the playback of SWFs without external software, even on mobile.
 2) **Compatibility**: Strive to acceptably display the wide range of SWF content available on the web.
 3) **Accuracy**: Behave as close to the original Flash Player as possible.
 4) **Speed**: The content should run full-speed.
@@ -63,5 +63,51 @@ Ruffle could support multiple rendering backends:
 
  * GPU rendering via tessellation using [lyon](https://github.com/nical/lyon). This is the current method used in the Ruffle desktop player.
  * GPU rendering via [Pathfinder](https://github.com/servo/pathfinder). This offers high-quality vector art rasterization and anti-aliasing. Long-term, this will probably be the best rendering solution for both desktop and web.
- * Rendering using the [web Canvas APIs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is the current method used by the Web player.
+ * Rendering using the [web Canvas APIs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is the current method used by the Web player. However, there are some innate issues with SVG rendering, such as visible seams between paths.
  * Pure software rendering. It would be good to have a pure software renderer for reference. Ideally, this could be a pixel-perfect match to the official Flash Player renderer, which may be necessary for 100% accuracy in some cases.
+
+# Audio
+
+Flash has support for many codecs, including:
+
+ * Raw PCM
+ * Adaptive PCM
+ * MP3
+ * Nellymoser
+ * Speex
+
+The vast majority of content uses MP3, but some content may use the more exotic codecs. Pure Rust decoders will have to be implemented to support all of these formats.
+
+Research will have to be done to decide the best way to play back audio on web. It may be worthwhile to jump directly to using [AudioWorklet](https://developers.google.com/web/updates/2017/12/audio-worklet).
+
+# ActionScript VM
+
+Executing ActionScript is key to preserving most Flash content. In 2006, the Flash Player forked into two different ActionScript VMs, AVM1 (ActionScript 1.0/2.0) and AVM2 (ActionScript 3.0). These both must be supported independently.
+
+A simple interpreter would be built initially, and this is probably enough to run most SWF content at full speed. However, the official Flash Player uses a JIT compiler for AVM2 content. Implementing a JIT compiler would be an open area of research for the future (could we use something like [cranelift](https://github.com/CraneStation/cranelift)? Is it possible to JIT code directly to WebAssembly for the web client?)
+
+# Quality of Life features
+
+New features could be added to improve the playback of legacy SWF content:
+
+ * Touch and gamepad support for legacy content before AS3 APIs existed
+ * Rebindable keyboard config
+ * Fixes for site-locked and http <-> https cross-origin problems (URLs could dynamically be swapped out by the player)
+ * Full-screen support for all content
+ * Save states
+
+# Advanced features
+
+The Flash Player is a 20-year-old piece of technology, and accrued some sophisticated features by the end of its life. Some of these features may be difficult to implement and will require research.
+
+## Pixel Bender
+
+Adobe toyed with making their own shader language called Pixel Bender. The Flash Player had support for applying custom filters to movie clips using Pixel Bender. Notably, this was used by [Closure](https://www.newgrounds.com/portal/view/480006). The Flash Player ran this code on the CPU using a JIT compiler.
+
+## Stage3D
+
+Adobe provided true support for GPU rendering with the Stage3D API. This was a platform-independent API that provided access to GPU rendering and used their own shader language, AGAL. It may be possible to translate this directly to OpenGL/WebGL. A transpiler would have to convert AGAL bytecode to whatever shader language/bytecode the rendering backend uses. Notably, this was used by Starling (and some versions of HaxeFlixel?)
+
+## Alchemy/FlashCC/Crossbridge
+
+In the early days of LLVM, Adobe provided a toolkit called Alchemy (now called Crossbridge) to cross-compile C code to AS3 bytecode. This involved some special fast-memory opcodes added to the AVM2 virtual machine. Implementing these bytecodes should be the only step needed to support Alchemy content. Notably used by [Flash Doom Triple Pack](https://www.newgrounds.com/portal/view/470460).
