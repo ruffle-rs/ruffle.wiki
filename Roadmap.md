@@ -61,7 +61,7 @@ There have been existing efforts to re-implement the Flash Player, including Gna
 
 Ruffle could support multiple rendering backends:
 
- * GPU rendering via tessellation using [lyon](https://github.com/nical/lyon). This is the current method used in the Ruffle desktop player. Tessellation is performed via [lyon](https://github.com/nical/lyon).
+ * GPU rendering via tessellation using [lyon](https://github.com/nical/lyon). This is the current method used in the Ruffle desktop player.
  * GPU rendering via [Pathfinder](https://github.com/servo/pathfinder). This offers high-quality vector art rasterization and anti-aliasing. Long-term, this will probably be the best rendering solution for both desktop and web.
  * Rendering using the [web Canvas APIs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is the current method used by the Web player.
  * Pure software rendering. It would be good to have a pure software renderer for reference. Ideally, this could be a pixel-perfect match to the official Flash Player renderer, which may be necessary for 100% accuracy in some cases.
