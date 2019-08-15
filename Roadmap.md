@@ -2,7 +2,7 @@
 
 The Flash Player has existed since 1996, and there are millions of pieces of Flash content around the web. This content represents an important piece of computing history and culture. Unfortunately, as browser support has faded, this history is no longer easily accessible. This will become even worse [as the Flash Player reaches end-of-life in 2020](https://theblog.adobe.com/adobe-flash-update/).
 
-Ruffle's chief goal is to preserve this legacy content and keep it accessible for the future. Ruffle is an Adobe Flash Player written in the Rust programming language, compiling both to the desktop and to the web.
+Ruffle's chief goal is to preserve this legacy content and keep it accessible for the future. Ruffle is an Adobe Flash Player emulator written in the Rust programming language, compiling both to the desktop and to the web.
 
 Ruffle has 4 goals, roughly in order of priority:
 1) **Ease of Use**: SWF content should remain easily accessible. Ruffle's HTML5 client is a first-class citizen, allowing the playback of SWFs without external software, even on mobile.
