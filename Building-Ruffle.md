@@ -1,5 +1,3 @@
-# Building Ruffle
-
 Ruffle is built using the [Rust programming language](https://www.rust-lang.org/). The first step to building Ruffle:
 
  - [Install Rust](https://www.rust-lang.org/tools/install) for your platform.
@@ -36,3 +34,9 @@ The demo page is a quick way to test SWF content in Ruffle on the web. Run it wi
  - [Install wasm-pack](https://rustwasm.github.io/wasm-pack/installer/).
  - `cd web/demo`
  - `npm run serve -- --mode=production`
+
+## Tests
+
+To run unit and regression tests:
+
+`cargo test --all`
