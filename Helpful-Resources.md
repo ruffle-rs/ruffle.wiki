@@ -1,0 +1,10 @@
+Here are miscellaneous links to resources that will be helpful for Ruffle developers:
+
+ * [Adobe SWF File Format Specification](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf): The official SWF spec. Also lists all AVM1 opcodes. This is referred to as SWF19 in Ruffle code documentation.
+ * [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler): The best Flash decompiler. Indispensable for investigating content debugging emulator issues.
+ * [AVM2 Overview](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf): High level overview and AVM2 opcode list.
+ * [ActionScript 2.0 Language Reference](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf): Reference for all AVM1 (AS1/2) APIs.
+ * [ActionScript 3.0 Language Reference](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/): Reference for all AVM2 (ActionScript 3) APIs.
+ * [Newgrounds.com](https://www.newgrounds.com/portal): Many historic SWF files.
+ * [BlueMaxima's Flashpoint](http://bluemaxima.org/flashpoint/): The largest archive of SWF content available.
+ * [wasm-bindgen documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
