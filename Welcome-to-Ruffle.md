@@ -1,6 +1,6 @@
 Ruffle is a [Flash Player](https://www.adobe.com/products/flashplayer.html) emulator for the web and desktop written in the [Rust programming language](https://www.rust-lang.org/). As browsers drop support for the Flash plugin, Ruffle hopes to reimplement the Flash Player to keep the rich legacy of content alive and accessible.
 
-Ruffle reads (SWF files)[https://en.wikipedia.org/wiki/SWF} and attempts to play them back just as the Flash Player does. Ruffle can run on the desktop as a standalone application or in a web browser using WebAssebmly. The following platforms are currently supported:
+Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play them back just as the Flash Player does. Ruffle can run on the desktop as a standalone application or in a web browser using WebAssebmly. The following platforms are currently supported:
 
  * Desktop
     * Windows
