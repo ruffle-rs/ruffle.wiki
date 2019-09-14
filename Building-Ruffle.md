@@ -1,0 +1,38 @@
+# Building Ruffle
+
+Ruffle is built using the [Rust programming language](https://www.rust-lang.org/). The first step to building Ruffle:
+
+ - [Install Rust](https://www.rust-lang.org/tools/install) for your platform.
+
+## Building for desktop
+
+Ruffle can be built for Linux, OSX, and Windows using the following commands:
+
+ - `cd desktop`
+ - `cargo run -- testing.swf`
+
+## Building for web
+
+Ruffle uses `npm` and `wasm-pack` to build for web.
+
+ - Install [Node.js](https://nodejs.org)
+ - Install [wasm-pack](https://rustwasm.github.io/wasm-pack/installer/)
+
+### Building the web demo
+
+The demo page is a quick way to test SWF content in Ruffle on the web. Run it with these steps:
+
+ - `cd web/demo`
+ - `npm run serve -- --mode=production`
+ - Navigate to the indicated page in your browser (usually http://localhost:8080)
+
+### Building the modules without a web bundler
+
+ - `cd web`
+ - `wasm-pack --out-name=ruffle --target=web`
+ - The package scripts are built in the `pkg` folder
+
+ - [Install Rust](https://www.rust-lang.org/tools/install) for your platform.
+ - [Install wasm-pack](https://rustwasm.github.io/wasm-pack/installer/).
+ - `cd web/demo`
+ - `npm run serve -- --mode=production`
