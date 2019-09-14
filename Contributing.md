@@ -1,3 +1,5 @@
+# Contributing to Ruffle
+
 🎉 Thanks for your interest in Ruffle! Contributions of all kinds are welcome.
 
 This document serves as a general guide for contributing to Ruffle. Follow your best judgement in following these guidelines.
@@ -39,7 +41,7 @@ For documentation in the code, we follow the [rustdoc](https://doc.rust-lang.org
 
 ### Fix interesting issues
 
-Try your hand at fixing [issues that are interesting to you](https://github.com/ruffle-rs/ruffle/issues). Follow the instructions on [building Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Building-Ruffle), familiarize yourself with the [project layout](https://github.com/ruffle-rs/ruffle/wiki/Project-Layout), and use [https://github.com/ruffle-rs/ruffle/wiki/Helpful-Resources](SWF resources and decompilers) to help debug the issue.
+Try your hand at fixing [issues that are interesting to you](https://github.com/ruffle-rs/ruffle/issues). Follow the instructions on [building Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Building-Ruffle), familiarize yourself with the [project layout](https://github.com/ruffle-rs/ruffle/wiki/Project-Layout), and use [SWF resources and decompilers](https://github.com/ruffle-rs/ruffle/wiki/Helpful-Resources) to help debug the issue.
 
 You can also ask for mentoring on our [Discord server](https://discord.gg/J8hgCQN).
 
