@@ -1,7 +1,7 @@
 # Project Layout
 
  * [`core`](https://github.com/ruffle-rs/ruffle/tree/master/core): Core emulator code, shared among all platforms
-   * [`swf-rs`](https://github.com/ruffle-rs/swf-rs): Crate to handle SWF and AS parsing
+ * [`swf`](https://github.com/ruffle-rs/swf-rs): Crate to handle SWF and AS parsing
  * [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
  * [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
    * [`demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/demo): The web demo page (served at https://ruffle.rs/demo)
@@ -10,7 +10,9 @@
 
 The `core` directory contains the Flash Player emulation code. This is used on all platforms to parse and execute the SWF file. The [`Player`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/player.rs) struct is the main entry point of the core code.
 
-The SWF and ActionScript parsing code is separated into the [`swf-rs`](https://github.com/ruffle-rs/swf-rs) crate.
+## SWF
+
+The `swf` directory contains a library for reading and writing SWF files and ActionScript bytecode.
 
 ## Backends
 
