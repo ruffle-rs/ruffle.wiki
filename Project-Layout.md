@@ -1,7 +1,7 @@
 # Project Layout
 
  * [`core`](https://github.com/ruffle-rs/ruffle/tree/master/core): Core emulator code, shared among all platforms
- * [`swf`](https://github.com/ruffle-rs/swf-rs): Crate to handle SWF and AS parsing
+ * [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
  * [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
  * [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
    * [`demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/demo): The web demo page (served at https://ruffle.rs/demo)
