@@ -12,4 +12,4 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
  * [wasm-bindgen documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
 
 Pages in this Wiki:
- * [https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata](SWF Specification Errata): Errors in the official specs, so that I'm not constantly forgetting them
+ * [SWF Specification Errata](https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata): Errors in the official specs, so that I'm not constantly forgetting them
