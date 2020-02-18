@@ -2,7 +2,7 @@ This page lists errata and undocumented information from the official Flash spec
  * [SWF File Format Specification v19](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf) (SWF19)
  * [ActionScript Virtual Machine 2 (AVM2) Overview](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf) (AVM2)
 
-(TODO: Remember all of the weird things, or at least jot down I vaguely remember being incorrect)
+(TODO: Jot down anything I vaguely remember being incorrect)
 
 # SWF19
 
@@ -38,6 +38,7 @@ This tag was only used briefly in Flash 2(?) and is not well documented (TODO: I
 The tag can actually contain multiple color transforms. It applies the color transforms respectively to each character record in the define button tag.
 
 ## PlaceObject3
+(SWF19 pp.48-52)
 
 The spec says that `ClassName` will be present if `(HasClassName || (HasImage && HasCharacterId))`, but it should actually be `(HasClassName || (HasImage && !HasCharacterId))`. That is, if we are placing an image without a character ID, we need a class name to know which image to create.
 
