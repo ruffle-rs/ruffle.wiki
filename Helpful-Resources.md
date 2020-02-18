@@ -13,3 +13,4 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 
 Pages in this Wiki:
  * [SWF Specification Errata](https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata): Errors in the official specs, so that I'm not constantly forgetting them
+ * [Flash Player Oddities](https://github.com/ruffle-rs/ruffle/wiki/Flash-Player-Oddities): Behavior we don't quite understand
