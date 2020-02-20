@@ -2,6 +2,10 @@ This page is a list of weird behaviors in the official Flash Player that we don'
 
 # AVM1
 
+## `DefineFunction2` skips preloading `_parent` register
+
+If a `DefineFunction2` function on the root timeline tries to preload `_parent` in a register, the player ends up skipping this preload because `_parent` is undefined. `_global` will mistakenly get preloaded in this register instead if the function also uses it. See the `define_function2_preload_order` test for an example.
+
 ## `NaN == NaN` is true
 
 `NaN == NaN` returns true in AVM1 depending on the version of the Flash Player. Flash Player 6 and below(?) properly returns false. Higher versions return true.
