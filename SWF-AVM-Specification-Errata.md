@@ -8,7 +8,7 @@ This page lists errata and undocumented information from the official Flash spec
 
 ## `DefineFunction2`
 
-If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register.
+If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register. This doesn't seem to apply when `super` is undefined; undefined gets set to the register.
 
 This means that this code will be mis-compiled when placed on the root timeline:
 ```
