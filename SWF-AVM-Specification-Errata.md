@@ -6,32 +6,18 @@ This page lists errata and undocumented information from the official Flash spec
 
 # SWF19
 
-## `DefineFunction2` preloads registers in wrong order
+## `DefineFunction2`
 
-SWF19 lists that register get preloaded in this order:
-```
-this, arguments, super, _root, _parent, _global
-```
-The ActionScript compiler also generates code expecting this order.
+If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register.
 
-But the actual order in the Player seems to be:
-```
-this, arguments, super, _root, _global, _parent
-```
-
-This means that this code will be compiled incorrectly by Flash:
+This means that this code will be mis-compiled when placed on the root timeline:
 ```
 function f()
 {
-	trace(_parent);
-	trace(_global);
+	trace(_parent);  // traces _global
+	trace(_global);  // trace undefined
 }
 f();
-```
-traces `_global` first, then `_parent`:
-```
-[type Object]
-undefined
 ```
 
 See the `define_function2_preload_order` test for an example.
