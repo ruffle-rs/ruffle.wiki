@@ -8,9 +8,9 @@ This page lists errata and undocumented information from the official Flash spec
 
 ## `DefineFunction2`
 
-If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register. This doesn't seem to apply when `super` is undefined; undefined gets set to the register.
+If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register.
 
-This means that this code will be mis-compiled when placed on the root timeline:
+This means that this code will be incorrect when placed on the root timeline:
 ```
 function f()
 {
@@ -21,6 +21,8 @@ f();
 ```
 
 See the `define_function2_preload_order` test for an example.
+
+This doesn't seem to apply to other preloaded registers like `super`. If `super` is undefined, it still gets set to a register.
 
 ## Double-precision floats
 (SWF19 p.16)
