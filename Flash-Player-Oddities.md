@@ -12,9 +12,12 @@ If a `DefineFunction2` function on the root timeline tries to preload `_parent` 
 
 ## `NaN.toString(base)` returns garbage for non-decimal bases
 
-`NaN.toString(16)` returns `-(0000000` for example. There are different garbage values for every non-decimal base. Seems like mis-indexing into ASCII table?
+`NaN.toString(16)` returns `-(0000000` for example. There are different garbage values for every non-decimal base. The int-to-string algorithm ends up chewing on the bit pattern for -NaN (0xFFF80000_00000000), getting negative values for the digit and indexing the wrong way from ASCII '0'.
 
-This seems to only happen in Flash Player 7? and higher (SWF version irrelevant). Flash Player 6 and below prints `0` for all non-decimal bases.
+Some simple code that should match the result of Flash Player for NaN:
+https://play.rust-lang.org/?version=stable&mode=debug&edition=2018&gist=95ff82ad6762025e08556ace0e061ae0
+
+This depends on the version of the Flash Player, regardless of SWF version. It seems to occur Flash Player 7? and higher. Flash Player 6 and below prints `0` for all non-decimal bases. Currently Ruffle returns 0 in this case, but we may want to make this a setting in the future.
 
 ## `o` is `null`
 
