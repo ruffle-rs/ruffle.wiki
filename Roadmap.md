@@ -100,6 +100,10 @@ New features could be added to improve the playback of legacy SWF content:
 
 The Flash Player is a 20-year-old piece of technology, and accrued some sophisticated features by the end of its life. Some of these features may be difficult to implement and will require research.
 
+## Haxe-generated SWFs
+
+[Haxe](https://haxe.org/) is a popular programming language that was used to cross-compile to AS2/AS3. Haxe-generated SWFs perform many tricks to inject the Haxe standard library functionality (for example, adding properties to the prototype of core Flash objects). Very accurate emulation of the AVM1 and AVM2 will be necessary to support these files. Additionally, some Haxe frameworks like HaxeFlixel use other advanced features such as Stage3D.
+
 ## Pixel Bender
 
 Adobe toyed with making their own shader language called Pixel Bender. The Flash Player had support for applying custom filters to movie clips using Pixel Bender. Notably, this was used by [Closure](https://www.newgrounds.com/portal/view/480006). The Flash Player ran this code on the CPU using a JIT compiler.
@@ -111,7 +115,3 @@ Adobe provided true support for GPU rendering with the Stage3D API. This was a p
 ## Alchemy/FlashCC/Crossbridge
 
 In the early days of LLVM, Adobe provided a toolkit called Alchemy (now called Crossbridge) to cross-compile C code to AS3 bytecode. This involved some special fast-memory opcodes added to the AVM2 virtual machine. Implementing these bytecodes should be the only step needed to support Alchemy content. Notably used by [Flash Doom Triple Pack](https://www.newgrounds.com/portal/view/470460).
-
-## Haxe-generated SWFs
-
-[Haxe](https://haxe.org/) is a popular programming language that was used to cross-compile to AS2/AS3. Haxe-generated SWFs perform many tricks to inject the Haxe standard library functionality (for example, adding properties to the prototype of core Flash objects). Very accurate emulation of the AVM1 and AVM2 will be necessary to support these files. Additionally, some Haxe frameworks like HaxeFlixel use other advanced features such as Stage3D.
