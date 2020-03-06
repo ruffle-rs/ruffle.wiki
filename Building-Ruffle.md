@@ -21,6 +21,7 @@ Ruffle uses `npm` and `wasm-pack` to build for web.
 The demo page is a quick way to test SWF content in Ruffle on the web. Run it with these steps:
 
  - `cd web/demo`
+ - `npm install`
  - `npm run serve -- --mode=production`
  - Navigate to the indicated page in your browser (usually http://localhost:8080)
 
