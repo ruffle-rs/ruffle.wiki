@@ -26,34 +26,60 @@ Rust was chosen as the programming language because:
 There have been existing efforts to re-implement the Flash Player, including Gnash, Shumway, and [Lightspark](https://lightspark.github.io/). Of these, only Lightspark is still maintained. Porting one of the existing C++ projects to Web using Emscripten is another path forward, and, in fact, may be the fastest way to getting a large amount of content running quickly. This project's goal is a fresh start in a modern codebase with the web as a primary platform.
 
 # Milestones
- * **Initial proof-of-concept**. In progress.
+
+**At at glance:**
+|Feature  |% Complete|
+|---------|---------:|
+|AVM1     |~70       |
+|AVM2     |0         |
+|AS1/2 API|~10       |
+|AS3 API  |0         |
+
+This is meant to give a <u>rough estimation</u> of where the project is currently at from a birds-eye view. Development for Ruffle is not necessarily linear and therefore you may notice a few milestones being worked on in parallel. For a more detailed overview of what is being worked on please refer to the [issues tracking page.](https://github.com/ruffle-rs/ruffle/issues?q=is%3Aissue+tracking+)
+
+ ✅ = done/basic support<br/>
+ ⏳ = currently in progress<br/>
+
+***
+
+ * **Initial proof-of-concept**
+    * Status: **Complete**
     * Estimated time: 2 months
-    * First display of animations and SWF content
-    * Basic animations and test movies
-    * Initial audio output
-    * Functionality both on the desktop and the web
+    * Core Features:      
+      * First display of animations and SWF content ✅
+      * Basic animations and test movies ✅
+      * Initial audio output ✅
+      * Functionality both on the desktop and the web ✅
     * Example SWFs:
       * [Heroes of Cybertron](https://www.newgrounds.com/portal/view/5136) (Animation, complex art, gradients)
  * **Interactivity and basic ActionScript 1.0/2.0**
+   * Status: **In Progress, nearly done**
    * Estimated time: 3 months
-   * Preloaders (support streaming download of the SWF)
-   * Interaction (play buttons, keyboard, mouse)
-   * V-Cam
+   * Core Features:
+     * Interaction (play buttons, keyboard, mouse) ✅
+     * V-Cam ✅
+     * Preloaders (support streaming download of the SWF) ⏳       
    * Example SWFs:
      * [Bitey of Brackenwood](https://www.newgrounds.com/portal/view/158417) (Preloader, some scripting)
      * [Trapped](https://www.newgrounds.com/portal/view/2366) (Early game, keyboard interaction)
      * [Combat Instinct](https://www.newgrounds.com/portal/view/3516) (Early game, mouse interaction)
      * [Tankmen 2](https://www.newgrounds.com/portal/view/332674) (V-Cam)
  * **Full ActionScript 1.0/2.0**
-   * AS API
+   * Status: **In Progress**
+   * Estimated time: ... (long term)
+   * Core Features:
+     * AS API (~10% done) ⏳ 
+     * Dynamic loading of movies/data (initial implementation done) ✅/⏳ 
    * Example SWFs:
      * [Alien Hominid](https://www.newgrounds.com/portal/view/59593)
      * [Achievement Unlocked](https://www.newgrounds.com/portal/view/474371)
      * [The Room Tribute](https://www.newgrounds.com/portal/view/547307) (Bitmap effects)
  * **Initial ActionScript 3.0**
+   * Status: **Initial Research Phase**
    * Estimated time: 4 months
-   * Execution of AVM2 bytecode (ABC)
-   * Implementation of key AS3 APIs (DisplayObject, MovieClip, EventListener, etc.)
+   * Core Features:
+     * Execution of AVM2 bytecode (ABC)
+     * Implementation of key AS3 APIs (DisplayObject, MovieClip, EventListener, etc.)
    * Example SWFs:
      * [Madness: Rising](https://www.newgrounds.com/portal/view/512343) (Scripted effects, animations)
 
