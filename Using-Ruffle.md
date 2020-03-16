@@ -21,7 +21,6 @@ You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle
 When using Ruffle as a polyfill, it will dynamically replace any old-style Flash embeds on the site with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. To enable polyfill mode, paste the following script onto your website:
 
 ```
-<script>
   <script>
     window.RufflePlayer = window.RufflePlayer || {};
     // Update the paths below to the directory containing the Ruffle files on your web server.
