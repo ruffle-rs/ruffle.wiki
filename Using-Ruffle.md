@@ -18,7 +18,7 @@ You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle
 
 ## Polyfill
 
-When using Ruffle as a polyfill, it will dynamically replace any old-style Flash embeds on the site with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. To enable polyfill mode, paste the following script onto your website:
+When using Ruffle as a polyfill, it will dynamically replace any old-style Flash embeds on the site with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. To enable polyfill mode, paste the following script onto your website before the closing `</body>` tag:
 
 ```
   <script>
@@ -30,6 +30,7 @@ When using Ruffle as a polyfill, it will dynamically replace any old-style Flash
   </script>
   <script src="path/to/ruffle/ruffle.js"></script>
 ```
+
 
 Static Flash embeds on the page should now be replaced with Ruffle. If you'd like to also replace dynamically created embeds (such as those created by SWFObject), you can set the `polyfills` config option:
 
