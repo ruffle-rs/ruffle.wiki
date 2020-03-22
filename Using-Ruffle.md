@@ -13,7 +13,7 @@ To test an SWF in the web client, you can visit the [web demo page](https://ruff
 For integrating Ruffle onto your own website:
  * Download the latest [Ruffle nightly build for web](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/web/)
  * Extract it into a directory on your web server
-   * (**Note:** If you are using Python to spin up an HTTP server please use Python 3.8.* as previous versions of Python do not support the WebAssembly MIME type.)
+   * (**Note:** If you are using Python to spin up an HTTP server please use Python `3.8.*` as previous versions of Python do not support the WebAssembly MIME type.)
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
