@@ -2,7 +2,7 @@
 
 # Desktop
 
-Grab the [latest desktop player](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/) for your desired platform. Then run it from the command line:
+Grab the [latest desktop player](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory and run the ruffle executable from the command line:
 
 `ruffle test.swf`
 
@@ -13,6 +13,7 @@ To test an SWF in the web client, you can visit the [web demo page](https://ruff
 For integrating Ruffle onto your own website:
  * Download the latest [Ruffle nightly build for web](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/web/)
  * Extract it into a directory on your web server
+   * (**Note:** If you are using Python to spin up an HTTP server please use Python 3.8.* as previous versions of Python do not support the WebAssembly MIME type.)
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
@@ -45,7 +46,7 @@ Static Flash embeds on the page should now be replaced with Ruffle. If you'd lik
 
 The Ruffle JavaScript API can be used to create Ruffle instances directly. This is ideal for sites that already create Flash embeds dynamically and would like more control over Ruffle.
 
-Here is an example of using the Ruffle JavaScript API to play back `movie.swf`:
+Here is an example of using the Ruffle JavaScript API to play back an SWF file called `movie.swf` located in our web server's root directory. Paste the following script onto your website before the closing `</body>` tag:
 ```
   <script>
     window.RufflePlayer = window.RufflePlayer || {};
