@@ -1,4 +1,4 @@
-[Nightly builds](http://ruffle-rs.s3-website-us-west-1.amazonaws.com) of Ruffle are available for all platforms. You will also need an SWF file to run; try some [Homestar Runner](https://xnode.org/archive/homestar/) cartoons as a test!
+[Nightly builds](http://ruffle-rs.s3-website-us-west-1.amazonaws.com) of Ruffle are available for all platforms. You will also need an SWF file to run; try some [ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
 # Desktop
 
