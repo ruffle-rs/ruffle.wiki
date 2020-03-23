@@ -23,7 +23,7 @@ You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle
 
 When using Ruffle as a polyfill, it will dynamically replace any old-style Flash embeds on the site with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. To enable polyfill mode, paste the following script onto your website before the closing `</body>` tag:
 
-```
+```html
   <script>
     window.RufflePlayer = window.RufflePlayer || {};
     // Update the paths below to the directory containing the Ruffle files on your web server.
@@ -37,7 +37,7 @@ When using Ruffle as a polyfill, it will dynamically replace any old-style Flash
 
 Static Flash embeds on the page should now be replaced with Ruffle. If you'd like to also replace dynamically created embeds (such as those created by SWFObject), you can set the `polyfills` config option:
 
-```
+```javascript
     window.RufflePlayer.config = {
       "public_path": "ruffle/",
       "polyfills": ["static-content", "plugin-detect", "dynamic-content"]
@@ -49,7 +49,7 @@ Static Flash embeds on the page should now be replaced with Ruffle. If you'd lik
 The Ruffle JavaScript API can be used to create Ruffle instances directly. This is ideal for sites that already create Flash embeds dynamically and would like more control over Ruffle.
 
 Here is an example of using the Ruffle JavaScript API to play back an SWF file called `movie.swf` located in our web server's root directory. Paste the following script onto your website before the closing `</body>` tag:
-```
+```html
   <script>
     window.RufflePlayer = window.RufflePlayer || {};
     // public_path should point to the directory containing the Ruffle files on your web server.
