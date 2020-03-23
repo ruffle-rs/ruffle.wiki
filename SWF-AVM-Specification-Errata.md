@@ -11,7 +11,7 @@ This page lists errata and undocumented information from the official Flash spec
 If a function is running on the root timeline, `_parent` is undefined and does not get preloaded into a register. Instead, `_global` mistakenly uses the same register.
 
 This means that this code will be incorrect when placed on the root timeline:
-```
+```actionscript
 function f()
 {
 	trace(_parent);  // traces _global
@@ -31,7 +31,7 @@ Double-precision floats are not stored as 64-bit little endian, but instead stor
 `45670123`
 
 Or this code which swaps it into proper 64-bit little endian:
-```
+```rust
 let num: [u8; 4];
 num.swap(0, 4);
 num.swap(1, 5);
