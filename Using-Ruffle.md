@@ -1,6 +1,6 @@
 [Nightly builds](http://ruffle-rs.s3-website-us-west-1.amazonaws.com) of Ruffle are available for all platforms.
 
-You will also need an SWF file to run; try some [ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
+You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
 # Desktop
 
