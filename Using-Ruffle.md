@@ -39,7 +39,7 @@ Static Flash embeds on the page should now be replaced with Ruffle. If you'd lik
 
 ```javascript
     window.RufflePlayer.config = {
-      "public_path": "ruffle/",
+      "public_path": "path/to/ruffle/",
       "polyfills": ["static-content", "plugin-detect", "dynamic-content"]
     };
 ```
