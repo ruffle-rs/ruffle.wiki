@@ -18,7 +18,7 @@ Ruffle uses `npm` and `wasm-pack` to build for web.
 
 ### Building the web demo
 
-The demo page is a quick way to test SWF content in Ruffle on the web. Run it with these steps:
+The demo page is a quick way to test SWF content in Ruffle on the web. Navigate to your cloned repository's main directory and run it with these steps:
 
  - `cd web/demo`
  - `npm install`
@@ -27,12 +27,13 @@ The demo page is a quick way to test SWF content in Ruffle on the web. Run it wi
 
 ### Building the modules without a web bundler
 
+ - [Install Rust](https://www.rust-lang.org/tools/install) for your platform.
+ - [Install wasm-pack](https://rustwasm.github.io/wasm-pack/installer/).
+
+Navigate to your cloned repository's main directory and follow these steps:
  - `cd web`
  - `wasm-pack --out-name=ruffle --target=web`
  - The package scripts are built in the `pkg` folder
-
- - [Install Rust](https://www.rust-lang.org/tools/install) for your platform.
- - [Install wasm-pack](https://rustwasm.github.io/wasm-pack/installer/).
  - `cd web/demo`
  - `npm run serve -- --mode=production`
 
