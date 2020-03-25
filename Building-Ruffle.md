@@ -35,6 +35,17 @@ Navigate to your cloned repository's main directory and follow these steps:
  - `wasm-pack build --out-name=ruffle --target=web`
  - The package scripts are built in the `pkg` folder
 
+### Building the Web Extension
+ - Install [Node.js](https://nodejs.org)
+ - Install [wasm-pack](https://rustwasm.github.io/wasm-pack/installer/)
+
+Navigate to your cloned repository's main directory and follow these steps:
+ - `cd web/extension`
+ - `npm install`
+ - `npm run build`
+ - build files will be placed in the `build` folder
+ - See the extension section on the [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) wiki page for usage instructions.
+
 ## Tests
 
 To run unit and regression tests:
