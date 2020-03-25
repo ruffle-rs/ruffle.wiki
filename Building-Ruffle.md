@@ -32,10 +32,8 @@ The demo page is a quick way to test SWF content in Ruffle on the web. Navigate 
 
 Navigate to your cloned repository's main directory and follow these steps:
  - `cd web`
- - `wasm-pack --out-name=ruffle --target=web`
+ - `wasm-pack build --out-name=ruffle --target=web`
  - The package scripts are built in the `pkg` folder
- - `cd web/demo`
- - `npm run serve -- --mode=production`
 
 ## Tests
 
