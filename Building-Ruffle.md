@@ -16,7 +16,17 @@ Ruffle uses `npm` and `wasm-pack` to build for web.
  - Install [Node.js](https://nodejs.org)
  - Install [wasm-pack](https://rustwasm.github.io/wasm-pack/installer/)
 
+Navigate to your cloned repository's main directory and build with these steps:
+
+- `cd web/self-hosted`
+- `npm install`
+- `npm run build`
+- Build files will be placed in the `dist` folder
+
 ### Building the web demo
+
+ - Install [Node.js](https://nodejs.org)
+ - Install [wasm-pack](https://rustwasm.github.io/wasm-pack/installer/)
 
 The demo page is a quick way to test SWF content in Ruffle on the web. Navigate to your cloned repository's main directory and run it with these steps:
 
