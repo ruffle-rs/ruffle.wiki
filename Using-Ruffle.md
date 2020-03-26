@@ -51,6 +51,23 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 
 `RufflePlayer` is a DOM object that can be attached and resized as desired.
 
+### Config Options
+Different configuration options exists to be modified after a `RufflePlayer` object is created. The list of options is currently short, but will be updated as development continues.
+
+To specify configuration option values simply set `window.RufflePlayer.config` to a JavaScript literal object with the default values you'd like to change after initializing `RufflePlayer` object.
+
+Use the example below as a guide:
+
+```javascript
+window.RufflePlayer = window.RufflePlayer || {}; //RufflePlayer initialized
+window.RufflePlayer.config =
+{
+    "public_path": "path/to/ruffle.js"
+    //public_path is set automatically by ruffle on initialization to be wherever
+    //ruffle.js is included from, but can be changed here if desired.
+};
+```
+
 # Browser extension
 
 The browser extension works in both Chrome and Firefox. Grab the [latest extension](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/extension/), unzip it to a folder, and install it using the following steps:
