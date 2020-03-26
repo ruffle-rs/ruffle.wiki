@@ -53,7 +53,7 @@ Navigate to your cloned repository's main directory and follow these steps:
  - `cd web/extension`
  - `npm install`
  - `npm run build`
- - build files will be placed in the `build` folder
+ - Build files will be placed in the `build` folder
  - See the extension section on the [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) wiki page for usage instructions.
 
 ## Tests
