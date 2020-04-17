@@ -36,7 +36,7 @@ For more information please consult [the NGINX documentation](https://nginx.org/
 ### Other HTTP Servers
 Check to see if Ruffle works without any configuration changes. If you encounter the `Incorrect response MIME type. Expected 'application/wasm'` error then please do the following:
 - Consult the documentation of your server software to see how to add custom MIME types. You want to set `.wasm` files to `application/wasm`.
-- Inform us over at issue #400 with your HTTP server software name & version, so we can amend this documentation and help future users.
+- Inform us over at [issue #400](https://github.com/ruffle-rs/ruffle/issues/400) with your HTTP server software name & version, so we can amend this documentation and help future users.
 
 ## Polyfill
 
