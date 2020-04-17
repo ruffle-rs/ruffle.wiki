@@ -19,6 +19,25 @@ For integrating Ruffle onto your own website:
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
+## Configure WASM MIME Type
+Your webserver must serve any `.wasm` files with `application/wasm`, and sadly not all do by default. If you encounter the error `Incorrect response MIME type. Expected 'application/wasm'` then this is your problem.
+### Apache
+Apache doesn't serve these files correctly by default, you will need to add this to your configuration and restart it:
+- `AddType application/wasm .wasm`
+
+For more information please consult [the Apache documentation](https://httpd.apache.org/docs/2.4/mod/mod_mime.html#addtype).
+
+### NGINX
+NGINX doesn't serve these files correctly by default, you will need to add this to your configuration and restart it. 
+- `types { application/wasm wasm; }`
+
+For more information please consult [the NGINX documentation](https://nginx.org/en/docs/http/ngx_http_core_module.html#types).
+
+### Other HTTP Servers
+Check to see if Ruffle works without any configuration changes. If you encounter the `Incorrect response MIME type. Expected 'application/wasm'` error then please do the following:
+- Consult the documentation of your server software to see how to add custom MIME types. You want to set `.wasm` files to `application/wasm`.
+- Inform us over at issue #400 with your HTTP server software name & version, so we can amend this documentation and help future users.
+
 ## Polyfill
 
 Ruffle will automatically replace any old-style Flash embeds on websites with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. All you need to do is include the following script tag before the closing `</body>` tag on the desired webpage:
