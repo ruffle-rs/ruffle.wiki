@@ -45,8 +45,34 @@ Ruffle will automatically replace any old-style Flash embeds on websites with Ru
 ```html
   <script src="path/to/ruffle/ruffle.js"></script>
 ```
-
 Both Static and Dynamic Flash embeds on the page should now be replaced with Ruffle.
+
+### Advanced Usage
+To control what polyfills are activated, you can use code like this:
+```html
+    <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = {
+                "public_path": "path/to/ruffle/",
+                "polyfills": ["static-content", "plugin-detect", "dynamic-content", "frames"]
+                /* ^ Which polyfills should be run. */
+    }
+    </script>
+    <script src="path/to/ruffle/ruffle.js"></script>
+```
+The polyfills are:
+
+`"static-content"`: polyfill flash content statically embedded on the page
+
+`"dynamic-content"`: polyfill flash content dynamically embedded with a script
+
+`"plugin-detect"`: pretend to be flash in `navigator.plugins` for scripts that detect flash
+
+`"frames"`: polyfill flash content embedded inside of (i)frames(not currently enabled by default).
+
+The default is `["plugin-detect", "static-content", "dynamic-content"]`.
+
+Ruffle must be loaded before any scripts that detect flash. This can be accomplished by placing the ruffle script tag in the `<head>`, such as immediately before the closing `</head>` tag.
 
 ## JavaScript API
 
