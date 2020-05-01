@@ -68,7 +68,7 @@ The polyfills are:
 
 `"plugin-detect"`: pretend to be flash in `navigator.plugins` for scripts that detect flash
 
-`"frames"`: polyfill flash content embedded inside of (i)frames(not currently enabled by default).
+`"frames"`: polyfill flash content embedded inside of (i)frames(not currently enabled by default). This will polyfill dynamically-inserted (i)frames if the `"dynamic-content"` polyfill is set, otherwise, it will only polyfill frames that are statically there at page load.
 
 The default is `["plugin-detect", "static-content", "dynamic-content"]`.
 
