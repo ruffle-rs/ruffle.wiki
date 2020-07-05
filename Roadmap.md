@@ -110,7 +110,7 @@ Research will have to be done to decide the best way to play back audio on web. 
 
 Executing ActionScript is key to preserving most Flash content. In 2006, the Flash Player forked into two different ActionScript VMs, AVM1 (ActionScript 1.0/2.0) and AVM2 (ActionScript 3.0). These both must be supported independently.
 
-A simple interpreter would be built initially, and this is probably enough to run most SWF content at full speed. However, the official Flash Player uses a JIT compiler for AVM2 content. Implementing a JIT compiler would be an open area of research for the future (could we use something like [cranelift](https://github.com/CraneStation/cranelift)? Is it possible to JIT code directly to WebAssembly for the web client?)
+A simple interpreter would be built initially, and this is probably enough to run most SWF content at full speed. However, the official Flash Player uses a JIT compiler for AVM2 content. Implementing a JIT compiler would be an open area of research for the future (could we use something like [cranelift](https://github.com/bytecodealliance/wasmtime/tree/main/cranelift#readme)? Is it possible to JIT code directly to WebAssembly for the web client?)
 
 # Quality of Life features
 
