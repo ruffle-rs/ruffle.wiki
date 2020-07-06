@@ -85,11 +85,12 @@ This is meant to give a <u>rough estimation</u> of where the project is currentl
 
 # Rendering
 
-Ruffle could support multiple rendering backends:
+Ruffle supports/could support multiple rendering backends:
 
  * GPU rendering via tessellation using [lyon](https://github.com/nical/lyon). This is the current method used in the Ruffle desktop player.
  * GPU rendering via [Pathfinder](https://github.com/servo/pathfinder). This offers high-quality vector art rasterization and anti-aliasing. Long-term, this will probably be the best rendering solution for both desktop and web.
- * Rendering using the [web Canvas APIs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is the current method used by the Web player. However, there are some innate issues with SVG rendering, such as visible seams between paths.
+ * GPU rendering using the [WebGL API](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API). This is the current default method used by the web player.
+ * Rendering using the [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). The vector art is converted to SVG and drawn onto an HTML Canvas element. This is currently used as a fallback in the web player, in case WebGL is not supported, is blocked, or has an error. There are some innate issues with SVG rendering, such as visible seams between paths.
  * Pure software rendering. It would be good to have a pure software renderer for reference. Ideally, this could be a pixel-perfect match to the official Flash Player renderer, which may be necessary for 100% accuracy in some cases.
 
 # Audio
