@@ -68,7 +68,7 @@ This is meant to give a <u>rough estimation</u> of where the project is currentl
    * Status: **In Progress**
    * Estimated time: ... (long term)
    * Core Features:
-     * AS API (~35% done) ⏳ 
+     * AS API (~40% done) ⏳ 
      * Dynamic loading of movies/data (initial implementation done) ✅/⏳ 
    * Example SWFs:
      * [Alien Hominid](https://www.newgrounds.com/portal/view/59593)
