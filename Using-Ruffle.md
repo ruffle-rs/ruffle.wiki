@@ -1,10 +1,10 @@
-[Nightly builds](http://ruffle-rs.s3-website-us-west-1.amazonaws.com) of Ruffle are available for all platforms.
+[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms.
 
 You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
 # Desktop
 
-Grab the [latest desktop player](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory and run the ruffle executable from the command line:
+Grab the [latest desktop player](https://github.com/ruffle-rs/ruffle/releases/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory and run the ruffle executable from the command line:
 
 `ruffle test.swf`
 
@@ -13,7 +13,7 @@ Grab the [latest desktop player](http://ruffle-rs.s3-website-us-west-1.amazonaws
 To test an SWF in the web client, you can visit the [web demo page](https://ruffle.rs/demo/), and load the SWF of your choice.
 
 For integrating Ruffle onto your own website:
- * Download the latest [Ruffle nightly build for web](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/web/)
+ * Download the latest [Ruffle nightly build for web](https://github.com/ruffle-rs/ruffle/releases/)
  * Extract it into a directory on your web server
    * (**Note:** If you are using Python to spin up an HTTP server please use Python `3.8.*` as previous versions of Python do not support the WebAssembly MIME type.)
 
@@ -48,29 +48,19 @@ Ruffle will automatically replace any old-style Flash embeds on websites with Ru
 Both Static and Dynamic Flash embeds on the page should now be replaced with Ruffle.
 
 ### Advanced Usage
-To control what polyfills are activated, you can use code like this:
+To control whether polyfills are activated, you can use code like this:
 ```html
     <script>
     window.RufflePlayer = window.RufflePlayer || {};
     window.RufflePlayer.config = {
                 "public_path": "path/to/ruffle/",
-                "polyfills": ["static-content", "plugin-detect", "dynamic-content", "frames"]
-                /* ^ Which polyfills should be run. */
+                "polyfills": true
+                /* ^ Whether polyfills should be run. */
     }
     </script>
     <script src="path/to/ruffle/ruffle.js"></script>
 ```
-The polyfills are:
-
-`"static-content"`: polyfill flash content statically embedded on the page
-
-`"dynamic-content"`: polyfill flash content dynamically embedded with a script
-
-`"plugin-detect"`: pretend to be flash in `navigator.plugins` for scripts that detect flash
-
-`"frames"`: polyfill flash content embedded inside of (i)frames(not currently enabled by default). This will polyfill dynamically-inserted (i)frames if the `"dynamic-content"` polyfill is set, otherwise, it will only polyfill frames that are statically there at page load.
-
-The default is `["plugin-detect", "static-content", "dynamic-content"]`.
+If set to true, which is the default, ruffle will polyfill flash embeds. If set to false, ruffle will not &amp; you can only use the ruffle API.
 
 Ruffle must be loaded before any scripts that detect flash. This can be accomplished by placing the ruffle script tag in the `<head>`, such as immediately before the closing `</head>` tag.
 
@@ -115,7 +105,7 @@ window.RufflePlayer.config =
 
 # Browser extension
 
-The browser extension works in both Chrome and Firefox. Grab the [latest extension](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/extension/), unzip it to a folder, and install it using the following steps:
+The browser extension works in both Chrome and Firefox. Grab the [latest extension](https://github.com/ruffle-rs/ruffle/releases/), unzip it to a folder, and install it using the following steps:
 
 ## Chrome
 
@@ -129,3 +119,4 @@ The browser extension works in both Chrome and Firefox. Grab the [latest extensi
  * Click on This Firefox.
  * Click Load Temporary Add-on...
  * Select `manifest.json` from your extension folder.
+<b style="font-size:2em;">Note: The generic extension does not work correctly with firefox. To use the above steps with firefox, you must change the filename extension of the firefox extension from `.xpi` to `.zip` &amp; expand it to a folder. Alternatively, you can install the firefox extension by opening it with firefox if you enable unsigned extensions on a developer edition of firefox.</b>
