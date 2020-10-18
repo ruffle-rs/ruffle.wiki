@@ -119,4 +119,5 @@ The browser extension works in both Chrome and Firefox. Grab the [latest extensi
  * Click on This Firefox.
  * Click Load Temporary Add-on...
  * Select `manifest.json` from your extension folder.
+
 <b style="font-size:2em;">Note: The generic extension does not work correctly with firefox. To use the above steps with firefox, you must change the filename extension of the firefox extension from `.xpi` to `.zip` &amp; expand it to a folder. Alternatively, you can install the firefox extension by opening it with firefox if you enable unsigned extensions on a developer edition of firefox.</b>
