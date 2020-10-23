@@ -14,7 +14,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Chrome on Android
     * Firefox on Android
 
-A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Firefox and Chrome is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
+A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
 Grab a [nightly build](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/) and [read the usage page](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle) for instructions on how to test Ruffle.
 
