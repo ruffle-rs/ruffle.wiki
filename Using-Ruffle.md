@@ -10,6 +10,8 @@ Grab the [latest desktop player](https://github.com/ruffle-rs/ruffle/releases/) 
 ruffle test.swf
 ```
 
+If you receive an error message indicating a missing DLL on Windows, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
+
 # Web
 
 To test an SWF in the web client, you can visit the [web demo page](https://ruffle.rs/demo/), and load the SWF of your choice.
