@@ -24,7 +24,7 @@ For integrating Ruffle onto your own website:
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
-## Configure WASM MIME Type
+## Configure WebAssembly MIME Type
 
 Your webserver must serve any `.wasm` files with `application/wasm`, and sadly not all do by default. If you encounter the error `Incorrect response MIME type. Expected 'application/wasm'` then this is your problem.
 
