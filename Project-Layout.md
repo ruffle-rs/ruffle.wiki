@@ -1,10 +1,11 @@
 # Project Layout
 
  * [`core`](https://github.com/ruffle-rs/ruffle/tree/master/core): Core emulator code, shared among all platforms
- * [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
  * [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
+ * [`render`](https://github.com/ruffle-rs/ruffle/tree/master/render): Rendering backends code
+ * [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
  * [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
-   * [`demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/demo): The web demo page (served at https://ruffle.rs/demo)
+   * [`packages/demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/packages/demo): The web demo page (served at https://ruffle.rs/demo/)
 
 ## Core
 
@@ -16,26 +17,26 @@ The `swf` directory contains a library for reading and writing SWF files and Act
 
 ## Backends
 
-There are several different types of backends to handle platform-specific behavior. There is a trait defining the interface for each type of backend. In addition, a "null" backend is provided for "no-op" behavior during development (for example, [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/dbbeccaacd733bb8a63825279187412d99b5043a/core/src/backend/audio.rs#L38-L41) does not play any audio).
+There are several different types of backends to handle platform-specific behavior. There is a trait defining the interface for each type of backend. In addition, a "null" backend is provided for "no-op" behavior during development (for example, [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/90d1ae53b7b02d0760cdf20f38c7ebc93c3de7da/core/src/backend/audio.rs#L97-L104) does not play any audio).
 
-An instance of each backend type is passed into `Player` when it is created. `Player` uses trait objects to reference the backends, allowing for the backends to be dynamically chosen at runtime. 
+An instance of each backend type is passed into `Player` when it is created. `Player` uses trait objects to reference the backends, allowing for the backends to be dynamically chosen at runtime.
 
 ### Rendering backend
 
 The rendering backend handles drawing vector art, bitmaps, and text in whatever way suits the platform. The interface is defined by the [`RenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs) trait.
 
 Current rendering backends:
+ * Desktop
+   * [`WgpuRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/wgpu/src/lib.rs) (using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and [`wgpu`](https://github.com/gfx-rs/wgpu-rs) for rendering)
+ * Web
+   * [`WebCanvasRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/canvas/src/lib.rs) (using [HTML5 CanvasRenderingContext2d](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D))
+   * [`WebGlRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/webgl/src/lib.rs)
  * [`NullRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs)
- * [`GliumRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/render.rs) (desktop, using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and `glium` for rendering)
- * [`CanvasRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/render.rs) (web, using [HTML5 CanvasRenderingContext2d](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D))
 
 Potential future changes:
  * Desktop
-   * Drop [`glium`](https://github.com/glium/glium) in favor of [`gfx-hal`](https://github.com/gfx-rs/gfx)
-   * Add [Pathfinder](https://github.com/servo/pathfinder) backend
+   * Add [`Pathfinder`](https://github.com/servo/pathfinder) backend
    * Add software rendering backend?
- * Web
-   * Use `gfx-hal` and WebGL over canvas by default
 
 ### Audio backend
 
@@ -43,12 +44,10 @@ The audio backend controls the playback, mixing, and dynamic control of audio fr
 
 Current audio backends:
  * [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/audio.rs)
- * [`RodioAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/audio.rs) (desktop, using [`rodio`](https://github.com/RustAudio/rodio))
+ * [`CpalAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/audio.rs) (desktop, using [`cpal`](https://github.com/RustAudio/cpal))
  * [`WebAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/audio.rs) (web, using [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)).
 
 Potential future changes:
- * Desktop
-   * Drop `rodio` and use only [`cpal`](https://github.com/RustAudio/cpal), doing all the mixing ourselves.
  * Web
    * Decode audio on the fly and playback using [`ScriptProcessorNode`](https://developer.mozilla.org/en-US/docs/Web/API/ScriptProcessorNode). (possibly as an option).
    * Use [`AudioWorklet`](https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet) as they become standardized.
