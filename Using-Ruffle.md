@@ -4,10 +4,16 @@ You will also need an SWF file to run; try some [Ruffle approved test SWFs](http
 
 # Desktop
 
-Grab the [latest desktop player](https://github.com/ruffle-rs/ruffle/releases/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory and run the ruffle executable from the command line:
+Grab the [latest desktop player](https://github.com/ruffle-rs/ruffle/releases/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory using your Terminal or Command Prompt. If you're on Windows, run the Ruffle executable by typing this command:
 
 ```
 ruffle test.swf
+```
+
+If you're on Linux or Mac, use this command:
+
+```
+./ruffle test.swf
 ```
 
 If you receive an error message indicating a missing DLL on Windows, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
