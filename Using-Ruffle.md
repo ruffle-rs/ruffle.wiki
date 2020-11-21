@@ -148,3 +148,14 @@ The browser extension works in both Chrome and Firefox. Grab the [latest extensi
  * Select `manifest.json` from your extension folder.
 
 **Note: The generic extension does not work correctly with Firefox. To use the above steps with Firefox, you must change the filename extension of the Firefox extension from `.xpi` to `.zip` and expand it to a folder. Alternatively, you can install the Firefox extension by opening it with Firefox if you enable unsigned extensions on a developer edition of Firefox.**
+
+## Safari
+
+* Download and unzip the latest extension zip file
+* Launch the terminal and navigate to the unzipped folder
+* Run `xcrun safari-web-extension-converter .`
+* After the conversion has completed, click run on Xcode
+* In Safari Enable `Allow Unsigned Extensions` from the Develop Menu
+* Enable the extension by checking the box in `Safari -> Preferences -> Extensions`
+
+**Note: Converting the extension to be Safari compatible requires Xcode 12+ to be installed. For using the extension Safari 14+ is required**
