@@ -36,7 +36,7 @@ Your webserver must serve any `.wasm` files with `application/wasm`, and sadly n
 
 ### Apache
 
-Apache doesn't serve these files correctly by default, you will need to add this to your configuration and restart it:
+Apache doesn't serve these files correctly by default, you will need to add this to your configuration and reload it:
 
 ```
 AddType application/wasm .wasm
@@ -46,7 +46,7 @@ For more information please consult [the Apache documentation](https://httpd.apa
 
 ### NGINX
 
-NGINX doesn't serve these files correctly by default, you will need to add this to your configuration and restart it:
+NGINX doesn't serve these files correctly by default, you will need to add this to your configuration and reload it:
 
 ```
 types { application/wasm wasm; }
