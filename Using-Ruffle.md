@@ -79,7 +79,7 @@ To control whether polyfills are activated, you can use code like this:
 <script>
     window.RufflePlayer = window.RufflePlayer || {};
     window.RufflePlayer.config = {
-        "public_path": "path/to/ruffle/",
+        "publicPath": "path/to/ruffle/",
         "polyfills": true, // Whether polyfills should be run.
     };
 </script>
@@ -99,12 +99,12 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 ```html
 <script>
     window.RufflePlayer = window.RufflePlayer || {};
-    window.addEventListener("DOMContentLoaded", (event) => {
+    window.addEventListener("load", (event) => {
         const ruffle = window.RufflePlayer.newest();
-        const player = ruffle.create_player();
+        const player = ruffle.createPlayer();
         const container = document.getElementById("container");
         container.appendChild(player);
-        player.stream_swf_url("movie.swf");
+        player.load("movie.swf");
     });
 </script>
 <script src="path/to/ruffle/ruffle.js"></script>
@@ -123,8 +123,8 @@ Use the example below as a guide:
 ```javascript
 window.RufflePlayer = window.RufflePlayer || {};
 window.RufflePlayer.config = {
-    "public_path": "path/to/ruffle.js",
-    // public_path is set automatically by ruffle on initialization to be wherever
+    "publicPath": "path/to/ruffle.js",
+    // publicPath is set automatically by ruffle on initialization to be wherever
     // ruffle.js is included from, but can be changed here if desired.
 };
 ```
