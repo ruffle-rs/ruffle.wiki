@@ -63,11 +63,11 @@ The package scripts are built in the `pkg` folder.
 
 ```sh
 cd web/packages/extension/
-npm install
+npm run bootstrap
 npm run build
 ```
 
-Build files are placed in the `build` folder, which is an unpacked extension and can be loaded using the instructions in the extension section of the [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) wiki page.
+Build files are placed in the `packages/extension/dist` folder, which is `extension_chrome.zip` and `extension_firefox.xpi`. These are unpacked extensions and can be loaded using the instructions in the extension section of the [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) wiki page.
 
 ## Tests
 
