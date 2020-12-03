@@ -19,7 +19,7 @@ cargo run -- test.swf
 
 ```sh
 cd web/packages/selfhosted/
-npm install
+npm run bootstrap
 npm run build
 ```
 
@@ -35,7 +35,8 @@ The demo page is a quick way to test SWF content in Ruffle on the web.
 
 ```sh
 cd web/
-npm install
+npm run bootstrap
+npm run build
 npm run demo
 ```
 
