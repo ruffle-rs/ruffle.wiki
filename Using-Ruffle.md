@@ -1,26 +1,75 @@
-[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms.
+[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
 
 You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
+# Web Demo
+
+The easiest way to try out Ruffle is to visit the [web demo page](https://ruffle.rs/demo/), then click the `Browse...` button to load an SWF file of your choice. This works in any modern mobile or desktop browser, as long as you have an SWF file downloaded to your device.
+
+The [Internet Archive's Flash collection](https://archive.org/details/softwarelibrary_flash) has a constantly growing selection of Flash files running via Ruffle in your browser - no download required.
+
 # Desktop
 
-Grab the [latest desktop player](https://github.com/ruffle-rs/ruffle/releases/) for your desired platform. Extract the files to a directory of your choice, then navigate to that directory using your Terminal or Command Prompt. If you're on Windows, run the Ruffle executable by typing this command:
+Desktop builds of Ruffle are available for Windows, Mac and Linux. 
 
-```
-ruffle test.swf
-```
+## Windows
 
-If you're on Linux or Mac, use this command:
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_windows.zip`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
-```
-./ruffle test.swf
-```
+If you receive an error message indicating a missing DLL, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
 
-If you receive an error message indicating a missing DLL on Windows, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
+## MacOS
+
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_mac.tar.gz`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
+
+## Linux
+
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_linux.tar.gz`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
+
+## Command-line Usage
+
+After you have extracted the appropriate file for your platform, navigate to the extracted folder using your Terminal or Command Prompt. 
+
+If you're on Windows, type `ruffle filename.swf` to run an SWF, or type `ruffle --help` to see the rest of the command-line options.
+
+If you're on Linux or Mac, type `./ruffle filename.swf` to run an SWF, or type `./ruffle --help` to see the rest of the command-line options.
+
+# Browser Extension
+
+The browser extension works in Chrome, Firefox, and Safari 14+. Install the extension using the following steps:
+
+## Chrome
+
+ * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
+ * Unzip the downloaded file into a folder.
+ * Navigate to [`chrome://extensions/`](chrome://extensions/).
+ * Turn on Developer mode in the top right corner.
+ * Click Load unpacked.
+ * Select the extension folder.
+
+## Firefox
+
+ * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), **right-click** the link ending in `_firefox.xpi` and choose "Save Link As..."
+ * Navigate to [`about:debugging`](about:debugging).
+ * Click on This Firefox.
+ * Click Load Temporary Add-on...
+ * Select the .xpi file that you saved.
+
+The extension will only be loaded for the length of your browsing session. If you don't want to reinstall the extension every time you open Firefox, you'll need to use [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/).
+
+## Safari
+
+ * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
+ * Double-click the downloaded file to unzip it.
+ * Launch the terminal and navigate to the unzipped folder
+ * Run `xcrun safari-web-extension-converter .`
+ * After the conversion has completed, click run on Xcode
+ * In Safari Enable `Allow Unsigned Extensions` from the Develop Menu
+ * Enable the extension by checking the box in `Safari -> Preferences -> Extensions`
+
+**Note: Converting the extension to be Safari compatible requires Xcode 12+ to be installed. For using the extension Safari 14+ is required**
 
 # Web
-
-To test an SWF in the web client, you can visit the [web demo page](https://ruffle.rs/demo/), and load the SWF of your choice.
 
 For integrating Ruffle onto your own website:
 
@@ -129,33 +178,3 @@ window.RufflePlayer.config = {
 };
 ```
 
-# Browser extension
-
-The browser extension works in both Chrome and Firefox. Grab the [latest extension](https://github.com/ruffle-rs/ruffle/releases/), unzip it to a folder, and install it using the following steps:
-
-## Chrome
-
- * Navigate to [`chrome://extensions/`](chrome://extensions/).
- * Turn on Developer mode in the top right corner.
- * Click Load unpacked.
- * Select the extension folder.
-
-## Firefox
-
- * Navigate to [`about:debugging`](about:debugging).
- * Click on This Firefox.
- * Click Load Temporary Add-on...
- * Select `manifest.json` from your extension folder.
-
-**Note: The generic extension does not work correctly with Firefox. To use the above steps with Firefox, you must change the filename extension of the Firefox extension from `.xpi` to `.zip` and expand it to a folder. Alternatively, you can install the Firefox extension by opening it with Firefox if you enable unsigned extensions on a developer edition of Firefox.**
-
-## Safari
-
-* Download and unzip the latest extension zip file
-* Launch the terminal and navigate to the unzipped folder
-* Run `xcrun safari-web-extension-converter .`
-* After the conversion has completed, click run on Xcode
-* In Safari Enable `Allow Unsigned Extensions` from the Develop Menu
-* Enable the extension by checking the box in `Safari -> Preferences -> Extensions`
-
-**Note: Converting the extension to be Safari compatible requires Xcode 12+ to be installed. For using the extension Safari 14+ is required**
