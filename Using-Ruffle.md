@@ -86,11 +86,13 @@ Your webserver must serve any `.wasm` files with `application/wasm`, and sadly n
 
 ### Apache
 
-Apache doesn't serve these files correctly by default, you will need to add this to your configuration and reload it:
+Apache doesn't serve these files correctly by default, you will need to add this to your `httpd.conf` configuration file and reload it:
 
 ```
 AddType application/wasm .wasm
 ```
+
+If you do not have access to the server's `httpd.conf` or don't want this change to apply to your entire server, you can instead add the line to a `.htaccess` file on the path where Ruffle's files are located.
 
 For more information please consult [the Apache documentation](https://httpd.apache.org/docs/2.4/mod/mod_mime.html#addtype).
 
