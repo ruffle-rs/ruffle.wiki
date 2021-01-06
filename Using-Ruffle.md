@@ -169,7 +169,7 @@ window.RufflePlayer.config = {
 };
 ```
 
-If you use the Ruffle JavaScript API, then it's also possible to specify a per-instance that will override the global settings:
+If you use the Ruffle JavaScript API, then it's also possible to specify a per-instance config that will override the global settings:
 
 ```javascript
 let player = ruffle.createPlayer();
@@ -192,6 +192,6 @@ player.config = {
 
 `unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
 - "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it, so audio is resumed.
-- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the game area resumes audio.
+- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio.
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
