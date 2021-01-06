@@ -115,32 +115,15 @@ Check to see if Ruffle works without any configuration changes. If you encounter
 
 ## Polyfill
 
-Ruffle will automatically replace any old-style Flash embeds on websites with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. All you need to do is include the following script tag before the closing `</body>` tag on the desired webpage:
+Ruffle will automatically replace any old-style Flash embeds on websites with Ruffle players. This is ideal for someone looking to preserve a legacy website with a minimum amount of work. All you need to do is include the following script tag on the desired webpage:
 
 ```html
 <script src="path/to/ruffle/ruffle.js"></script>
 ```
 
-Both Static and Dynamic Flash embeds on the page should now be replaced with Ruffle.
+If you embed SWF content using JavaScript libraries such as SWFObject, then this tag should be placed as the first script tag in the `<head>`, so Ruffle will be able to install its plugin spoof in time. In any other case, it's good practice to add the script before the closing `</body>` tag .
 
-### Advanced Usage
-
-To control whether polyfills are activated, you can use code like this:
-
-```html
-<script>
-    window.RufflePlayer = window.RufflePlayer || {};
-    window.RufflePlayer.config = {
-        "publicPath": "path/to/ruffle/",
-        "polyfills": true, // Whether polyfills should be run.
-    };
-</script>
-<script src="path/to/ruffle/ruffle.js"></script>
-```
-
-If set to true, which is the default, ruffle will polyfill flash embeds. If set to false, ruffle will not and you can only use the ruffle API.
-
-Ruffle must be loaded before any scripts that detect flash. This can be accomplished by placing the ruffle script tag in the `<head>`, such as immediately before the closing `</head>` tag.
+Any Flash embed on the page should now be replaced with Ruffle.
 
 ## JavaScript API
 
@@ -164,20 +147,41 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 
 `RufflePlayer` is a DOM object that can be attached and resized as desired.
 
-### Config Options
+## Configuration Options
 
-Different configuration options exists to be modified after a `RufflePlayer` object is created. The list of options is currently short, but will be updated as development continues.
+Different configuration options exist to be modified after a `RufflePlayer` object is created.
 
 To specify configuration option values simply set `window.RufflePlayer.config` to a JavaScript literal object with the default values you'd like to change after initializing `RufflePlayer` object.
 
-Use the example below as a guide:
+The example below lists all the available options with their default value:
 
 ```javascript
 window.RufflePlayer = window.RufflePlayer || {};
 window.RufflePlayer.config = {
-    "publicPath": "path/to/ruffle.js",
-    // publicPath is set automatically by ruffle on initialization to be wherever
-    // ruffle.js is included from, but can be changed here if desired.
+    // Config affecting the whole page
+    "publicPath": undefined,
+    "polyfills": true,
+
+    // Config affecting files only
+    "autoplay": "auto",
+    "unmuteOverlay": "visible",
+    "upgradeToHttps": window.location.protocol === "https:",
 };
 ```
 
+### Options
+
+`publicPath` A string, automatically set by Ruffle on initialization to be wherever `ruffle.js` is included from. This option should only be specified if you encounter issues loading Ruffle. Note that the path must NOT include the file name.
+
+`polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the JavaScript API, then you probably won't need this.
+
+`autoplay` A string, indicating how files should start playing. Possible values are:
+- "auto": Ruffle checks if the user's browser allows audio autoplay. If it is, then the file is automatically played, otherwise a button is displayed.
+- "off": Ruffle displays a button that the user has to click to actually play the file.
+- "on": Ruffle plays the file, even if the user's browser doesn't allow audio autoplay.
+
+`unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
+- "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it, so audio is resumed.
+- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the game area resumes audio.
+
+`upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol.
