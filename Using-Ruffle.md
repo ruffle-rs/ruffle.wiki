@@ -158,11 +158,11 @@ The example below lists all the available options with their default value:
 ```javascript
 window.RufflePlayer = window.RufflePlayer || {};
 window.RufflePlayer.config = {
-    // Config affecting the whole page
+    // Options affecting the whole page
     "publicPath": undefined,
     "polyfills": true,
 
-    // Config affecting files only
+    // Options affecting files only
     "autoplay": "auto",
     "unmuteOverlay": "visible",
     "letterbox": "fullscreen",
