@@ -127,7 +127,7 @@ Any Flash embed on the page should now be replaced with Ruffle. If Ruffle fails 
 
 ## JavaScript API
 
-The Ruffle JavaScript API can be used to create Ruffle instances directly. This is ideal for anyone that wants to create embeds dynamically and get more control over Ruffle.
+The Ruffle JavaScript API can be used to create Ruffle instances directly. This is ideal for anyone who wants to create embeds dynamically and get more control over Ruffle.
 
 Here is an example of using the Ruffle JavaScript API to play back an SWF file called `movie.swf` located in our web server's root directory. Paste the following script onto your website before the closing `</body>` tag:
 
@@ -149,11 +149,11 @@ This should create an instance of `RufflePlayer` which can be attached and resiz
 
 ## Configuration Options
 
-Different configuration options exist, affecting Ruffle's behavior as a whole or files specifically.
+Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
 
-To specify configuration option values, simply set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use, after initializing `RufflePlayer` object. This is a global setting and as such, it will affect all files hosted on a same page.
+To specify configuration option values, simply initialize the `RufflePlayer` object as usual, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page.
 
-The example below lists all the available options with their default value:
+The example below lists all of the available options with their default values:
 
 ```javascript
 window.RufflePlayer = window.RufflePlayer || {};
@@ -180,24 +180,24 @@ player.config = {
 };
 ```
 
-### Options
+### List of Options
 
 `publicPath` A string, automatically set by Ruffle on initialization to be wherever `ruffle.js` is included from. This option should only be specified if you encounter issues loading Ruffle. Note that the path must NOT include any file name.
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
 
 `autoplay` A string, indicating how files should start playing. Possible values are:
-- "auto": Ruffle checks if the user's browser allows audio autoplay. If it is, then the file is automatically played, otherwise a button is displayed.
+- "auto": Ruffle checks if the user's browser allows audio autoplay. If it does, then the file is automatically played, otherwise a button is displayed.
 - "off": Ruffle always displays a button that the user has to click to actually play the file.
 - "on": Ruffle always plays the file, even if the user's browser doesn't allow audio autoplay.
 
 `unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
-- "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it, so audio is resumed.
-- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio.
+- "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it to resume audio playback.
+- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio playback.
 
-`letterbox` A string, used to indicate how Ruffle should care about areas outside the movie stage. Possible values are:
+`letterbox` A string, used to indicate how Ruffle should handle areas outside the movie stage. Possible values are:
 - "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
-- "off": Letterboxing is disabled, so areas outside the movie stage are always be visible. This matches Flash behavior.
-- "on": Letterboxing is enabled when the container aspect ratio doesn't match the movie's aspect ratio.
+- "off": Letterboxing is disabled, so areas outside the movie stage are always be visible. This matches Flash Player's behavior.
+- "on": Letterboxing is enabled when the container's aspect ratio doesn't match the movie's aspect ratio.
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
