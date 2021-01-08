@@ -196,8 +196,8 @@ player.config = {
 - "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio.
 
 `letterbox` A string, used to indicate how Ruffle should care about areas outside the movie stage. Possible values are:
+- "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
 - "off": Letterboxing is disabled, so areas outside the movie stage are always be visible. This matches Flash behavior.
 - "on": Letterboxing is enabled when the container aspect ratio doesn't match the movie's aspect ratio.
-- "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
