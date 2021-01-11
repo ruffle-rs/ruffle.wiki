@@ -201,6 +201,6 @@ player.config = {
 - "off": Letterboxing is disabled, so areas outside the movie stage are always be visible. This matches Flash Player's behavior.
 - "on": Letterboxing is enabled when the container's aspect ratio doesn't match the movie's aspect ratio.
 
-`warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message about unsupported content in a loaded movie is detected - at the time of writing, this is about movies made with ActionScript 3 (running on AVM2).
+`warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message is displayed when loading a movie with unsupported content. At the time of writing, this message applies to movies made with ActionScript 3 (running on AVM2).
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
