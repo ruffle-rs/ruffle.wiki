@@ -145,7 +145,7 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 <script src="path/to/ruffle/ruffle.js"></script>
 ```
 
-This should create an instance of `RufflePlayer` which can be attached and resized as desired. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
+`player` is a DOM object which can be attached and resized as desired. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
 
 ## Configuration Options
 
@@ -165,6 +165,7 @@ window.RufflePlayer.config = {
     // Options affecting files only
     "autoplay": "auto",
     "unmuteOverlay": "visible",
+    "backgroundColor": null,
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
     "upgradeToHttps": window.location.protocol === "https:",
@@ -195,6 +196,8 @@ player.config = {
 `unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
 - "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it to resume audio playback.
 - "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio playback.
+
+`backgroundColor` A string, controlling the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If `null` is specified, then the background color of the SWF file is used.
 
 `letterbox` A string, used to indicate how Ruffle should handle areas outside the movie stage. Possible values are:
 - "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
