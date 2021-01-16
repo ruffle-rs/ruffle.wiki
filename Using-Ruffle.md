@@ -106,6 +106,10 @@ types { application/wasm wasm; }
 
 For more information please consult [the NGINX documentation](https://nginx.org/en/docs/http/ngx_http_core_module.html#types).
 
+### LiteSpeed
+
+Web Admin Console → Server → General → General Settings → MIME Settings → click “mime.properties” → Add → Enter 'wasm' and 'application/wasm' → Save.
+
 ### Other HTTP Servers
 
 Check to see if Ruffle works without any configuration changes. If you encounter the `Incorrect response MIME type. Expected 'application/wasm'` error then please do the following:
