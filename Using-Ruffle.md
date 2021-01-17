@@ -49,7 +49,7 @@ The browser extension works in Chrome, Firefox, and Safari 14+. Install the exte
 
 ## Firefox
 
- * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), **right-click** the link ending in `_firefox.xpi` and choose "Save Link As..."
+ * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), **right-click** the link for Firefox (ending in `_firefox.xpi`) and choose "Save Link As..."
  * Navigate to [`about:debugging`](about:debugging).
  * Click on This Firefox.
  * Click Load Temporary Add-on...
