@@ -173,6 +173,7 @@ window.RufflePlayer.config = {
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
     "upgradeToHttps": window.location.protocol === "https:",
+    "logLevel": "error",
 };
 ```
 
@@ -211,3 +212,5 @@ player.config = {
 `warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message is displayed when loading a movie with unsupported content. At the time of writing, this message applies to movies made with ActionScript 3 (running on AVM2).
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
+
+`logLevel` A string, indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
