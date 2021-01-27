@@ -75,47 +75,8 @@ For integrating Ruffle onto your own website:
 
 * Download the latest [Ruffle nightly build for web](https://github.com/ruffle-rs/ruffle/releases/).
 * Extract it into a directory on your web server.
-    * (**Note:** If you are using Python to spin up an HTTP server please use Python `3.8.*` as previous versions of Python do not support the WebAssembly MIME type.)
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
-
-<a name="configure-wasm-mime-type"></a>
-## Configure WebAssembly MIME Type
-
-Your webserver must serve any `.wasm` files with `application/wasm`, and sadly not all do by default. If you encounter the error `Incorrect response MIME type. Expected 'application/wasm'` then this is your problem.
-
-### Apache
-
-Apache doesn't serve these files correctly by default, you will need to add this to your `httpd.conf` configuration file and reload it:
-
-```
-AddType application/wasm .wasm
-```
-
-If you do not have access to the server's `httpd.conf` or don't want this change to apply to your entire server, you can instead add the line to a `.htaccess` file on the path where Ruffle's files are located.
-
-For more information please consult [the Apache documentation](https://httpd.apache.org/docs/2.4/mod/mod_mime.html#addtype).
-
-### NGINX
-
-NGINX doesn't serve these files correctly by default, you will need to add this to your configuration and reload it:
-
-```
-types { application/wasm wasm; }
-```
-
-For more information please consult [the NGINX documentation](https://nginx.org/en/docs/http/ngx_http_core_module.html#types).
-
-### LiteSpeed
-
-Web Admin Console → Server → General → General Settings → MIME Settings → click “mime.properties” → Add → Enter 'wasm' and 'application/wasm' → Save.
-
-### Other HTTP Servers
-
-Check to see if Ruffle works without any configuration changes. If you encounter the `Incorrect response MIME type. Expected 'application/wasm'` error then please do the following:
-
-* Consult the documentation of your server software to see how to add custom MIME types. You want to set `.wasm` files to `application/wasm`.
-* Inform us over at [issue #400](https://github.com/ruffle-rs/ruffle/issues/400) with your HTTP server software name & version, so we can amend this documentation and help future users.
 
 ## Polyfill
 
@@ -214,3 +175,41 @@ player.config = {
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
 
 `logLevel` A string, indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
+
+<a name="configure-wasm-mime-type"></a>
+## Configure WebAssembly MIME Type
+
+For best performance, your webserver should serve any `.wasm` files with `application/wasm`, and sadly not all do by default. If you encounter the error `WebAssembly.instantiateStreaming failed because your server does not serve wasm with application/wasm MIME type.`, then your webserver is not properly configured.
+
+### Apache
+
+Apache doesn't serve these files correctly by default, you will need to add this to your `httpd.conf` configuration file and reload it:
+
+```
+AddType application/wasm .wasm
+```
+
+If you do not have access to the server's `httpd.conf` or don't want this change to apply to your entire server, you can instead add the line to a `.htaccess` file on the path where Ruffle's files are located.
+
+For more information please consult [the Apache documentation](https://httpd.apache.org/docs/2.4/mod/mod_mime.html#addtype).
+
+### NGINX
+
+NGINX doesn't serve these files correctly by default, you will need to add this to your configuration and reload it:
+
+```
+types { application/wasm wasm; }
+```
+
+For more information please consult [the NGINX documentation](https://nginx.org/en/docs/http/ngx_http_core_module.html#types).
+
+### LiteSpeed
+
+Web Admin Console → Server → General → General Settings → MIME Settings → click “mime.properties” → Add → Enter 'wasm' and 'application/wasm' → Save.
+
+### Other HTTP Servers
+
+Check to see if Ruffle works without any configuration changes. If you encounter the `Incorrect response MIME type. Expected 'application/wasm'` error then please do the following:
+
+* Consult the documentation of your server software to see how to add custom MIME types. You want to set `.wasm` files to `application/wasm`.
+* Inform us over at [issue #400](https://github.com/ruffle-rs/ruffle/issues/400) with your HTTP server software name & version, so we can amend this documentation and help future users.
