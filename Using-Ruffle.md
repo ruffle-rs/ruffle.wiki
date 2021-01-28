@@ -116,7 +116,7 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
 
-To specify configuration option values, simply initialize the `RufflePlayer` object as usual, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page.
+To specify configuration option values, simply initialize the `window.RufflePlayer` object as usual, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page.
 
 The example below lists all of the available options with their default values:
 
@@ -133,6 +133,7 @@ window.RufflePlayer.config = {
     "backgroundColor": null,
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
+    "contextMenu": true,
     "upgradeToHttps": window.location.protocol === "https:",
     "logLevel": "error",
 };
@@ -171,6 +172,8 @@ player.config = {
 - "on": Letterboxing is enabled when the container's aspect ratio doesn't match the movie's aspect ratio.
 
 `warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message is displayed when loading a movie with unsupported content. At the time of writing, this message applies to movies made with ActionScript 3 (running on AVM2).
+
+`contextMenu` A boolean, indicating whether a context menu should be shown when right-clicking a Ruffle instance.
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
 
