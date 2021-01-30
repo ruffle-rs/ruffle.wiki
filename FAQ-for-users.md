@@ -6,6 +6,7 @@ Ruffle is a project that allows running Flash content without the official playe
 ### Why did I get a message about unsupported content?
 
 Currently Ruffle only supports games written in ActionScript 1 and 2. This includes all games before 2006 and only some games released later.
+
 Unfortunately, your content was using Actionscript 3, which Ruffle does not yet support.
 
 ### When will this work?
