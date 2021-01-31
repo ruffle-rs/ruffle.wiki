@@ -110,7 +110,29 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 <script src="path/to/ruffle/ruffle.js"></script>
 ```
 
-`player` is a DOM object which can be attached and resized as desired. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
+`player` is a DOM object which can be attached and resized as desired using native JavaScript features. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
+
+### Advanced usage
+
+The `load` method also accepts a JavaScript object as an argument. The example below lists all of the valid keys with their default values:
+
+```javascript
+player.load({
+    url: "", // A string, indicating the SWF file to load (e.g. "movie.swf").
+    parameters: "", // Also known as "flashvars", this is a string indicating values that may be passed to and loaded by the movie (e.g. "key1=value1&key2=value2").
+    allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
+};
+```
+
+The `load` method returns a promise. This means you can do specific actions depending on the file loading succeeds or fails. Here's an example:
+
+```javascript
+player.load("movie.swf").then(() => {
+    console.info("Ruffle successfully loaded the file");
+}).catch((e) => {
+    console.error(`Ruffle failed to load the file: ${e}`);
+});
+```
 
 ## Configuration Options
 
@@ -208,7 +230,7 @@ For more information please consult [the NGINX documentation](https://nginx.org/
 
 ### LiteSpeed
 
-Web Admin Console → Server → General → General Settings → MIME Settings → click “mime.properties” → Add → Enter 'wasm' and 'application/wasm' → Save.
+Follow these steps: Web Admin Console → Server → General → General Settings → MIME Settings → click “mime.properties” → Add → Enter 'wasm' and 'application/wasm' → Save.
 
 ### Other HTTP Servers
 
