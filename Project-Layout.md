@@ -54,7 +54,12 @@ Potential future changes:
 
 ## UI Backend
 
-Not yet implemented. This backend will handle things such as changing mouse pointer state.
+The user interface backend handle things such as keyboard and mouse events and changing mouse pointer state. The interface is defined by the [`UiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs) trait.
+
+Current UI backends:
+ * [`NullUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs)
+ * [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/ui.rs) (desktop)
+ * [`WebUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/ui.rs) (web)
 
 ## Navigator Backend
 
