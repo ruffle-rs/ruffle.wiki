@@ -1,6 +1,6 @@
 ### What is Ruffle?
 
-Flash Player has been removed from browsers in 2021. As of now, the only ways of using the official player is using desktop players, alternative browsers or obsolete versions of browsers.
+Flash Player has been [removed from browsers in 2021](https://www.adobe.com/products/flashplayer/end-of-life.html). As of now, the only ways of using the official player is using desktop players, alternative browsers or obsolete versions of browsers.
 Ruffle is a project that allows running Flash content in the browser without the official player.
 
 ### Why did I get a message about unsupported content?
