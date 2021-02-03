@@ -2,17 +2,30 @@ Ruffle is a [Flash Player](https://www.adobe.com/products/flashplayer.html) emul
 
 Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play them back just as the Flash Player does. Ruffle can run on the desktop as a standalone application or in a web browser using WebAssembly. The following platforms are currently supported:
 
- * Desktop
-    * Windows
-    * macOS
-    * Linux
- * Web
-    * Chrome
-    * Firefox
+## Desktop ##
+ * Windows
+ * macOS
+ * Linux
+    * Requires Vulkan support
+
+## Web ##
+ * Officially supported:
+    * Chrome v87 or higher
+    * Edge v87 or higher
+    * Firefox v84 or higher
     * Safari on macOS
     * Safari on iOS
     * Chrome on Android
     * Firefox on Android
+ * Not officially supported, but may work:
+    * Brave
+    * Opera
+    * Pale Moon
+    * Waterfox G3
+ * Not officially supported, and does not work:
+    * Internet Explorer
+    * Tor Browser
+    * Waterfox Classic
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
