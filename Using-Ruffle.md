@@ -121,7 +121,7 @@ player.load({
     url: "", // A string, indicating the SWF file to load (e.g. "movie.swf").
     parameters: "", // Also known as "flashvars", this is a string indicating values that may be passed to and loaded by the movie (e.g. "key1=value1&key2=value2").
     allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
-};
+});
 ```
 
 The `load` method returns a promise. This means you can do specific actions depending on the file loading succeeds or fails. Here's an example:
