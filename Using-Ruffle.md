@@ -110,7 +110,9 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 <script src="path/to/ruffle/ruffle.js"></script>
 ```
 
-`player` is a DOM object which can be attached and resized as desired using native JavaScript features. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
+`player` is a DOM object which can be attached and resized as desired using native JavaScript features. For instance, to create a player with a width of 600px and an height of 400px, all you need to do is: `player.style.width = "600px"; player.style.height = "400px";`
+
+If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
 
 ### Advanced usage
 
