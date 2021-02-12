@@ -16,3 +16,7 @@ Development is in progress, but as of now, minimal support will take at least se
 ### What if I really want to play this content?
 
 While you can no longer run Flash Player in modern browsers, you can still run SWF files in the official desktop Flash Player. You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/), [Lightspark](https://lightspark.github.io/) or alternative browsers that still support Flash like [Waterfox](https://www.waterfox.net/).
+
+### How do I sponsor this project?
+
+You could sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs)
