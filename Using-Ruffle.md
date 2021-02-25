@@ -42,15 +42,17 @@ The browser extension works in Chrome, Firefox, and Safari 14+. Install the exte
 
  * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
  * Unzip the downloaded file into a folder.
- * Navigate to [`chrome://extensions/`](chrome://extensions/).
- * Turn on Developer mode in the top right corner.
- * Click Load unpacked.
- * Select the extension folder.
+ * Type [`chrome://extensions/`](chrome://extensions/) into Chrome's address bar, then press Enter.
+ * Turn on Developer Mode in the top right corner.
+ * Click "Load unpacked."
+ * Select the folder containing the unzipped extension files.
+
+These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
 
 ## Firefox
 
  * On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), **right-click** the link for Firefox (ending in `_firefox.xpi`) and choose "Save Link As..."
- * Navigate to [`about:debugging`](about:debugging).
+ * Type [`about:debugging`](about:debugging) into Firefox's address bar, then press Enter.
  * Click on This Firefox.
  * Click Load Temporary Add-on...
  * Select the .xpi file that you saved.
