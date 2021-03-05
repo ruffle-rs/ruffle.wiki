@@ -22,6 +22,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Opera
     * Pale Moon
     * Waterfox G3
+    * Kiwi Browser (user needs to enable a flag to make WebAssembly work, see https://github.com/kiwibrowser/src/issues/197#issuecomment-706790668)
  * Not officially supported, and does not work:
     * Internet Explorer
     * Tor Browser
