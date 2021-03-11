@@ -18,7 +18,7 @@ cargo run -- test.swf
 - Navigate to your cloned repository's main directory and build with the following commands:
 
 ```sh
-cd web/packages/selfhosted/
+cd web/
 npm run bootstrap
 npm run build
 ```
