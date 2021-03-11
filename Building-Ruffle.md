@@ -62,7 +62,7 @@ The package scripts are built in the `pkg` folder.
 - Navigate to your cloned repository's main directory and build with the following commands:
 
 ```sh
-cd web/packages/extension/
+cd web/
 npm run bootstrap
 npm run build
 ```
