@@ -1,11 +1,11 @@
 # Project Layout
 
- * [`core`](https://github.com/ruffle-rs/ruffle/tree/master/core): Core emulator code, shared among all platforms
- * [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
- * [`render`](https://github.com/ruffle-rs/ruffle/tree/master/render): Rendering backends code
- * [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
- * [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
-   * [`packages/demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/packages/demo): The web demo page (served at https://ruffle.rs/demo/)
+* [`core`](https://github.com/ruffle-rs/ruffle/tree/master/core): Core emulator code, shared among all platforms
+* [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
+* [`render`](https://github.com/ruffle-rs/ruffle/tree/master/render): Rendering backends code
+* [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
+* [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
+  * [`packages/demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/packages/demo): The web demo page (served at https://ruffle.rs/demo/)
 
 ## Core
 
@@ -26,41 +26,45 @@ An instance of each backend type is passed into `Player` when it is created. `Pl
 The rendering backend handles drawing vector art, bitmaps, and text in whatever way suits the platform. The interface is defined by the [`RenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs) trait.
 
 Current rendering backends:
- * Desktop
-   * [`WgpuRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/wgpu/src/lib.rs) (using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and [`wgpu`](https://github.com/gfx-rs/wgpu-rs) for rendering)
- * Web
-   * [`WebCanvasRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/canvas/src/lib.rs) (using [HTML5 CanvasRenderingContext2d](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D))
-   * [`WebGlRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/webgl/src/lib.rs)
- * [`NullRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs)
+* Desktop
+  * [`WgpuRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/wgpu/src/lib.rs) (using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and [`wgpu`](https://github.com/gfx-rs/wgpu-rs) for rendering)
+* Web
+  * [`WebCanvasRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/canvas/src/lib.rs) (using [`CanvasRenderingContext2D`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D))
+  * [`WebGlRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/webgl/src/lib.rs) (using [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API))
+  * [`NullRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs)
 
 Potential future changes:
- * Desktop
-   * Add [`Pathfinder`](https://github.com/servo/pathfinder) backend
-   * Add software rendering backend?
+* Desktop
+  * Add [`Pathfinder`](https://github.com/servo/pathfinder) backend.
+  * Add software rendering backend?
 
 ### Audio backend
 
 The audio backend controls the playback, mixing, and dynamic control of audio from the SWF file. The interface is defined by the [`AudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/audio.rs) trait.
 
 Current audio backends:
- * [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/audio.rs)
- * [`CpalAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/audio.rs) (desktop, using [`cpal`](https://github.com/RustAudio/cpal))
- * [`WebAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/audio.rs) (web, using [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)).
+* [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/audio.rs)
+* [`CpalAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/audio.rs) (desktop, using [`cpal`](https://github.com/RustAudio/cpal))
+* [`WebAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/audio.rs) (web, using [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)).
 
 Potential future changes:
- * Web
-   * Decode audio on the fly and playback using [`ScriptProcessorNode`](https://developer.mozilla.org/en-US/docs/Web/API/ScriptProcessorNode). (possibly as an option).
-   * Use [`AudioWorklet`](https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet) as they become standardized.
+* Web
+  * Use [`AudioWorklet`](https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet) as they become standardized.
 
-## UI Backend
+### UI Backend
 
-The user interface backend handle things such as keyboard and mouse events and changing mouse pointer state. The interface is defined by the [`UiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs) trait.
+The user interface backend handles things such as keyboard and mouse events and changing mouse pointer state. The interface is defined by the [`UiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs) trait.
 
 Current UI backends:
- * [`NullUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs)
- * [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/ui.rs) (desktop)
- * [`WebUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/ui.rs) (web)
+* [`NullUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs)
+* [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/ui.rs) (desktop)
+* [`WebUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/ui.rs) (web)
 
-## Navigator Backend
+### Navigator Backend
 
-Not yet implemented. This backend will handle things such as loading external content, HTTP calls, or browsing to different pages.
+The navigator backend handles things such as loading external content, HTTP calls, or browsing to different pages. The interface is defined by the [`NavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/navigator.rs) trait.
+
+Current navigator backends:
+* [`NullNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/navigator.rs)
+* [`ExternalNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/navigator.rs) (desktop)
+* [`WebNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/navigator.rs) (web)
