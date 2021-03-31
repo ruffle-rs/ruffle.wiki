@@ -117,11 +117,11 @@ A simple interpreter would be built initially, and this is probably enough to ru
 
 New features could be added to improve the playback of legacy SWF content:
 
- * Touch and gamepad support for legacy content before AS3 APIs existed
- * Rebindable keyboard config
- * Fixes for site-locked and http <-> https cross-origin problems (URLs could dynamically be swapped out by the player)
- * Full-screen support for all content
- * Save states
+* [ ] Touch and gamepad support for legacy content before AS3 APIs existed
+* [ ] Rebindable keyboard config
+* [ ] Fixes for site-locked and http <-> https cross-origin problems (URLs could dynamically be swapped out by the player)
+* [x] Full-screen support for all content
+* [ ] Save states
 
 # Advanced features
 
