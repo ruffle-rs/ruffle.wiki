@@ -36,19 +36,18 @@ If you're on Linux or Mac, type `./ruffle filename.swf` to run an SWF, or type `
 
 # Browser Extension
 
-The browser extension works in Chrome, Firefox, and Safari 14+.
-
-Before you can install the extension, you must either download the [latest release](https://github.com/ruffle-rs/ruffle/releases) or [build it yourself](https://github.com/ruffle-rs/ruffle/blob/master/web/README.md).
+The browser extension works in Chrome, Firefox, and Safari 14+. Install the extension using the following steps:
 
 ### Chrome
 
 These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
 
-- Navigate to `chrome://extensions/`.
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
+- Type `chrome://extensions/` into Chrome's address bar, then press Enter.
 - Turn on Developer mode in the top-right corner.
-- Drag and drop the `*_extension.zip` file into the page.
+- Drag and drop the downloaded ZIP file into the page.
 
-Alternatively, loading unpacked can save time during development:
+Alternatively, if you're a developer, you can save some time by following these instructions:
 
 - Navigate to `chrome://extensions/`.
 - Turn on Developer mode in the top-right corner.
@@ -58,7 +57,8 @@ Alternatively, loading unpacked can save time during development:
 
 ### Firefox
 
-- Click the link for the Firefox extension, the browser will just prompt you to install it.
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/) page, click the link for Firefox (ending in `_firefox.xpi`).
+- Firefox will prompt you to install the extension.
 
 ### Safari
 
