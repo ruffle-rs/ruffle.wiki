@@ -58,12 +58,7 @@ Alternatively, loading unpacked can save time during development:
 
 ### Firefox
 
-We do not yet have a signed release of the extension, so you must load it as a temporary extension.
-
-- Navigate to `about:debugging`.
-- Click on "This Firefox".
-- Click "Load Temporary Add-on...".
-- Select the `.xpi` file.
+- Click the link for the Firefox extension, the browser will just prompt you to install it.
 
 ### Safari
 
