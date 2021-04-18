@@ -100,3 +100,15 @@ Reserved           UB[4]
 SendVarsFlag       UB[2]
 ```
 
+# AVM2
+
+## Variable-length encoding and `s32`
+(AVM2 p.18)
+
+When reading an variable-length encoded `s32`, no sign-extension is done. The value is read as a variable-length `u32` and reinterpreted as signed. This means that any negative integer must takes up the full 5 bytes.
+
+`0b0100_0000` as an `s32` is `64`, not as `-64`.
+`0b0000_0000 0b0100_0000` as an `s32` is `8192`, not as `-8192`.
+`0b0000_0000 0b0000_0000 0b0000_0000 0b0000_0000 0b0000_1000` is `-2147483648`.
+
+https://github.com/adobe/avmplus/blob/858d034a3bd3a54d9b70909386435cf4aec81d21/core/AbcParser-inlines.h#L17-L50
