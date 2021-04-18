@@ -245,3 +245,8 @@ Check to see if Ruffle works without any configuration changes. If you encounter
 
 * Consult the documentation of your server software to see how to add custom MIME types. You want to set `.wasm` files to `application/wasm`.
 * Inform us over at [issue #400](https://github.com/ruffle-rs/ruffle/issues/400) with your HTTP server software name & version, so we can amend this documentation and help future users.
+
+<a name="configure-wasm-csp"></a>
+## Configure Content Security Policy
+
+If your website uses a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), then you must ensure that the `script-src` directive includes `'unsafe-eval'`. Ruffle uses WebAssembly, and without `script-src: 'unsafe-eval'`, [Chrome will not allow WebAssembly compilation](https://github.com/WebAssembly/content-security-policy/issues/7).
