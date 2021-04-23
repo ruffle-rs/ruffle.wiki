@@ -1,4 +1,4 @@
-This page is a list of weird behaviors in the official Flash Player that we don't quite understand and require investigation. This also includes behavior that varies between different version of the Flash Player. Spooky! 👻
+This page is a list of weird or buggy behaviors in the official Flash Player. Many of these issues are not well understood and require investigation. This also includes behavior that varies between different version of the Flash Player. Spooky! 👻
 
 # AVM1
 
@@ -8,7 +8,7 @@ If a `DefineFunction2` function on the root timeline tries to preload `_parent` 
 
 ## `NaN == NaN` is true
 
-`NaN == NaN` returns true in AVM1 depending on the version of the Flash Player. Flash Player 6 and below(?) properly returns false. Higher versions return true.
+`NaN == NaN` returns true in AVM1 depending on the version of the Flash Player. Flash Player 6 and below(?) properly returns false. Higher versions return true. This is not affected by the SWF version.
 
 ## `NaN.toString(base)` returns garbage for non-decimal bases
 
@@ -22,3 +22,11 @@ This depends on the version of the Flash Player, regardless of SWF version. It s
 ## `o` is `null`
 
 `trace(o)` will print `null` instead of the expected `undefined`.
+
+# AVM2
+
+## stage.transform
+
+`stage.x`, `stage.scaleX` throw an error when accessed. However, `stage.transform` is still accessible. Changing `stage.transform.matrix` does transform vector art on the stage, but other objects such as TextFields are not affected!
+
+Addtionally, `stage.transform.concatenatedMatrix` doesn't return an identity matrix by default. It returns a scale matrix depending on the stage quality level, e.g. High stage quality is 4x supersampling and results in a matrix that scales by 4x.
