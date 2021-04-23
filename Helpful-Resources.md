@@ -1,7 +1,7 @@
 Here are miscellaneous links to resources that will be helpful for Ruffle developers:
 
  * [Adobe SWF File Format Specification](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf): The official SWF spec. Also lists all AVM1 opcodes. This is referred to as SWF19 in Ruffle code documentation.
- * [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler): The best Flash decompiler. Indispensable for investigating content debugging emulator issues.
+ * [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler): The best Flash decompiler. Indispensable for investigating content and debugging emulator issues.
  * [AVM2 Overview](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf): High level overview and AVM2 opcode list (SWF9, so missing later features).
  * [JPEXS AVM2 Instruction List](https://www.free-decompiler.com/flash/docs/as3_pcode_instructions.en.html): List of AVM2 instructions (including undocumented).
  * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
