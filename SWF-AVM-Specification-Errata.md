@@ -27,7 +27,7 @@ This doesn't seem to apply to other preloaded registers like `super`. If `super`
 ## Double-precision floats
 (SWF19 p.16)
 
-Double-precision floats are not stored as 64-bit little endian, but instead stored as two 32-bit little endian chunks. This requires some byte swapping to reconstruct the double. This is the order of the bytes in the SWF file:
+Double-precision floats in AVM1 ActionPush actions are not stored as 64-bit little endian, but instead stored as two 32-bit little endian chunks. This requires some byte swapping to reconstruct the double. This is the order of the bytes in the SWF file:
 `45670123`
 
 Or this code which swaps it into proper 64-bit little endian:
@@ -39,6 +39,8 @@ num.swap(2, 6);
 num.swap(3, 7);
 (&num[..]).read_f64::<LittleEndian>()
 ```
+
+Note that this only applies to AVM1; doubles in AVM2 are standard little-endian.
 
 ## DebugId tag
 
