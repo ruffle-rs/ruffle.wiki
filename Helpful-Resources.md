@@ -7,7 +7,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
  * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
  * [ActionScript 2.0 Language Reference](https://open-flash.github.io/mirrors/as2-language-reference/): Reference for all AVM1 (AS1/2) APIs.
  * [ActionScript 3.0 Language Reference](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/): Reference for all AVM2 (ActionScript 3) APIs.
- * [avmplus](https://github.com/adobe/avmplus), Adobe's open-sourced AVM2 virtual machine, MPL licensed. Sometimes alternately known as Tamarin.
+ * [avmplus](https://github.com/adobe/avmplus), Adobe's open-sourced AVM2 virtual machine, MPL licensed. Sometimes known as Tamarin.
  * [Newgrounds.com](https://www.newgrounds.com/portal): Many historic SWF files.
  * [BlueMaxima's Flashpoint](https://bluemaxima.org/flashpoint/): The largest archive of SWF content available.
  * [wasm-bindgen documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
