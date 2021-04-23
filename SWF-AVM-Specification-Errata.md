@@ -111,6 +111,6 @@ When reading an variable-length encoded `s32`, no sign-extension is done. The va
 
 `0b0100_0000` as an `s32` is `64`, not as `-64`.
 
-`0b0000_0000 0b0100_0000` as an `s32` is `8192`, not as `-8192`.
+`0b1000_0000 0b0100_0000` as an `s32` is `8192`, not as `-8192`.
 
-`0b0000_0000 0b0000_0000 0b0000_0000 0b0000_0000 0b0000_1000` is `-2147483648`.
+`0b1000_0000 0b1000_0000 0b1000_0000 0b1000_0000 0b0000_1000` is `-2147483648`.
