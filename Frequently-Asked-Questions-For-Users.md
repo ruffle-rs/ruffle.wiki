@@ -14,7 +14,7 @@ Unfortunately, your content was using Actionscript 3, which Ruffle does not yet 
 ### When will this work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-Development is in progress, but as of right now (February 21th 2021), minimal support will take at least several months to develop.
+Development is in progress, but as of right now (February 21st 2021), minimal support will take at least several months to develop.
 
 ### What if I really want to play this content?
 
