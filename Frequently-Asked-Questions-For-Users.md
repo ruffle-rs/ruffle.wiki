@@ -18,7 +18,7 @@ Development is in progress, but as of right now (February 21st 2021), minimal su
 
 ### What if I really want to play this content?
 
-While you can no longer run Flash Player in modern browsers, you can still run SWF files in the official desktop Flash Player. You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/), [Lightspark](https://lightspark.github.io/) or alternative browsers that still support Flash like [Waterfox](https://www.waterfox.net/).
+While you can no longer run Flash Player in modern browsers, you can still run SWF files in the official desktop Flash Player. You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/) or [Lightspark](https://lightspark.github.io/).
 
 ### How do I sponsor this project?
 
