@@ -189,7 +189,7 @@ player.config = {
 
 `unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
 - "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it to resume audio playback.
-- "hidden": Ruffle injects an overlay but doesn't display it. Clicking the file area resumes audio playback.
+- "hidden": Ruffle doesn't show an overlay and pretends that everything is fine. Clicking the file area resumes audio playback.
 
 `backgroundColor` A string, controlling the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If `null` is specified, then the background color of the SWF file is used.
 
