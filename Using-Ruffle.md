@@ -250,3 +250,12 @@ Check to see if Ruffle works without any configuration changes. If you encounter
 ## Configure Content Security Policy
 
 If your website uses a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), then you must ensure that the `script-src` directive includes `'unsafe-eval'`. Ruffle uses WebAssembly, and without `script-src: 'unsafe-eval'`, [Chrome will not allow WebAssembly compilation](https://github.com/WebAssembly/content-security-policy/issues/7).
+
+<a name="addressing-compile-error"></a>
+## Addressing a CompileError
+
+A CompileError occurs when Ruffle is unable to properly load the WebAssembly `.wasm` file that it uses to run Flash content. If you run into this error, it means you or the website administrator have not properly setup Ruffle, or the WebAssembly file became corrupted. 
+
+1) If you are the website administrator: You can update your deployment of Ruffle. Ensure that you keep all the files needed to run Ruffle and that you do not rename them. If you are using file transferring software, ensure you know how to upload files in binary mode and that you are doing so for the `.wasm` file.
+
+2) If you are a user of a website with a broken Ruffle deployment, you can install the latest Ruffle browser extension for your browser from [Ruffle's downloads](https://ruffle.rs/#downloads) and follow the [usage instructions](https://ruffle.rs/#usage) to add it to your browser. The newest version of Ruffle will take precedence, so your version of Ruffle will likely circumvent the website's version.
