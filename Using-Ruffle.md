@@ -251,7 +251,6 @@ Check to see if Ruffle works without any configuration changes. If you encounter
 
 If your website uses a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), then you must ensure that the `script-src` directive includes `'unsafe-eval'`. Ruffle uses WebAssembly, and without `script-src: 'unsafe-eval'`, [Chrome will not allow WebAssembly compilation](https://github.com/WebAssembly/content-security-policy/issues/7).
 
-<a name="addressing-compile-error"></a>
 ## Addressing a CompileError
 
 A CompileError occurs when Ruffle is unable to properly load the WebAssembly `.wasm` file that it uses to run Flash content. If you run into this error, it means you or the website administrator have not properly setup Ruffle, or the WebAssembly file became corrupted. 
