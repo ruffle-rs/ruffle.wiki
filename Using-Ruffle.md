@@ -42,6 +42,10 @@ The browser extension works in Chrome, Firefox, and Safari 14+. Install the exte
 
 These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
 
+The easiest way to install Ruffle is to [get it from the Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc).
+
+Due to Google's policies, the Chrome Web Store release is not updated as frequently as other releases. If you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
+
 - On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
 - Type `chrome://extensions/` into Chrome's address bar, then press Enter.
 - Turn on Developer mode in the top-right corner.
@@ -53,7 +57,7 @@ Alternatively, if you're a developer, you can save some time by following these 
 - Turn on Developer mode in the top-right corner.
 - Click "Load unpacked".
 - Select the `assets/` folder.
-- Each time after making changes, click the reload icon.
+- Each time you make changes during development, click the reload icon.
 
 ### Firefox
 
