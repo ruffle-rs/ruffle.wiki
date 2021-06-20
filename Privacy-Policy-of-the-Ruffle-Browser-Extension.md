@@ -2,11 +2,11 @@ The Ruffle browser extension ("Ruffle", "us," or "we") respects your privacy, an
 
 Ruffle is a player for Adobe Flash content. When you visit a web site, Ruffle will search the site's HTML for embedded Flash content. We do not store nor transmit your browsing activity.
 
-Flash content has the ability to store and transmit data. Because Ruffle plays back Flash content on the sites you visit, this content may transmit data to a third-party. This data could include potentially fingerprintable. Specifically, Flash content may do the following:
+Flash content has the ability to store and transmit data. Because Ruffle plays back Flash content on the sites you visit, this content may transmit data to a third-party. Specifically, Flash content may do the following:
 
  * Flash content may store data locally on your computer. Ruffle stores this data offline using the browser's [LocalStorage APIs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
 
- * Flash content may make network requests and send data to third-party web servers. This data may include personally identifiable or ["fingerpintable" information](https://en.wikipedia.org/wiki/Device_fingerprint).
+ * Flash content may make network requests and send data to third-party web servers. This data may include personally identifiable or ["fingerprintable" information](https://en.wikipedia.org/wiki/Device_fingerprint).
 
 Use caution when viewing untrusted content. We are not responsible for the privacy practices of any third parties nor the content of websites you visit. We encourage you to read the applicable privacy policies and terms and conditions of such parties or websites.
 
