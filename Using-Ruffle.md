@@ -142,6 +142,38 @@ player.load("movie.swf").then(() => {
 });
 ```
 
+Fullscreen toggling is done through the [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API), and is thus subject to the same restrictions.
+
+The `fullscreenEnabled()` method checks if this player is allowed to be fullscreen by the browser. Only if it returns true can `enterFullscreen()` be used.
+
+The `isFullscreen()` method checks if this player is currently fullscreen inside the browser.
+
+The `enterFullscreen()` method requests the browser to make this player fullscreen.
+
+The `exitFullscreen()` method requests the browser to no longer make this player fullscreen.
+
+The `pause()` method pauses this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
+
+The `play()` method plays or resumes the movie inside the player and hides the play button overlay.
+
+The `displayMessage(message)` method can be used to show a custom dismissible message in front of the player.
+
+The `metadata` property shows information about the swf currently loaded inside the player. It is an object which includes the following:
+- `width`: The width of the movie (not the player) in pixels.
+- `height`: The height of the movie (not the player) in pixels.
+- `frameRate`: The frame rate of the movie in frames per second.
+- `numFrames`: The number of frames on the root timeline of the movie.
+- `swfVersion`: The SWF version of the movie. See also the [SWF Version Chart](https://github.com/ruffle-rs/ruffle/wiki/SWF-version-chart).
+- `backgroundColor`: The background color of the movie as a hex string, such as "#FFFFFF". May be `null` if the background color is unavailable.
+- `isActionScript3`: Whether this movie is an ActionScript 3.0 movie.
+
+The `loadedmetadata` event is an event which is triggered when the player metadata becomes available. Note that this can happen before the movie is fully loaded.
+
+The `readyState` property is indicates the readiness of the playing movie. It can hold the following values:
+- 0: No movie is loaded, or no information is yet available about the movie.
+- 1: The movie is still loading, but it has started playback, and metadata is available.
+- 2: The movie has completely loaded.
+
 ## Configuration Options
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
