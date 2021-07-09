@@ -174,6 +174,8 @@ The `readyState` property indicates the readiness of the playing movie. It can h
 - 1: The movie is still loading, but it has started playback, and metadata is available.
 - 2: The movie has completely loaded.
 
+The `config()` methods returns any configuration that should apply to this specific player.
+
 ## Configuration Options
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
