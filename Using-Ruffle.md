@@ -169,7 +169,7 @@ The `metadata` property shows information about the swf currently loaded inside 
 
 The `loadedmetadata` event is an event which is triggered when the player metadata becomes available. Note that this can happen before the movie is fully loaded.
 
-The `readyState` property is indicates the readiness of the playing movie. It can hold the following values:
+The `readyState` property indicates the readiness of the playing movie. It can hold the following values:
 - 0: No movie is loaded, or no information is yet available about the movie.
 - 1: The movie is still loading, but it has started playback, and metadata is available.
 - 2: The movie has completely loaded.
