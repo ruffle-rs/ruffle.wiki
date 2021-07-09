@@ -150,7 +150,7 @@ The `isFullscreen()` method checks if this player is currently fullscreen inside
 
 The `enterFullscreen()` method requests the browser to make this player fullscreen.
 
-The `exitFullscreen()` method requests the browser to no longer make this player fullscreen.
+The `exitFullscreen()` method requests the browser to make this player no longer fullscreen.
 
 The `pause()` method pauses this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
 
