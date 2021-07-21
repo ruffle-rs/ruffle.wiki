@@ -26,7 +26,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
  * Not officially supported, and does not work:
     * Internet Explorer
     * Waterfox Classic
-    * Pale Moon (as of July 2021)
+    * Pale Moon (as of July 2021, doesn't work on all content it was tested on, and freezes browser)
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
