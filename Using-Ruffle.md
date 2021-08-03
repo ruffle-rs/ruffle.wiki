@@ -167,7 +167,9 @@ The `metadata` property shows information about the swf currently loaded inside 
 - `backgroundColor`: The background color of the movie as a hex string, such as "#FFFFFF". May be `null` if the background color is unavailable.
 - `isActionScript3`: Whether this movie is an ActionScript 3.0 movie.
 
-The `loadedmetadata` event is an event which is triggered when the player metadata becomes available. Note that this can happen before the movie is fully loaded.
+The `loadedmetadata` event is an event which is triggered when the player metadata becomes available. Note that in the future this can happen before the movie is fully loaded.
+
+The `loadeddata` event is an event which is triggered when the movie is fully loaded.
 
 The `readyState` property indicates the readiness of the playing movie. It can hold the following values:
 - 0: No movie is loaded, or no information is yet available about the movie.
