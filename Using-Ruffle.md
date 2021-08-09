@@ -14,17 +14,17 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 ## Windows
 
-On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_windows.zip`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
 If you receive an error message indicating a missing DLL, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
 
 ## macOS
 
-On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_mac.tar.gz`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `macos`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
 
 ## Linux
 
-On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_linux.tar.gz`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
+On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `linux`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
 
 ## Command-line Usage
 
@@ -46,7 +46,7 @@ The easiest way to install Ruffle is to [get it from the Chrome Web Store](https
 
 Due to Google's policies, the Chrome Web Store release is not updated as frequently as other releases. If you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
 
-- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `_extension.zip`.
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `web-extension.zip`.
 - Type `chrome://extensions/` into Chrome's address bar, then press Enter.
 - Turn on Developer mode in the top-right corner.
 - Drag and drop the downloaded ZIP file into the page.
@@ -61,7 +61,7 @@ Alternatively, if you're a developer, you can save some time by following these 
 
 ### Firefox
 
-- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/) page, click the link for Firefox (ending in `_firefox.xpi`).
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/) page, click the link for Firefox (ending in `firefox.xpi`).
 - Firefox will prompt you to install the extension.
 
 ### Safari
