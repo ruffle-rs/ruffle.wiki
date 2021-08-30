@@ -1,1 +1,1 @@
-&copy; 2021 wiki contributers. [View license.](https://github.com/ruffle-rs/ruffle/blob/master/LICENSE.md)
+&copy; 2021 wiki contributors. [View license.](https://github.com/ruffle-rs/ruffle/blob/master/LICENSE.md)
