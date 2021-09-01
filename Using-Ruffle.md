@@ -204,7 +204,7 @@ window.RufflePlayer.config = {
     "maxExecutionDuration": {"secs": 15, "nanos": 0},
     "logLevel": "error",
     "base": null,
-    "menu" true,
+    "menu": true,
 };
 ```
 
