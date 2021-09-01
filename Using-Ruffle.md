@@ -203,6 +203,8 @@ window.RufflePlayer.config = {
     "upgradeToHttps": window.location.protocol === "https:",
     "maxExecutionDuration": {"secs": 15, "nanos": 0},
     "logLevel": "error",
+    "base": null,
+    "menu" true,
 };
 ```
 
