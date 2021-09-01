@@ -248,6 +248,10 @@ player.config = {
 
 `logLevel` A string, indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
 
+`base` A string, default null, which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful when your SWF file is kept in a different directory from your other files.
+
+`menu` A boolean, default true, which specifies if movie playback controls are available in the context menu.
+
 <a name="configure-wasm-mime-type"></a>
 ## Configure WebAssembly MIME Type
 
