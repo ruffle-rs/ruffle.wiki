@@ -205,6 +205,9 @@ window.RufflePlayer.config = {
     "logLevel": "error",
     "base": null,
     "menu": true,
+    "salign": "",
+    "scale": "showAll",
+    "quality": "high",
 };
 ```
 
@@ -253,6 +256,16 @@ player.config = {
 `base` A string, default null, which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful when your SWF file is kept in a different directory from your other files.
 
 `menu` A boolean, default true, which specifies if movie playback controls are available in the context menu.
+
+`salign` A string with a default value of "". This controls the position of the movie after scaling to fill the viewport and crops it as needed. The default alignment is centered. T, L, B, and R mean top, left, bottom, and right respectively. Can technically be any number of T's, L's, B's, and R's in any order, but the logical choices are "", "T", "L", "B", "R", "TL"/"LT", "TR"/"RT", "BL"/"LB", or "BR"/"RB". If you use some strange combination with both T's and B's or both L's and R's, keep in mind the precedence is L > R > "" and T > B > "".
+ 
+`scale` A string with a default value of "showAll". The options are:
+* "showAll": Makes the entire SWF file visible in the specified area without distortion, while maintaining the original aspect ratio of the movie. Borders can appear on two sides of the movie.
+* "noborder": Scales the SWF file to fill the specified area, while maintaining the original aspect ratio of the file. The content may be cropped, but no distortion occurs.
+* "exactfit": Makes the entire SWF file visible in the specified area without trying to preserve the original aspect ratio. Distortion can occur.
+* "noscale": Prevents the SWF file from scaling to fit the area of the player. Cropping can occur.
+ 
+`quality` A string with a default value of "high". Does nothing in Ruffle currently but can still be set and may do something in the future. The main options are "low", "medium", "high", and "best".
 
 <a name="configure-wasm-mime-type"></a>
 ## Configure WebAssembly MIME Type
