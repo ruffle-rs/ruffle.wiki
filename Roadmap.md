@@ -30,10 +30,10 @@ There have been existing efforts to re-implement the Flash Player, including Gna
 **At at glance:**
 |Feature  |% Complete|
 |---------|---------:|
-|AVM1     |~70       |
-|AVM2     |0         |
-|AS1/2 API|~35       |
-|AS3 API  |0         |
+|AVM1     |~85       |
+|AVM2     |~10       |
+|AS1/2 API|~50       |
+|AS3 API  |~5        |
 
 This is meant to give a <u>rough estimation</u> of where the project is currently at from a birds-eye view. Development for Ruffle is not necessarily linear and therefore you may notice a few milestones being worked on in parallel. For a more detailed overview of what is being worked on please refer to the [issues tracking page.](https://github.com/ruffle-rs/ruffle/issues?q=is%3Aissue+tracking+) Active [pull requests](https://github.com/ruffle-rs/ruffle/pulls) sometimes also reflect the real-time development status of some particular features.
 
@@ -68,7 +68,7 @@ This is meant to give a <u>rough estimation</u> of where the project is currentl
    * Status: **In Progress**
    * Estimated time: ... (long term)
    * Core Features:
-     * AS API (~40% done) ⏳ 
+     * AS API (~50% done) ⏳ 
      * Dynamic loading of movies/data (initial implementation done) ✅/⏳ 
    * Example SWFs:
      * [Alien Hominid](https://www.newgrounds.com/portal/view/59593)
