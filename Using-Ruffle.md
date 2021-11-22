@@ -200,6 +200,7 @@ window.RufflePlayer.config = {
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
     "contextMenu": true,
+    "showSwfDownload": false,
     "upgradeToHttps": window.location.protocol === "https:",
     "maxExecutionDuration": {"secs": 15, "nanos": 0},
     "logLevel": "error",
@@ -246,6 +247,8 @@ player.config = {
 `warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message is displayed when loading a movie with unsupported content. At the time of writing, this message applies to movies made with ActionScript 3 (running on AVM2).
 
 `contextMenu` A boolean, indicating whether a context menu should be shown when right-clicking a Ruffle instance.
+
+`showSwfDownload` A boolean, indicating whether to show an option in the context menu to download the loaded movie.
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
 
