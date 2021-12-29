@@ -16,8 +16,6 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
-If you receive an error message indicating a missing DLL, you'll need to install the x64 [2015-2019 Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
-
 ## macOS
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `macos`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
@@ -36,15 +34,15 @@ If you're on Linux or Mac, type `./ruffle filename.swf` to run an SWF, or type `
 
 # Browser Extension
 
-The browser extension works in Chrome, Firefox, and Safari 14+. Install the extension using the following steps:
+The browser extension works in Chrome, Firefox, and Safari 14+. Install the extension by following the instructions below.
 
 ### Chrome
 
-These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
+These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave. If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
 
 The easiest way to install Ruffle is to [get it from the Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc).
 
-Due to Google's policies, the Chrome Web Store release is not updated as frequently as other releases. If you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
+Or if you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
 
 - On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `web-extension.zip`.
 - Type `chrome://extensions/` into Chrome's address bar, then press Enter.
@@ -61,7 +59,18 @@ Alternatively, if you're a developer, you can save some time by following these 
 
 ### Firefox
 
-- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/) page, click the link for Firefox (ending in `firefox.xpi`).
+The easiest way to install Ruffle is to [get it from the Firefox Add-ons site](https://addons.mozilla.org/firefox/addon/ruffle_rs/).
+
+Or if you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
+
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), right-click the link for Firefox (ending in `firefox-unsigned.xpi`) and choose "Save Link As..."
+- Type `about:debugging` into Firefox's address bar, then press Enter.
+- Click on "This Firefox."
+- Click "Load Temporary Add-on..."
+- Select the .xpi file that you saved.
+
+Signed builds may also be provided from time to time. Installing these is much simpler:
+- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link for Firefox (ending in `firefox.xpi`). If one does not exist, you can find the latest signed nightly release on the [Ruffle website](https://ruffle.rs/#downloads).
 - Firefox will prompt you to install the extension.
 
 ### Safari
