@@ -14,19 +14,21 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Edge v87 or higher
     * Firefox v84 or higher
     * Safari on macOS
-    * Safari on iOS
+    * Safari on iOS and iPadOS
     * Chrome on Android
     * Firefox on Android
  * Not officially supported, but may work:
     * Brave
     * Opera
-    * Tor Browser (no audio due to Tor restrictions)
+    * Tor Browser (no audio due to Tor restrictions. See #1992 for more information)
     * Waterfox G3
-    * Kiwi Browser (user needs to enable a flag to make WebAssembly work, see https://github.com/kiwibrowser/src/issues/197#issuecomment-706790668)
+    * Kiwi Browser
+    * Yandex Browser
  * Not officially supported, and does not work:
     * Internet Explorer
     * Waterfox Classic
     * Pale Moon (as of July 2021, doesn't work on all content it was tested on, and freezes browser)
+    * Basilisk
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
