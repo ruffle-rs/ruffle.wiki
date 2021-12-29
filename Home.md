@@ -21,6 +21,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Brave
     * Opera
     * Tor Browser (no audio due to Tor restrictions. See [#1992](https://github.com/ruffle-rs/ruffle/issues/1992) for more information)
+    * Epic Privacy Browser
     * Waterfox G3
     * Kiwi Browser
     * Yandex Browser
