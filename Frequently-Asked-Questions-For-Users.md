@@ -14,12 +14,18 @@ Unfortunately, your content was using Actionscript 3, which Ruffle does not yet 
 ### When will this work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-Development is in progress, but as of right now (August 10th 2021), minimal support will take at least several months to develop.
+Development is in progress, but as of right now (December 29th, 2021), minimal support will take at least several months to develop. See the [ActionScript 3 tracking issue](https://github.com/ruffle-rs/ruffle/issues/1368) for more details.
+
+If you’re wondering why ActionScript 3 support is taking a long time to develop, see [this comment](https://github.com/ruffle-rs/ruffle/issues/4537#issuecomment-870982834) for an in-depth explanation.
 
 ### What if I really want to play this content?
 
 While you can no longer run Flash Player in modern browsers, you can still run SWF files in the [official desktop Flash Player](https://www.adobe.com/support/flashplayer/debug_downloads.html). You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/) or [Lightspark](https://lightspark.github.io/).
 
+### Can I install Ruffle on my mobile device?
+
+Ruffle does not have any official mobile apps yet. But websites that self-host content using Ruffle should work in modern mobile browsers. And if you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
+
 ### How do I sponsor this project?
 
-You could sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs)
+You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
