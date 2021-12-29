@@ -33,6 +33,6 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
-Grab a [nightly build](http://ruffle-rs.s3-website-us-west-1.amazonaws.com/) and [read the usage page](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle) for instructions on how to test Ruffle.
+Grab a [nightly build](https://ruffle.rs) and [read the usage page](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle) for instructions on how to test Ruffle.
 
 Ruffle is still in the early stages of development, so many features are still being implemented. A current focus is adding ActionScript support. [Contributions](https://github.com/ruffle-rs/ruffle/wiki/Contributing) are welcome! Follow the [project roadmap](https://github.com/ruffle-rs/ruffle/wiki/Roadmap) for more information about the timeline of development.
