@@ -21,7 +21,6 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Brave
     * Opera
     * Tor Browser (no audio due to Tor restrictions. See [#1992](https://github.com/ruffle-rs/ruffle/issues/1992) for more information)
-    * Epic Privacy Browser
     * Waterfox G3
     * Kiwi Browser
     * Yandex Browser
@@ -30,6 +29,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Waterfox Classic
     * Pale Moon (as of July 2021, doesn't work on all content it was tested on, and freezes browser)
     * Basilisk
+    * Epic Privacy Browser
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
