@@ -13,8 +13,8 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Chrome v87 or higher
     * Edge v87 or higher
     * Firefox v84 or higher
-    * Safari on macOS
-    * Safari on iOS and iPadOS
+    * Safari v14 or higher on macOS
+    * Safari v14 or higher on iOS and iPadOS
     * Chrome on Android
     * Firefox on Android
  * Not officially supported, but may work:
