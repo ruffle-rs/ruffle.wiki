@@ -26,6 +26,8 @@ While you can no longer run Flash Player in modern browsers, you can still run S
 
 Ruffle does not have any official mobile apps yet. But websites that self-host content using Ruffle should work in modern mobile browsers. And if you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
 
+As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point.
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
