@@ -35,7 +35,6 @@ Current rendering backends:
 
 Potential future changes:
 * Desktop
-  * Add [`Pathfinder`](https://github.com/servo/pathfinder) backend.
   * Add software rendering backend?
 
 ### Audio backend
