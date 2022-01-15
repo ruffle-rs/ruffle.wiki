@@ -69,10 +69,6 @@ Or if you want to be on the bleeding edge, follow these instructions to install 
 - Click "Load Temporary Add-on..."
 - Select the .xpi file that you saved.
 
-Signed builds may also be provided from time to time. Installing these is much simpler:
-- On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link for Firefox (ending in `firefox.xpi`). If one does not exist, you can find the latest signed nightly release on the [Ruffle website](https://ruffle.rs/#downloads).
-- Firefox will prompt you to install the extension.
-
 ### Safari
 
 - Unzip the `*_extension.zip` file.
