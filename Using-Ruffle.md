@@ -87,6 +87,8 @@ For integrating Ruffle onto your own website:
 * Download the latest [Ruffle nightly build for web](https://github.com/ruffle-rs/ruffle/releases/).
 * Extract it into a directory on your web server.
 
+Alternatively, Ruffle is packaged with npm every release, and can be included through one of the official CDN releases on jsDelivr or unpkg.
+
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
 ## Polyfill
@@ -95,6 +97,18 @@ Ruffle will automatically replace any old-style Flash embeds on websites with Ru
 
 ```html
 <script src="path/to/ruffle/ruffle.js"></script>
+```
+
+If you'd prefer to use the automatically updating CDN release, you can include one of the following script tags instead:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/@ruffle-rs/ruffle"></script>
+```
+
+OR
+
+```html
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 ```
 
 If you embed SWF content using JavaScript libraries such as SWFObject, then this tag should be placed as the first script tag in the `<head>`, so Ruffle will be able to install its plugin spoof in time. In any other case, it's good practice to add the script before the closing `</body>` tag .
