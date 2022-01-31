@@ -20,9 +20,21 @@ On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `macos`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
 
+```bash
+wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
+tar -xzvf "$(basename "$_")"
+install ruffle /usr/local/bin
+```
+
 ## Linux
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `linux`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
+
+```bash
+wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
+tar -xzvf "$(basename "$_")"
+install ruffle /usr/local/bin
+```
 
 ## Command-line Usage
 
