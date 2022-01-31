@@ -33,7 +33,7 @@ On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the
 ```bash
 wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
 tar -xzvf "$(basename "$_")"
-install ruffle /usr/local/bin
+sudo install ruffle /usr/local/bin
 ```
 
 ## Command-line Usage
