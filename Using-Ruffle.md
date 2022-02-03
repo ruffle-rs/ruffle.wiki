@@ -103,7 +103,7 @@ For integrating Ruffle onto your own website:
 * Download the latest [Ruffle nightly build for web](https://github.com/ruffle-rs/ruffle/releases/).
 * Extract it into a directory on your web server.
 
-Alternatively, Ruffle is [packaged with npm](https://www.npmjs.com/package/@ruffle-rs/ruffle) every release, and can be included through one of the official CDN releases on [jsDelivr](https://www.jsdelivr.com/package/npm/@ruffle-rs/ruffle) or [unpkg](https://unpkg.com/).
+Alternatively, Ruffle is [packaged with npm](https://www.npmjs.com/package/@ruffle-rs/ruffle) every release, and can be included through one of the official CDN releases on [jsDelivr](https://www.jsdelivr.com/package/npm/@ruffle-rs/ruffle) or [unpkg](https://unpkg.com/browse/@ruffle-rs/ruffle/).
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
