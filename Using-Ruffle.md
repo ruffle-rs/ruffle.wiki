@@ -20,6 +20,7 @@ On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `macos`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
 
+If you prefer the command line, you can install Ruffle using the commands below:
 ```bash
 wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
 tar -xzvf "$(basename "$_")"
@@ -30,6 +31,7 @@ install ruffle /usr/local/bin
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `linux`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
 
+If you prefer the command line, you can install Ruffle using the commands below:
 ```bash
 wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
 tar -xzvf "$(basename "$_")"
@@ -50,9 +52,11 @@ The browser extension works in Chrome, Firefox, and Safari 14+. Install the exte
 
 ### Chrome
 
-These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave. If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
+These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
 
 The easiest way to install Ruffle is to [get it from the Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc).
+
+If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
 
 Or if you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
 
@@ -99,7 +103,7 @@ For integrating Ruffle onto your own website:
 * Download the latest [Ruffle nightly build for web](https://github.com/ruffle-rs/ruffle/releases/).
 * Extract it into a directory on your web server.
 
-Alternatively, Ruffle is packaged with npm every release, and can be included through one of the official CDN releases on jsDelivr or unpkg.
+Alternatively, Ruffle is [packaged with npm](https://www.npmjs.com/package/@ruffle-rs/ruffle) every release, and can be included through one of the official CDN releases on [jsDelivr](https://www.jsdelivr.com/package/npm/@ruffle-rs/ruffle) or [unpkg](https://unpkg.com/).
 
 You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
 
