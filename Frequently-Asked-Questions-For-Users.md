@@ -28,6 +28,13 @@ Ruffle does not have any official mobile apps yet. But websites that self-host c
 
 As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point.
 
+### How do I uninstall Ruffle?
+The Ruffle desktop app is portable; just delete its folder to uninstall it.
+
+The extension can be uninstalled by right-clicking on the extension and selecting the "Remove" option. It can also be uninstalled from chrome://extensions (in Chrome or Chromium-based browsers) or about:addons (in Firefox).
+
+If Ruffle is still running on a website after you uninstalled the extension, that means that the site is self-hosting Ruffle - it’s already part of the website itself. If you don't want to use Ruffle, you'll have to visit a different website.
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
