@@ -15,7 +15,7 @@ In-browser emulation is the best way to accomplish these goals:
  * Automatic conversion is possible, but still requires user intervention. Ideally users can run the SWF content directly without a conversion process.
  * Desktop players and plug-ins have the best performance, but most users do not want to install extra software. Ruffle offers a desktop player, but the primary focus is on the web client.
  * Accurate emulation of the majority of SWF content is possible given the current state of web APIs.
- * WebAssembly has opened to door for better performance in the browser.
+ * WebAssembly has opened the door for better performance in the browser.
  
 Rust was chosen as the programming language because:
  * Rust is a systems programming language, giving the tools and performance necessary for emulation.
