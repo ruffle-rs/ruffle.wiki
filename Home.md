@@ -11,7 +11,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
 ## Web ##
  * Officially supported:
     * Chrome v87 or higher
-    * Edge v87 or higher
+    * Edge v87 or higher (users cannot enable "Enhance your security on the web" in the "Privacy, search and services" tab of Edge's settings)
     * Firefox v84 or higher
     * Safari v14 or higher on macOS
     * Safari v14 or higher on iOS and iPadOS
