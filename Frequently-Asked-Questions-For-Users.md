@@ -28,6 +28,18 @@ Ruffle does not have any official mobile apps yet. But websites that self-host c
 
 As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point.
 
+<a name="edge-webassembly-error"></a>
+### I installed the Ruffle extension in Microsoft Edge, but I always get a "Something went wrong" error message.
+A browser setting is interfering with WebAssembly, which Ruffle requires to run. To fix this problem, follow the steps below.
+1. Open Microsoft Edge's settings <br>
+![image](https://user-images.githubusercontent.com/71368227/157339733-e7c5f3fa-ba2c-4e70-b26c-4adcf100ead6.png)
+2. Click the "Privacy, search and services" tab on the left <br>
+![image](https://user-images.githubusercontent.com/71368227/157339233-e2bf3005-1cc8-4449-9ed7-17fa3d84b4de.png)
+3. Turn off "Enhance your security on the web" <br>
+![image](https://user-images.githubusercontent.com/71368227/157339880-24edff42-9de0-4ca6-8bb1-198bd958ff01.png)
+
+If you don't want to turn off this setting completely, you can add exceptions for specific sites to allow Ruffle to run. See [this Microsoft documentation](https://docs.microsoft.com/en-us/deployedge/microsoft-edge-security-browse-safer#exception-site-list) for more information.
+
 ### How do I uninstall Ruffle?
 The Ruffle desktop app is portable; just delete its folder to uninstall it.
 
