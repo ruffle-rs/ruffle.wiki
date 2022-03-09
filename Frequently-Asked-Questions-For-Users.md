@@ -14,7 +14,7 @@ Unfortunately, your content was using Actionscript 3, which Ruffle does not yet 
 ### When will this work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (January 14th, 2022), minimal support will take at least several months to develop. See the [ActionScript 3 tracking issue](https://github.com/ruffle-rs/ruffle/issues/1368) for more details.
+There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (March 8th, 2022), minimal support will take at least several months to develop. See the [ActionScript 3 tracking issue](https://github.com/ruffle-rs/ruffle/issues/1368) for more details.
 
 If you’re wondering why ActionScript 3 support is taking a long time to develop, see [this comment](https://github.com/ruffle-rs/ruffle/issues/4537#issuecomment-870982834) for an in-depth explanation.
 
@@ -29,8 +29,8 @@ Ruffle does not have any official mobile apps yet. But websites that self-host c
 As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point.
 
 <a name="edge-webassembly-error"></a>
-### I installed the Ruffle extension in Microsoft Edge, but I always get a "Something went wrong" error.
-A browser setting is interfering with WebAssembly, which Ruffle requires to run. To fix this problem, follow the steps below.
+### I'm trying to use ruffle on Microsoft Edge, but I always get a "Something went wrong" error.
+A browser setting is likely interfering with WebAssembly, which Ruffle requires to run. To fix this problem, follow the steps below.
 1. Open Microsoft Edge's settings <br>
 ![image](https://user-images.githubusercontent.com/71368227/157339733-e7c5f3fa-ba2c-4e70-b26c-4adcf100ead6.png)
 2. Click the "Privacy, search and services" tab on the left <br>
