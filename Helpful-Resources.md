@@ -12,7 +12,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
  * [BlueMaxima's Flashpoint](https://bluemaxima.org/flashpoint/): The largest archive of SWF content available.
  * [wasm-bindgen documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
 * [Haxe support for PixelBender bytecode](https://github.com/HaxeFoundation/format/tree/master/format/pbj): The Haxe project's code for parsing Adobe PixelBender bytecode. This is based off of the same Haxe code, and contains unit tests that assemble and run a shader: https://jamesward.com/2009/04/29/announcing-pbjas-an-actionscript-3-pixel-bender-shader-library/
-* [PixelBender support for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe PixelBender bytecode 
+* [Pixel Bender Tools for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe PixelBender bytecode 
 Pages in this Wiki:
 
  * [SWF Specification Errata](https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata): Errors in the official specs, so that I'm not constantly forgetting them
