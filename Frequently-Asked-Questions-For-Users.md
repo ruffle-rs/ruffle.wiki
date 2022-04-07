@@ -20,7 +20,7 @@ If you’re wondering why ActionScript 3 support is taking a long time to develo
 
 ### What if I really want to play this content?
 
-While you can no longer run Flash Player in modern browsers, you can still run SWF files in the [official desktop Flash Player](https://www.adobe.com/support/flashplayer/debug_downloads.html). You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/) or [Lightspark](https://lightspark.github.io/).
+While you can no longer run Flash Player in modern browsers, you can still run SWF files in the [official desktop Flash Player](http://web.archive.org/web/20220331041116/https://www.adobe.com/support/flashplayer/debug_downloads.html). You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/) or [Lightspark](https://lightspark.github.io/).
 
 ### Can I install Ruffle on my mobile device?
 
