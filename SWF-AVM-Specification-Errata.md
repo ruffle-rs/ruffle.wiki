@@ -1,6 +1,6 @@
 This page lists errata and undocumented information from the official Flash specifications provided by Adobe:
- * [SWF File Format Specification v19](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf) (SWF19)
- * [ActionScript Virtual Machine 2 (AVM2) Overview](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf) (AVM2)
+ * [SWF File Format Specification v19](http://web.archive.org/web/20220205011833/https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf) (SWF19)
+ * [ActionScript Virtual Machine 2 (AVM2) Overview](http://web.archive.org/web/20220110030016/https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf) (AVM2)
 
 (TODO: Jot down anything I vaguely remember being incorrect)
 
