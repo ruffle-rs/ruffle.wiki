@@ -27,7 +27,7 @@ There have been existing efforts to re-implement the Flash Player, including Gna
 
 # Milestones
 
-**At at glance:**
+**At a glance:**
 |Feature  |% Complete|
 |---------|---------:|
 |AVM1     |~85       |
