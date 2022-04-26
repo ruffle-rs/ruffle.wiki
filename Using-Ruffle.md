@@ -14,11 +14,27 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 ## Windows
 
+### Direct Download
+
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
 ## macOS
 
+### Direct Download
+
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `macos`. After the file has downloaded, double-click it to extract it. Right-click the `ruffle` executable and choose "Open." Use the file chooser that pops up to pick an SWF file on your computer.
+
+### Homebrew
+
+If use Homebrew, you can build from our [Tap](https://github.com/ruffle-rs/homebrew-ruffle/):
+
+```
+brew install --HEAD ruffle-rs/ruffle/ruffle
+```
+
+_Note: becuase it is HEAD-only, you'll need to run `brew upgrade --fetch-HEAD ruffle` each time you want to update._
+
+### Command Line
 
 If you prefer the command line, you can install Ruffle using the commands below:
 ```bash
@@ -29,7 +45,11 @@ install ruffle /usr/local/bin
 
 ## Linux
 
+### Direct Download
+
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `linux`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
+
+### Command Line
 
 If you prefer the command line, you can install Ruffle using the commands below:
 ```bash
