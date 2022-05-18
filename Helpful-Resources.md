@@ -14,6 +14,19 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Haxe support for PixelBender bytecode](https://github.com/HaxeFoundation/format/tree/master/format/pbj): The Haxe project's code for parsing Adobe PixelBender bytecode. 
 * [Pixel Bender Tools for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe PixelBender bytecode. This is based off of the same Haxe code, and contains unit tests that assemble and run a shader: https://jamesward.com/2009/04/29/announcing-pbjas-an-actionscript-3-pixel-bender-shader-library/
 * [buraks.com](https://www.buraks.com/): An website has very old swf decompile tool.
+* MochiAPI: AS3 Related, Has infamous ad preloader back in 2009~2013.
+[Assets File](https://web.archive.org/web/20130823000234/http://www.mochimedia.com/dl/mochi-assets.zip)
+[Preloader Fla](https://web.archive.org/web/20110102015057/http://www.mochimedia.com/dl/mochiadobe_preloader.zip)
+[v3.7](https://web.archive.org/web/20100117060528/https://www.mochimedia.com/dl/MochiAPI_v3_7.zip)
+[v3.8](https://web.archive.org/web/20140404124000/http://www.mochimedia.com/dl/MochiAPI_v3_8.zip)
+[v3.9.2](https://web.archive.org/web/20110504011524/http://www.mochimedia.com/dl/MochiAPI_v3_9_2.zip)
+[v3.9.4](https://web.archive.org/web/20121105163558/https://www.mochimedia.com/dl/MochiAPI_v3_9_4.zip)
+[v3.9.5](https://web.archive.org/web/20130207085422/http://www.mochimedia.com/dl/MochiAPI_v3_9_5.zip?MMREF=support)
+[v3.11](https://web.archive.org/web/20110101102916/https://www.mochimedia.com/dl/MochiAPI_v3_11.zip)
+[v4.0](https://web.archive.org/web/20130512092033/http://www.mochimedia.com/dl/MochiAPI_v4_0.zip?MMREF=support)
+[v4.1.0](https://web.archive.org/web/20140214064415/https://www.mochimedia.com/dl/MochiAPI_v4_1_0.zip)
+[v4.1.1](https://web.archive.org/web/20140209140638/https://www.mochimedia.com/dl/MochiAPI_v4_1_1.zip?MMREF=support?MMREF=%20CPA_blogpost)
+[v4.1.2](https://web.archive.org/web/20130822055529/http://www.mochimedia.com/dl/MochiAPI_v4_1_2.zip?MMREF=support)
 
 Pages in this Wiki:
 
