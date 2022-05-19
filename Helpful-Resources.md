@@ -27,7 +27,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 [v4.1.0](https://web.archive.org/web/20140214064415/https://www.mochimedia.com/dl/MochiAPI_v4_1_0.zip)
 [v4.1.1](https://web.archive.org/web/20140209140638/https://www.mochimedia.com/dl/MochiAPI_v4_1_1.zip?MMREF=support?MMREF=%20CPA_blogpost)
 [v4.1.2](https://web.archive.org/web/20130822055529/http://www.mochimedia.com/dl/MochiAPI_v4_1_2.zip?MMREF=support)
-
+* [Flixel Community](https://github.com/FlixelCommunity/flixel): AS3 Related, The Fork version of [Adam Atomic's Flixel](https://github.com/AdamAtomic/flixel).
 Pages in this Wiki:
 
  * [SWF Specification Errata](https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata): Errors in the official specs, so that I'm not constantly forgetting them
