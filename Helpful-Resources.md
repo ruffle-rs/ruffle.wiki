@@ -30,7 +30,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flixel Community](https://github.com/FlixelCommunity/flixel): AS3 Related, The Fork version of [Adam Atomic's Flixel](https://github.com/AdamAtomic/flixel).
 * [AS3 Game Gears](http://www.as3gamegears.com/tag/mit/): AS3 Related.
 * [Pouet](https://www.pouet.net/prodlist.php?platform%5B%5D=Flash): Flash Demoscene etc.
-
+* [Away3d](https://github.com/away3d/): AS3 Related, 3D Flash Engine.
 Pages in this Wiki:
 
  * [SWF Specification Errata](https://github.com/ruffle-rs/ruffle/wiki/SWF-AVM-Specification-Errata): Errors in the official specs, so that I'm not constantly forgetting them
