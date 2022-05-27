@@ -33,6 +33,8 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Away3d](https://github.com/away3d/): AS3 Related, 3D Flash Engine.
 * [as3-test](https://github.com/huwdp/as3-tests): AS3 Related, All AS3 Stuff testing.
 * [FlashKit](https://board.flashkit.com/board/)
+* [openfl-samples-as3](https://github.com/openfl/openfl-samples-as3)
+* [openfl SWF sample](https://github.com/openfl/swf)
 
 Pages in this Wiki:
 
