@@ -107,7 +107,7 @@ Or if you want to be on the bleeding edge, follow these instructions to install 
 
 ### Safari
 
-- Unzip the `*_extension.zip` file.
+- Unzip the `*-extension.zip` file.
 - Run `xcrun safari-web-extension-converter path/to/unzipped_folder/`
 - Click "Run on Xcode".
 - Enable `Safari > Preferences > Advanced > Show Develop menu in menu bar`.
