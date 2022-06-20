@@ -36,4 +36,4 @@ A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#brow
 
 Grab a [nightly build](https://ruffle.rs) and [read the usage page](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle) for instructions on how to test Ruffle.
 
-Ruffle is still in the early stages of development, so many features are still being implemented. A current focus is adding ActionScript support. [Contributions](https://github.com/ruffle-rs/ruffle/wiki/Contributing) are welcome! Follow the [project roadmap](https://github.com/ruffle-rs/ruffle/wiki/Roadmap) for more information about the timeline of development.
+Ruffle is still in the early stages of development, so many features are still being implemented. A current focus is adding ActionScript support. [Contributions](https://github.com/ruffle-rs/ruffle/blob/HEAD/CONTRIBUTING.md) are welcome! Follow the [project roadmap](https://github.com/ruffle-rs/ruffle/wiki/Roadmap) for more information about the timeline of development.
