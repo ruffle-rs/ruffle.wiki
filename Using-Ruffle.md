@@ -32,7 +32,7 @@ If use Homebrew, you can build from our [Tap](https://github.com/ruffle-rs/homeb
 brew install --HEAD ruffle-rs/ruffle/ruffle
 ```
 
-_Note: becuase it is HEAD-only, you'll need to run `brew upgrade --fetch-HEAD ruffle` each time you want to update._
+_Note: because it is HEAD-only, you'll need to run `brew upgrade --fetch-HEAD ruffle` each time you want to update._
 
 ### Command Line
 
@@ -78,14 +78,14 @@ The easiest way to install Ruffle is to [get it from the Chrome Web Store](https
 
 If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
 
-Or if you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
+Alternatively, you can manually install the extension by following these instructions:
 
 - On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link ending in `web-extension.zip`.
 - Type `chrome://extensions/` into Chrome's address bar, then press Enter.
 - Turn on Developer mode in the top-right corner.
 - Drag and drop the downloaded ZIP file into the page.
 
-Alternatively, if you're a developer, you can save some time by following these instructions:
+Or if you're a developer, you can save some time by following these instructions:
 
 - Navigate to `chrome://extensions/`.
 - Turn on Developer mode in the top-right corner.
@@ -97,7 +97,7 @@ Alternatively, if you're a developer, you can save some time by following these 
 
 The easiest way to install Ruffle is to [get it from the Firefox Add-ons site](https://addons.mozilla.org/firefox/addon/ruffle_rs/).
 
-Or if you want to be on the bleeding edge, follow these instructions to install the latest nightly release:
+Alternatively, you can manually install Ruffle as a temporary add-on by following these instructions:
 
 - On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), right-click the link for Firefox (ending in `firefox-unsigned.xpi`) and choose "Save Link As..."
 - Type `about:debugging` into Firefox's address bar, then press Enter.
