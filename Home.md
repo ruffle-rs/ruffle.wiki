@@ -11,7 +11,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
 ## Web ##
  * Officially supported:
     * Chrome v87 or higher
-    * Edge v87 or higher (users cannot enable "Enhance your security on the web" in the "Privacy, search and services" tab of Edge's settings)
+    * Edge v87 or higher (incompatible with the "Enhance your security on the web" setting, [see the FAQ](https://github.com/ruffle-rs/ruffle/wiki/Frequently-Asked-Questions-For-Users#edge-webassembly-error))
     * Firefox v84 or higher
     * Safari v14 or higher on macOS
     * Safari v14 or higher on iOS and iPadOS
@@ -23,7 +23,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Tor Browser (no audio due to Tor restrictions. See [#1992](https://github.com/ruffle-rs/ruffle/issues/1992) for more information)
     * Waterfox G3
     * Kiwi Browser
-    * Yandex Browser
+    * Yandex Browser (extension has issues, see [#7279](https://github.com/ruffle-rs/ruffle/issues/7279) for more information)
  * Not officially supported, and does not work:
     * Internet Explorer
     * Waterfox Classic
