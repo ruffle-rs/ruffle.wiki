@@ -325,6 +325,7 @@ player.config = {
 `quality` A string with a default value of "high". Does nothing in Ruffle currently but can still be set and may do something in the future. The main options are "low", "medium", "high", and "best".
 
 `preloader` A boolean indicating whether to show the built-in Ruffle preloader. When set to false, the area of the Flash animation will remain blank until the wasm and swf are ready to be displayed using Ruffle.
+
 There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the preloader when this is set to true:
 * `--preloader-background`: The background for the preloader. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background)
 * `--logo-display`: Whether to show the Ruffle logo in the preloader. The default is `block`. The only other suggested value is `none`, but can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)
