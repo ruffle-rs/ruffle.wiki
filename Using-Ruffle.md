@@ -250,6 +250,7 @@ window.RufflePlayer.config = {
     "autoplay": "auto",
     "unmuteOverlay": "visible",
     "backgroundColor": null,
+    "wmode": "window",
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
     "contextMenu": true,
@@ -292,6 +293,10 @@ player.config = {
 - "hidden": Ruffle doesn't show an overlay and pretends that everything is fine. Clicking the file area resumes audio playback.
 
 `backgroundColor` A string, controlling the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If `null` is specified, then the background color of the SWF file is used.
+
+`wmode`: A string, controlling the [window mode](https://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html#main_Using_Window_Mode__wmode__values_) of the player. Values supported by Ruffle are listed below. All other values (including the default value "window") are treated the same as "opaque" by Ruffle.
+- "opaque": The Flash content is layered together with other HTML elements, and the stage color is opaque. Content can render above or below Ruffle based on CSS rendering order.
+- "transparent": The Flash content is layered together with other HTML elements, and the stage color is transparent. Content beneath Ruffle will be visible through transparent areas.
 
 `letterbox` A string, used to indicate how Ruffle should handle areas outside the movie stage. Possible values are:
 - "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
