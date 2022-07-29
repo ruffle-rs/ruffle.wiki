@@ -109,8 +109,9 @@ Alternatively, you can manually install Ruffle as a temporary add-on by followin
 
 The Safari extension is built in with the Mac OS .tar.gz file
 
-- Extract the `*-macos-universal.tar.gz` file.
-- Open the file and confirm the popup dialog box.
+- Download the `*-macos-universal.tar.gz` file.
+- Extract the file somewhere.
+- Open the extracted file and confirm the popup dialog box.
 - Enable `Safari > Preferences > Advanced > Show Develop menu in menu bar`.
 - Enable `Develop > Allow Unsigned Extensions`.
 - Enable the extension by checking the box in `Safari > Preferences > Extensions`.
