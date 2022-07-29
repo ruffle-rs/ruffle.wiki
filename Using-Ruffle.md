@@ -107,14 +107,15 @@ Alternatively, you can manually install Ruffle as a temporary add-on by followin
 
 ### Safari
 
-- Unzip the `*-extension.zip` file.
-- Run `xcrun safari-web-extension-converter path/to/unzipped_folder/`
-- Click "Run on Xcode".
+The Safari extension is built in with the Mac OS .tar.gz file
+
+- Extract the `*-macos-universal.tar.gz` file.
+- Open the file and confirm the popup dialog box.
 - Enable `Safari > Preferences > Advanced > Show Develop menu in menu bar`.
 - Enable `Develop > Allow Unsigned Extensions`.
 - Enable the extension by checking the box in `Safari > Preferences > Extensions`.
 
-**Note: Converting the extension to be Safari compatible requires Xcode 12+ to be installed. For using the extension Safari 14+ is required**
+**Note: Safari 14+ is required**
 
 # Web
 
