@@ -233,6 +233,18 @@ The `isPlaying` property indicates whether or not the movie is currently playing
 
 The `config` property indicates any configuration that should apply to this specific player.
 
+### How to get metadata?
+
+To get `metadata` you will need to use addEventListener to respond to the `loadedmetadata` event. 
+
+For example, this is how you find out if the game is ActionScript3. It will return in the console `true` if the game is AS3 or `false` if the game is not AS3.
+
+```
+player.addEventListener('loadedmetadata', () => {
+  console.info(player.metadata.isActionScript3);
+})
+```
+
 ## Configuration Options
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
