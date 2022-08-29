@@ -239,7 +239,7 @@ To get `metadata` you will need to use addEventListener to respond to the `loade
 
 For example, this is how you find out if the game is ActionScript3. It will return in the console `true` if the game is AS3 or `false` if the game is not AS3.
 
-```
+```javascript
 player.addEventListener('loadedmetadata', () => {
   console.info(player.metadata.isActionScript3);
 })
