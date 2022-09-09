@@ -35,6 +35,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [FlashKit](https://board.flashkit.com/board/)
 * [openfl-samples-as3](https://github.com/openfl/openfl-samples-as3)
 * [openfl SWF sample](https://github.com/openfl/swf)
+* [Flex SDK](https://flex.apache.org/installer.html): AS3 Related.
 * [Harman AIR](https://airsdk.harman.com/): AS3 Related with more classes.
 * [Flod](https://github.com/photonstorm/Flod): AS3 Related, Used for replay modules music.
 
