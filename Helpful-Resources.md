@@ -30,7 +30,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flixel Community](https://github.com/FlixelCommunity/flixel): AS3 Related, The Fork version of [Adam Atomic's Flixel](https://github.com/AdamAtomic/flixel).
 * [AS3 Game Gears](http://www.as3gamegears.com/tag/mit/): AS3 Related.
 * [Pouet](https://www.pouet.net/prodlist.php?platform%5B%5D=Flash): Flash Demoscene etc.
-* [Away3d](https://github.com/away3d/): AS3 Related, 3D Flash Engine.
+* [Away3d](https://github.com/away3d/): AS3 Related, 3D Engine.
 * [as3-test](https://github.com/huwdp/as3-tests): AS3 Related, All AS3 Stuff testing.
 * [FlashKit](https://board.flashkit.com/board/)
 * [openfl-samples-as3](https://github.com/openfl/openfl-samples-as3)
@@ -38,6 +38,8 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flex SDK](https://flex.apache.org/installer.html): AS3 Related.
 * [Harman AIR](https://airsdk.harman.com/): AS3 Related with more classes.
 * [Flod](https://github.com/photonstorm/Flod): AS3 Related, Used for replay modules music.
+* [Flare3d](http://flare3d.com/): AS3 Related, 3D Engine.
+* [Papervision3D](https://code.google.com/archive/p/papervision3d/): 3D Engine, Include AS2 And AS3.
 
 Pages in this Wiki:
 
