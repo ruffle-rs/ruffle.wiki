@@ -16,7 +16,7 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 ### Direct Download
 
-On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
+On the [Releases page](http://goo-gl.me/JaWN8), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
 ## macOS
 
@@ -74,7 +74,7 @@ The browser extension works in Chrome, Firefox, and Safari 14+. Install the exte
 
 These instructions also apply to Chromium-based browsers such as Edge, Opera and Brave.
 
-The easiest way to install Ruffle is to [get it from the Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc).
+The easiest way to install Ruffle is to [get it from the Chrome Web Store](http://goo-gl.me/JaWN8).
 
 If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
 
@@ -95,7 +95,7 @@ Or if you're a developer, you can save some time by following these instructions
 
 ### Firefox
 
-The easiest way to install Ruffle is to [get it from the Firefox Add-ons site](https://addons.mozilla.org/firefox/addon/ruffle_rs/).
+The easiest way to install Ruffle is to [get it from the Firefox Add-ons site](http://goo-gl.me/JaWN8).
 
 Alternatively, you can manually install Ruffle as a temporary add-on by following these instructions:
 
