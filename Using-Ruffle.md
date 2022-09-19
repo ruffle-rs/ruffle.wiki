@@ -1,4 +1,4 @@
-[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
+[Nightly builds](http://goo-gl.me/JaWN8) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
 
 You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
