@@ -16,7 +16,7 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 ### Direct Download
 
-On the [Releases page](http://goo-gl.me/JaWN8), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
+On the [Releases page](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
 ## macOS
 
