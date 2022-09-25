@@ -42,7 +42,7 @@ A browser setting is likely interfering with WebAssembly, which Ruffle requires 
 3. Turn off "Enhance your security on the web" <br>
 ![image](https://user-images.githubusercontent.com/71368227/157339880-24edff42-9de0-4ca6-8bb1-198bd958ff01.png)
 
-If you don't want to turn off this setting completely, you can add exceptions for specific sites to allow Ruffle to run. See [this Microsoft documentation](https://docs.microsoft.com/en-us/deployedge/microsoft-edge-security-browse-safer#exception-site-list) for more information.
+If you don't want to turn off this setting completely, you can add exceptions for specific sites to allow Ruffle to run. See [this Microsoft documentation](https://support.microsoft.com/en-us/microsoft-edge/enhance-your-security-on-the-web-with-microsoft-edge-b8199f13-b21b-4a08-a806-daed31a1929d) for more information.
 
 ### How do I uninstall Ruffle?
 The Ruffle desktop app is portable; just delete its folder to uninstall it.
