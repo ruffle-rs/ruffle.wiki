@@ -33,7 +33,7 @@ As Ruffle emulates text fields, much functionality is missing, including opening
 Ruffle cannot run directly on local HTML files because of browser limitations, so you'll need to access the files via a local web server. If you use Chrome, the easiest option is to install the [Web Server for Chrome extension](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb). Or if you have Python, you can run this command from the folder containing your files: `python -m http.server`.
 
 <a name="edge-webassembly-error"></a>
-### I'm trying to use ruffle on Microsoft Edge, but I always get a "Something went wrong" error.
+### I'm trying to use ruffle on Microsoft Edge, but it runs extremely slowly or I get a "Something went wrong" error.
 A browser setting is likely interfering with WebAssembly, which Ruffle requires to run. To fix this problem, follow the steps below.
 1. Open Microsoft Edge's settings <br>
 ![image](https://user-images.githubusercontent.com/71368227/157339733-e7c5f3fa-ba2c-4e70-b26c-4adcf100ead6.png)
