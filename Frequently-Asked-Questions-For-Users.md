@@ -14,7 +14,7 @@ Unfortunately, your content was using Actionscript 3, which Ruffle does not yet 
 ### When will this work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (March 8th, 2022), minimal support will take at least several months to develop. See the [ActionScript 3 tracking issue](https://github.com/ruffle-rs/ruffle/issues/1368) for more details.
+There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (September 2022), Ruffle supports several simple AS3 games, but reasonable level of support will take at least several months to develop. See the [ActionScript 3 tracking issue](https://github.com/ruffle-rs/ruffle/issues/1368) for more details.
 
 If you’re wondering why ActionScript 3 support is taking a long time to develop, see [this comment](https://github.com/ruffle-rs/ruffle/issues/4537#issuecomment-870982834) for an in-depth explanation.
 
