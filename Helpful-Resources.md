@@ -40,6 +40,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flod](https://github.com/photonstorm/Flod): AS3 Related, Used for replay modules music.
 * [Flare3d](http://flare3d.com/): AS3 Related, 3D Engine.
 * [Papervision3D](https://code.google.com/archive/p/papervision3d/): 3D Engine, Include AS2 And AS3.
+* [as3-utils](https://github.com/as3/as3-utils): reusable as3 package
 
 Pages in this Wiki:
 
