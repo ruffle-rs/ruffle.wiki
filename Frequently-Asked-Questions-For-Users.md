@@ -55,6 +55,10 @@ If Ruffle is still running on a website after you uninstalled the extension, tha
 ### When browsing the Wayback Machine, I see a box saying "Adobe Flash Player is no longer supported."
 In Chrome, Edge and other Chromium-based browsers, the Ruffle extension sometimes cannot load early enough to play Flash content on the page. To fix the issue, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
 
+<a name="internetarchive"></a>
+### When I try to view Flash items on the Internet Archive, I always get a "Something went wrong" error.
+This can happen when the Internet Archive updates their Ruffle setup but your browser still has the old version cached. To fix the problem, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
