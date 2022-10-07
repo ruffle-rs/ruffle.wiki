@@ -32,7 +32,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Lightspark](http://lightspark.github.io/) (started in 2008): Written in C++. Supports most of AS3, and can fallback to GNU Gnash for AS1/2.
 * [GNU Gnash](https://www.gnu.org/software/gnash/) (started in 2005): Written in C++. Focused on AS1/2, but has basic AS3 support.
 * [Mozilla Shumway](https://github.com/mozilla/shumway) (started in 2012): Written in TypeScript.
-* [swf2js](https://swf2js.com/en/) (started in 2013): Written in JavaScript. Has a paid that supports more features.
+* [swf2js](https://swf2js.com/en/) (started in 2013): Written in JavaScript. Has a paid version that supports more features.
 * [swfdec](https://github.com/mltframework/swfdec) (open-source since 2002): Written in C. Supports only AS1/2.
 * [WAFlash](https://vidkidz.github.io/): Closed-source. Supports both AS1/2 and AS3 well.
 
