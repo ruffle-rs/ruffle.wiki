@@ -26,7 +26,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Haxe support for Pixel Bender bytecode](https://github.com/HaxeFoundation/format/tree/master/format/pbj): The Haxe project's code for parsing Adobe Pixel Bender bytecode.
 * [Pixel Bender Tools for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe Pixel Bender bytecode. This is based off of the same Haxe code, and contains unit tests that assemble and run a shader: https://jamesward.com/2009/04/29/announcing-pbjas-an-actionscript-3-pixel-bender-shader-library/
 
-## Other projects
+## Similar projects
 
 * [AVM+](https://github.com/adobe/avmplus), Adobe's open-sourced AVM2 virtual machine, MPL licensed. Sometimes known as Tamarin.
 * [Lightspark](http://lightspark.github.io/) (started in 2008): Written in C++. Supports most of AS3, and can fallback to GNU Gnash for AS1/2.
