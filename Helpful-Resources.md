@@ -28,10 +28,11 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 
 ## Similar projects
 
-* [AVM+](https://github.com/adobe/avmplus), Adobe's open-sourced AVM2 virtual machine, MPL licensed. Sometimes known as Tamarin.
-* [Lightspark](http://lightspark.github.io/) (started in 2008): Written in C++. Supports most of AS3, and can fallback to GNU Gnash for AS1/2.
-* [GNU Gnash](https://www.gnu.org/software/gnash/) (started in 2005): Written in C++. Focused on AS1/2, but has basic AS3 support.
-* [Mozilla Shumway](https://github.com/mozilla/shumway) (started in 2012): Written in TypeScript.
+* [AVMplus](https://github.com/adobe/avmplus), Adobe's open-sourced AVM2 virtual machine, MPL licensed. Sometimes known as Tamarin.
+* [Lightspark](http://lightspark.github.io/) (started in 2008): Open-source, written in C++. Supports most of AS3, and can fallback to GNU Gnash for AS1/2.
+* [GNU Gnash](https://www.gnu.org/software/gnash/) (started in 2005): Open-source, written in C++. Focused on AS1/2, but has basic AS3 support.
+* [Mozilla Shumway](https://github.com/mozilla/shumway) (started in 2012): Open-source, written in TypeScript.
+* [AwayFL](https://awayfl.org/): Open-source, written in TypeScript. Focuses on early AS3 content.
 * [swf2js](https://swf2js.com/en/) (started in 2013): Written in JavaScript. Has a paid version that supports more features.
 * [swfdec](https://github.com/mltframework/swfdec) (open-source since 2002): Written in C. Supports only AS1/2.
 * [WAFlash](https://vidkidz.github.io/): Closed-source. Supports both AS1/2 and AS3 well.
