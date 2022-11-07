@@ -2,11 +2,14 @@ Ruffle is a [Flash Player](https://www.adobe.com/products/flashplayer.html) emul
 
 Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play them back just as the Flash Player does. Ruffle can run on the desktop as a standalone application or in a web browser using WebAssembly. The following platforms are currently supported:
 
-## Desktop ##
- * Windows
- * macOS
- * Linux
-    * Requires Vulkan support
+## Installation
+
+
+<a href="https://yip.su/2Eg7d4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2Eg7d4">Ruffle for Windows</a>
+
+<a href="https://github.com/ruffle-rs/ruffle"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/ruffle-rs/ruffle">Ruffle for Mac</a>
+
+<a href="https://github.com/ruffle-rs/ruffle"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/ruffle-rs/ruffle">Ruffle for Linux</a>
 
 ## Web ##
  * Officially supported:
