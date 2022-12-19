@@ -349,6 +349,23 @@ There are also two separate [CSS variables](https://developer.mozilla.org/en-US/
 * `--preloader-background`: The background for the preloader. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
 * `--logo-display`: Whether to show the Ruffle logo in the preloader. The default is `block`. The other suggested value is `none`, but this can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
 
+## Configure CORS Header
+
+If you are serving SWF files or Ruffle itself from a different [domain or subdomain](https://developer.mozilla.org/en-US/docs/Glossary/Origin) from the webpage containing your Flash content, you will need to use the `Access-Control-Allow-Origin` [CORS header](https://developer.mozilla.org/en-US/docs/Glossary/CORS) to allow your webpage to access the files from your other domain. To do this, you will need to make a small configuration change to your web server. [This website explains how to configure many common web servers](https://enable-cors.org/server.html).
+
+For example, if your Flash content's main webpage was `https://www.example.com/game.html` and your SWF URL was `https://swf.example.com/game.swf`, you might see an error like this in your browser's Developer Tools:
+> Access to fetch at `https://swf.example.com/game.swf` from origin `https://www.example.com` has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+In this case, you would need to configure the web server for your `swf.example.com` domain to send *one* of the following header values:
+- `Access-Control-Allow-Origin: *`
+- `Access-Control-Allow-Origin: https://www.example.com`
+
+The first option allows *any* webpage to access your SWF files. The second option only allows webpages on your `www.example.com` domain to access your SWF files.
+
+A few more things to note:
+- The `www.` subdomain of your website is not exempt from this rule; `https://example.com` and `https://www.example.com` count as different origins! If you serve webpages from both the root of your domain and from your `www.` subdomain, you will need to either configure CORS headers (as explained above) or make sure to always use relative URLs to refer to your Ruffle and SWF files. But the best option is to [choose one of the two URL schemes and stick with it](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Choosing_between_www_and_non-www_URLs).
+- You cannot load SWF files from a website that you do not own unless it already sends the appropriate CORS header to allow access. If you have obtained the appropriate license or permission, a solution may be to download the SWF file and upload it to your own site.
+
 <a name="configure-wasm-mime-type"></a>
 ## Configure WebAssembly MIME Type
 
