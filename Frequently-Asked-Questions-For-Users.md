@@ -24,7 +24,9 @@ While you can no longer run Flash Player in modern browsers, you can still run S
 
 ### Can I install Ruffle on my mobile device?
 
-Ruffle does not have any official mobile apps yet. But websites that self-host content using Ruffle should work in modern mobile browsers. And if you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
+Ruffle does not have any official mobile apps yet. But if you have an SWF file downloaded to your device, you can play the file in your web browser using the [Ruffle Web Demo](https://ruffle.rs/demo/). Websites that self-host content using Ruffle work on mobile devices too. For example, the Internet Archive has a constantly growing [collection of Flash files](https://archive.org/details/softwarelibrary_flash) running via Ruffle in your browser - no download required.
+
+If you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
 
 As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
 
