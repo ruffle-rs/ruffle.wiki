@@ -53,7 +53,7 @@ On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the
 
 If you prefer the command line, you can install Ruffle using the commands below:
 ```bash
-wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-macos-universal.tar.gz"
+wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-linux-x86_64.tar.gz"
 tar -xzvf "$(basename "$_")"
 sudo install ruffle /usr/local/bin
 ```
