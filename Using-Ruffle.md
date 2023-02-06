@@ -341,7 +341,11 @@ player.config = {
 * "exactfit": Makes the entire SWF file visible in the specified area without trying to preserve the original aspect ratio. Distortion can occur.
 * "noscale": Prevents the SWF file from scaling to fit the area of the player. Cropping can occur.
  
-`quality` A string with a default value of "high". Does nothing in Ruffle currently but can still be set and may do something in the future. The main options are "low", "medium", "high", and "best".
+`quality` A string with a default value of "high". Affects MSAA in Ruffle (except on low-end devices that use fall-back rendering). The main options are:
+* "low": Prefer a sample count of 1 for MSAA.
+* "medium": Prefer a sample count of 2 for MSAA.
+* "high": Prefer a sample count of 4 for MSAA.
+* "best": Prefer a sample count of 4 for MSAA.
 
 `playerVersion` A number that controls the player version that is reported to the movie. If this is not set, Ruffle will default to the newest player version (32).
 
