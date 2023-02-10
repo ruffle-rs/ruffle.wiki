@@ -231,6 +231,8 @@ The `readyState` property indicates the readiness of the playing movie. It can h
 
 The `isPlaying` property indicates whether or not the movie is currently playing. It will be `true` if the movie is playing, and `false` if it's paused.
 
+The `volume` property allows you to set the volume of the player. It can have any value between 0 and 1. For example, 0 will mute the player, 0.5 will set it to half volume, and 1 (the default value) is full volume.
+
 The `config` property indicates any configuration that should apply to this specific player.
 
 ### How to get metadata?
