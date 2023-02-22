@@ -278,6 +278,7 @@ window.RufflePlayer.config = {
     "menu": true,
     "salign": "",
     "scale": "showAll",
+    "forceScale": false,
     "quality": "high",
     "preloader": true,
 };
@@ -342,6 +343,8 @@ player.config = {
 * "noborder": Scales the SWF file to fill the specified area, while maintaining the original aspect ratio of the file. The content may be cropped, but no distortion occurs.
 * "exactfit": Makes the entire SWF file visible in the specified area without trying to preserve the original aspect ratio. Distortion can occur.
 * "noscale": Prevents the SWF file from scaling to fit the area of the player. Cropping can occur.
+
+`forceScale` A boolean, default false, which prevents movies from changing the stage scale mode when set to true.
  
 `quality` A string with a default value of "high". Affects MSAA in Ruffle (except on low-end devices that use fall-back rendering). The main options are:
 * "low": Prefer a sample count of 1 for MSAA.
