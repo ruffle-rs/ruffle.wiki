@@ -64,7 +64,9 @@ After you have extracted the appropriate file for your platform, navigate to the
 
 If you're on Windows, type `ruffle filename.swf` to run an SWF, or type `ruffle --help` to see the rest of the command-line options.
 
-If you're on Linux or Mac, type `./ruffle filename.swf` to run an SWF, or type `./ruffle --help` to see the rest of the command-line options.
+If you're on Linux, type `./ruffle filename.swf` to run an SWF, or type `./ruffle --help` to see the rest of the command-line options.
+
+If you're on Mac, type `./Ruffle.app/Contents/MacOS/ruffle filename.swf` to run an SWF, or type `./Ruffle.app/Contents/MacOS/ruffle --help` to see the rest of the command-line options.
 
 # Browser Extension
 
