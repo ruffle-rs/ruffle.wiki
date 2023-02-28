@@ -6,7 +6,6 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
  * Windows
  * macOS
  * Linux
-    * Requires Vulkan support
 
 ## Web ##
  * Officially supported:
