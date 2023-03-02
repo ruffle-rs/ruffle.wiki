@@ -28,7 +28,7 @@ Ruffle does not have any official mobile apps yet. But if you have an SWF file d
 
 If you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
 
-As Ruffle emulates text fields, much functionality is missing, including opening the on-screen keyboard on touchscreen devices. In order to input text you can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
+The virtual keyboard should appear when you click an editable text field, but if a game has keyboard controls, functionality may be missing. You can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
 
 ### How can I use Ruffle with local HTML files?
 
