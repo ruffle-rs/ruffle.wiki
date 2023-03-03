@@ -356,11 +356,11 @@ player.config = {
 
 `playerVersion` A number that controls the player version that is reported to the movie. If this is not set, Ruffle will default to the newest player version (32).
 
-`preloader` A boolean indicating whether to show the built-in Ruffle preloader. When set to false, the area of the Flash animation will remain blank until the wasm and swf are ready to be displayed using Ruffle.
+`splashScreen` A boolean indicating whether to show the built-in Ruffle splash screen. When set to false, the area of the Flash animation will remain blank until the wasm and swf are ready to be displayed using Ruffle.
 
-There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the preloader when this is set to true:
-* `--preloader-background`: The background for the preloader. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
-* `--logo-display`: Whether to show the Ruffle logo in the preloader. The default is `block`. The other suggested value is `none`, but this can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
+There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the splash screen when this is set to true:
+* `--splash-screen-background`: The background for the splash screen. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
+* `--logo-display`: Whether to show the Ruffle logo in the splash screen. The default is `block`. The other suggested value is `none`, but this can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
 
 ## Configure CORS Header
 
