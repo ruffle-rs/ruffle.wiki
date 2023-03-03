@@ -282,7 +282,7 @@ window.RufflePlayer.config = {
     "scale": "showAll",
     "forceScale": false,
     "quality": "high",
-    "preloader": true,
+    "splashScreen": true,
 };
 ```
 
