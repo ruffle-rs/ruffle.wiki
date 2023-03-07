@@ -1,3 +1,5 @@
+# Note: This document has not been significantly updated since 2020 and does not represent the current state of the project.
+
 # Motivation
 
 The Flash Player has existed since 1996, and there are millions of pieces of Flash content around the web. This content represents an important piece of computing history and culture. Unfortunately, as browser support has faded, this history is no longer easily accessible. This will become even worse [as the Flash Player has reached end of life](https://theblog.adobe.com/adobe-flash-update/).
