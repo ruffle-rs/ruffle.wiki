@@ -18,6 +18,15 @@ Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `windows`. After the file has downloaded, right-click it and choose "Extract All." Open the extracted folder and double-click the `ruffle.exe` file. Use the file chooser that pops up to pick an SWF file on your computer.
 
+### Scoop
+
+If use Scoop, you can install it from the [Versions](https://github.com/ScoopInstaller/Versions) bucket:
+
+```powershell
+scoop bucket add versions # Ensure bucket is added first
+scoop install ruffle-nightly
+```
+
 ## macOS
 
 ### Direct Download
