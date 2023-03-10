@@ -3,7 +3,7 @@ Ruffle is a [Flash Player](https://www.adobe.com/products/flashplayer.html) emul
 Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play them back just as the Flash Player does. Ruffle can run on the desktop as a standalone application or in a web browser using WebAssembly. The following platforms are currently supported:
 
 ## Desktop ##
- * Windows [download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+ * Windows
  * macOS
  * Linux
 
