@@ -15,6 +15,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 
 ## Tools
 
+* [Ruffle Regressions](https://ruffle-regressions.github.io/): A website for quickly testing old versions of Ruffle. Useful for figuring out when a new bug was introduced, or when an old bug was fixed.
 * [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler): The best Flash decompiler. Indispensable for investigating content and debugging emulator issues.
 * [Apache Flex](https://flex.apache.org/): SDK for building Flash-based applications. Includes many utilities, notably an AS3 compiler. Open-sourced at [GitHub](https://github.com/apache/flex-sdk).
 * [MTASC](http://tech.motion-twin.com/mtasc.html): ActionScript 2.0 compiler.
