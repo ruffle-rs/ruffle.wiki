@@ -18,6 +18,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Ruffle Regressions](https://ruffle-regressions.github.io/): A website for quickly testing old versions of Ruffle. Useful for figuring out when a new bug was introduced, or when an old bug was fixed.
 * [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler): The best Flash decompiler. Indispensable for investigating content and debugging emulator issues.
 * [Apache Flex](https://flex.apache.org/): SDK for building Flash-based applications. Includes many utilities, notably an AS3 compiler. Open-sourced at [GitHub](https://github.com/apache/flex-sdk).
+* [Flash Player Archive](https://web.archive.org/web/20170214185354/http://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html): A list of versions of Flash Player projectors, plugins, and SWCs.
 * [MTASC](http://tech.motion-twin.com/mtasc.html): ActionScript 2.0 compiler.
 * [buraks.com](https://www.buraks.com/): A website with old utilities for SWF files.
 * [Flasm](http://www.nowrap.de/flasm.html): An old AVM1 (dis)assembler.
