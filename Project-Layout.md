@@ -23,15 +23,15 @@ An instance of each backend type is passed into `Player` when it is created. `Pl
 
 ### Rendering backend
 
-The rendering backend handles drawing vector art, bitmaps, and text in whatever way suits the platform. The interface is defined by the [`RenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs) trait.
+The rendering backend handles drawing vector art, bitmaps, and text in whatever way suits the platform. The interface is defined by the [`RenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/src/backend.rs) trait.
 
 Current rendering backends:
-* Desktop
-  * [`WgpuRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/wgpu/src/lib.rs) (using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and [`wgpu`](https://github.com/gfx-rs/wgpu-rs) for rendering)
-* Web
+* Desktop and web
+  * [`WgpuRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/wgpu/src/lib.rs) (using [`lyon`](https://github.com/nical/lyon) for vector art tessellation and [`wgpu`](https://github.com/gfx-rs/wgpu) for rendering)
+  * [`NullRenderer`](https://github.com/ruffle-rs/ruffle/blob/master/render/src/backend/null.rs)
+* Web only
   * [`WebCanvasRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/canvas/src/lib.rs) (using [`CanvasRenderingContext2D`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D))
   * [`WebGlRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/render/webgl/src/lib.rs) (using [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API))
-  * [`NullRenderBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/render.rs)
 
 Potential future changes:
 * Desktop
