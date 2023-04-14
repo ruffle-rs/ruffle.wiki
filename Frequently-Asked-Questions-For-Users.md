@@ -62,17 +62,21 @@ In Chrome, Edge and other Chromium-based browsers, the Ruffle extension sometime
 This can happen when a cached script interferes with Ruffle. To fix the problem, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
 
 <a name="ruffle-autoplay"></a>
-### How do I make self-hosted Ruffle start playing content automatically when a page first loads like Flash Player?
+### How do I make Ruffle start playing content automatically when a page first loads like Flash Player?
 
-Unlike Adobe Flash player, modern browsers don't allow content to begin playing audio without user interaction. If Ruffle automatically began playing the visuals but not the audio of content that was meant to start with audio, the audio could become desynced when it does begin, so the content pauses altogether until it has been interacted with, and Ruffle shows an orange play button.
+Unlike Adobe Flash player, modern browsers don't allow content to begin playing audio without user interaction. If Ruffle automatically began playing the visuals but not the audio of content that was meant to start with audio, the audio could become de-synced when it does begin, so the content pauses altogether until it has been interacted with, and Ruffle shows an orange play button.
 
 Additionally, unlike Flash Player, Ruffle currently does not support streamed loading of content. Because some content could take a long time to load, and also Ruffle itself can take a while to load as it uses a several megabyte large WebAssembly file, a splash screen was added to indicate that progress occurred. 
 
-However, all of that is just the default behavior. If your content is not meant to start playing audio before interaction anyway, the play button is unnecessary. Also, the splash screen could look strange on old-Flash based websites, and is not as necessary if the Flash content loads quickly anyway (though Ruffle itself can still take some time to load). If all of that is the case, you can use these configuration options (see https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#configuration-options):
+However, all of that is just the default behavior. If your content is not meant to start playing audio before interaction anyway, the play button is unnecessary. Also, the splash screen could look strange on old-Flash based websites, and is not as necessary if the Flash content loads quickly anyway (though Ruffle itself can still take some time to load).
+
+If all of that is the case and you are using the extension: You can click the Ruffle symbol to enable the option "Play automatically without splash screen (then click to unmute)"
+
+If all of that is the case and you are self-hosting Ruffle, you can use these configuration options (see https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#configuration-options):
 
 ```javascript
 window.RufflePlayer.config = {
-     // Start playing the content without audio if the browser in use does not allow audio to autoplay
+     // Start playing the content automatically, without audio if the browser in use does not allow audio to autoplay
     "autoplay": "on",
     // Do not show an overlay to unmute the content while it plays; when the content area receives its first interaction, it will unmute
     "unmuteOverlay": "hidden",
