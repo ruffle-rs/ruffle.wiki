@@ -1,6 +1,7 @@
 This page lists errata and undocumented information from the official Flash specifications provided by Adobe:
  * [SWF File Format Specification v19](http://web.archive.org/web/20220205011833/https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf) (SWF19)
  * [ActionScript Virtual Machine 2 (AVM2) Overview](http://web.archive.org/web/20220110030016/https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf) (AVM2)
+ * Video File Format Specification v10
 
 (TODO: Jot down anything I vaguely remember being incorrect)
 
@@ -114,3 +115,10 @@ When reading an variable-length encoded `s32`, no sign-extension is done. The va
 `0b1000_0000 0b0100_0000` as an `s32` is `8192`, not as `-8192`.
 
 `0b1000_0000 0b1000_0000 0b1000_0000 0b1000_0000 0b0000_1000` is `-2147483648`.
+
+# Video
+
+## FLV type flags are specified backwards
+(VFFS p.4)
+
+The type flags in the FLV header indicate if an FLV has Audio or Video tags. The specification reserves 5 bits for future purposes, one bit for if there's audio tags, another reserved bit, and one bit for if there's video tags. This implies that a video file with an audio track should have a type flags byte of `0xA0`, but actual FLV files (at least those encoded by FFmpeg) have a `0x05`, which is reversed.
