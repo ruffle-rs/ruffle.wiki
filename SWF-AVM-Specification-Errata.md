@@ -122,3 +122,10 @@ When reading an variable-length encoded `s32`, no sign-extension is done. The va
 (VFFS p.4)
 
 The type flags in the FLV header indicate if an FLV has Audio or Video tags. The specification reserves 5 bits for future purposes, one bit for if there's audio tags, another reserved bit, and one bit for if there's video tags. This implies that a video file with an audio track should have a type flags byte of `0xA0`, but actual FLV files (at least those encoded by FFmpeg) have a `0x05`, which is reversed.
+
+## Script data blocks start with an extra trash byte
+(VFFS p.10)
+
+FLV files can include arbitrary ActionScript data. This is structured as calling arbitrary methods on the `NetStream` that is loading the FLV, including the `onMetaData` event handler that gets information about the loaded movie.
+
+In every movie that I've tried to load this script block data is prepended with a `0x02` trash byte. There is no documentation about this byte and it does not appear to have any significance.
