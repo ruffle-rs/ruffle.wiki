@@ -129,3 +129,12 @@ The type flags in the FLV header indicate if an FLV has Audio or Video tags. The
 FLV files can include arbitrary ActionScript data. This is structured as calling arbitrary methods on the `NetStream` that is loading the FLV, including the `onMetaData` event handler that gets information about the loaded movie.
 
 In every movie that I've tried to load this script block data is prepended with a `0x02` trash byte. There is no documentation about this byte and it does not appear to have any significance.
+
+## Script data blocks have missing terminators
+(VFFS p.10)
+
+Script data allows the use of a structure called a `SCRIPTDATAOBJECT`, which is a list of key and value pairs. These are terminated by three bytes: `00 00 09`.
+
+Since `SCRIPTDATAOBJECT` is intended to provide arbitrary ActionScript data, this is a recursively nested type. The FLV spec designers, in the name of development time economy, have the actual list of methods to call be a `SCRIPTDATAOBJECT`. This implies that a method being called with an object should have two `00 00 09` terminators at the end.
+
+Every script data I have only has one terminator; which implies that the whole data block is terminated by it's length and not by an explicit terminator. Further testing will be necessary to determine if Flash Player is tolerant to missing terminators in other cases.
