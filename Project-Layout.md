@@ -59,6 +59,9 @@ Current UI backends:
 * [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/ui.rs) (desktop)
 * [`WebUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/ui.rs) (web)
 
+Potential future changes:
+* [Add a desktop GUI, including a menu bar and context menu, using egui](https://github.com/ruffle-rs/ruffle/pull/10426).
+
 ### Navigator Backend
 
 The navigator backend handles things such as loading external content, HTTP calls, or browsing to different pages. The interface is defined by the [`NavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/navigator.rs) trait.
