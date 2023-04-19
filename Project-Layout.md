@@ -4,8 +4,11 @@
 * [`desktop`](https://github.com/ruffle-rs/ruffle/tree/master/desktop): Desktop frontend and backend code
 * [`render`](https://github.com/ruffle-rs/ruffle/tree/master/render): Rendering backends code
 * [`swf`](https://github.com/ruffle-rs/ruffle/tree/master/swf): Crate to handle SWF and AS parsing
+* [`video`](https://github.com/ruffle-rs/ruffle/tree/master/video): Video decoding backends
 * [`web`](https://github.com/ruffle-rs/ruffle/tree/master/web): Web frontend and backend code
   * [`packages/demo`](https://github.com/ruffle-rs/ruffle/tree/master/web/packages/demo): The web demo page (served at https://ruffle.rs/demo/)
+  * [`packages/extension`](https://github.com/ruffle-rs/ruffle/tree/master/web/packages/extension): The Ruffle browser extension
+* [`wstr`](https://github.com/ruffle-rs/ruffle/tree/master/wstr): A Flash-compatible implementation of strings using the UCS-2 character set
 
 ## Core
 
