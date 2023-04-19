@@ -123,6 +123,11 @@ When reading an variable-length encoded `s32`, no sign-extension is done. The va
 
 The type flags in the FLV header indicate if an FLV has Audio or Video tags. The specification reserves 5 bits for future purposes, one bit for if there's audio tags, another reserved bit, and one bit for if there's video tags. This implies that a video file with an audio track should have a type flags byte of `0xA0`, but actual FLV files (at least those encoded by FFmpeg) have a `0x05`, which is reversed.
 
+## Video data type flags are specified backwards
+(VFFS p.9)
+
+Same mistake as above. An H.263 keyframe is type byte `0x12`, not `0x21` like a naive reading of the spec would suggest.
+
 ## Script data blocks start with an extra trash byte
 (VFFS p.10)
 
