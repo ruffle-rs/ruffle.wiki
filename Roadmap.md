@@ -1,4 +1,4 @@
-# Note: This document has not been significantly updated since 2020 and does not represent the current state of the project.
+# Note: This document has not been significantly updated since 2020 and does not represent the current state of the project. For AVM2 status, see: https://ruffle.rs/#compatibility
 
 # Motivation
 
