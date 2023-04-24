@@ -18,7 +18,6 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Firefox on Android
  * Not officially supported, but may work:
     * Brave
-    * Older versions of oficially supported browsers prior to Chrome v87,Edge v87,Firefox v84,Safari v14.
     * Opera
     * Tor Browser (no audio due to Tor restrictions. See [#1992](https://github.com/ruffle-rs/ruffle/issues/1992) for more information)
     * Waterfox G3
