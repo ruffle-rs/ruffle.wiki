@@ -283,7 +283,7 @@ window.RufflePlayer.config = {
     "contextMenu": true,
     "showSwfDownload": false,
     "upgradeToHttps": window.location.protocol === "https:",
-    "maxExecutionDuration": {"secs": 15, "nanos": 0},
+    "maxExecutionDuration": 15,
     "logLevel": "error",
     "base": null,
     "menu": true,
@@ -339,7 +339,7 @@ player.config = {
 
 `upgradeToHttps` A boolean, indicating whether inner files should always be loaded over the HTTPS protocol. As this option is designed to prevent cross-domain issues, this means all absolute URLs using the HTTP protocol will be upgraded to HTTPS.
 
-`maxExecutionDuration` An object, allowing the script timeout to be configured. The object must have the `secs` and `nanos` keys, and their values must be an integer.
+`maxExecutionDuration` A number, allowing the script timeout to be configured.
 
 `logLevel` A string, indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
 
