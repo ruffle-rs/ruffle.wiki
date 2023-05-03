@@ -290,8 +290,12 @@ window.RufflePlayer.config = {
     "salign": "",
     "scale": "showAll",
     "forceScale": false,
+    "frameRate": null,
     "quality": "high",
     "splashScreen": true,
+    "preferredRenderer": null,
+    "openUrlMode": "allow",
+    "allowNetworking": "all",
 };
 ```
 
@@ -311,22 +315,22 @@ player.config = {
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
 
-`autoplay` A string, indicating how files should start playing. Possible values are:
+`autoplay` A string with a default value of "auto", indicating how files should start playing. Possible values are:
 - "auto": Ruffle checks if the user's browser allows audio autoplay. If it does, then the file is automatically played, otherwise a button is displayed.
 - "off": Ruffle always displays a button that the user has to click to actually play the file.
 - "on": Ruffle always plays the file, even if the user's browser doesn't allow audio autoplay.
 
-`unmuteOverlay` A string, only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
+`unmuteOverlay` A string with a default value of "visible", only used when autoplay is "on" and the user's browser doesn't allow audio autoplay. Possible values are:
 - "visible": Ruffle displays a "Click to unmute" overlay. The user has to click it to resume audio playback.
 - "hidden": Ruffle doesn't show an overlay and pretends that everything is fine. Clicking the file area resumes audio playback.
 
-`backgroundColor` A string, controlling the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If `null` is specified, then the background color of the SWF file is used.
+`backgroundColor` A string that controls the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If not specified, then the background color of the SWF file is used.
 
 `wmode`: A string, controlling the [window mode](https://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html#main_Using_Window_Mode__wmode__values_) of the player. Values supported by Ruffle are listed below. All other values (including the default value "window") are treated the same as "opaque" by Ruffle.
 - "opaque": The Flash content is layered together with other HTML elements, and the stage color is opaque. Content can render above or below Ruffle based on CSS rendering order.
 - "transparent": The Flash content is layered together with other HTML elements, and the stage color is transparent. Content beneath Ruffle will be visible through transparent areas.
 
-`letterbox` A string, used to indicate how Ruffle should handle areas outside the movie stage. Possible values are:
+`letterbox` A string with a default value of "fullscreen", used to indicate how Ruffle should handle areas outside the movie stage. Possible values are:
 - "fullscreen": Letterboxing is only done when the file runs in fullscreen mode.
 - "off": Letterboxing is disabled, so areas outside the movie stage are always be visible. This matches Flash Player's behavior.
 - "on": Letterboxing is enabled when the container's aspect ratio doesn't match the movie's aspect ratio.
@@ -341,9 +345,9 @@ player.config = {
 
 `maxExecutionDuration` A number, allowing the script timeout to be configured.
 
-`logLevel` A string, indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
+`logLevel` A string with a default value of "error", indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
 
-`base` A string, default null, which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful when your SWF file is kept in a different directory from your other files.
+`base` A string which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful when your SWF file is kept in a different directory from your other files.
 
 `menu` A boolean, default true, which specifies if movie playback controls are available in the context menu.
 
@@ -356,6 +360,8 @@ player.config = {
 * "noscale": Prevents the SWF file from scaling to fit the area of the player. Cropping can occur.
 
 `forceScale` A boolean, default false, which prevents movies from changing the stage scale mode when set to true.
+
+`frameRate` A number that can be used to force the player to run at a specific frame rate, overriding the movie's frame rate.
  
 `quality` A string with a default value of "high". Affects MSAA in Ruffle (except on low-end devices that use fall-back rendering). The main options are:
 * "low": Prefer a sample count of 1 for MSAA.
@@ -366,6 +372,19 @@ player.config = {
 `playerVersion` A number that controls the player version that is reported to the movie. If this is not set, Ruffle will default to the newest player version (32).
 
 `splashScreen` A boolean indicating whether to show the built-in Ruffle splash screen. When set to false, the area of the Flash animation will remain blank until the wasm and swf are ready to be displayed using Ruffle.
+
+`preferredRenderer` A string which specifies the preferred render backend of the Ruffle player. By default, Ruffle chooses the most featureful backend supported by the user's system, falling back to more basic backends if necessary. The available backends are listed below in order of default preference. Warning: these may change in future Ruffle releases! If you use this option, you will need to test your content in each new Ruffle version before deployment to ensure that it continues to work as expected.
+* "webgpu": An [in-development API](https://caniuse.com/webgpu) that will be preferred if available in the future. Should behave the same as wgpu-webgl, except with lower overhead and thus better performance.
+* "wgpu-webgl": The most featureful and currently preferred backend. Rendering is done the same way as in the desktop app, then translated to WebGL on-the-fly.
+* "webgl": A vanilla WebGL backend. Was the default backend until the start of 2023, but is now used as a fallback for devices that do not support WebGL 2. Supports fewer features and has a faster initialization time; may be useful for content that does not need advanced features like bitmap drawing or blend modes.
+* "canvas": The slowest and most basic backend, used as a fallback when all else fails. However, this is currently the only backend that accurately scales hairline strokes. If you notice excessively thick strokes in specific content, you may want to use the canvas renderer for that content until the issue is resolved. See [issue 7369](https://github.com/ruffle-rs/ruffle/issues/7369) for more information.
+
+`openUrlMode` A string with a default value of "allow" that controls what happens when Flash content tries to open a web links. The possible values are:
+* "allow": Allow Flash content to open website URLs.
+* "confirm": A confirmation dialog every time Flash content tries to open a website URL.
+* "deny": Prevent Flash content from opening website URLs.
+
+`allowNetworking` A string with a default value of "all" that can be used to [restrict Flash content from accessing certain networking APIs](https://help.adobe.com/en_US/as3/dev/WS1EFE2EDA-026D-4d14-864E-79DFD56F87C6.html). Currently in Ruffle, the values "internal" and "none" behave identically, only preventing the use of `navigateToURL()` and `ExternalInterface.call()`.
 
 There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the splash screen when this is set to true:
 * `--splash-screen-background`: The background for the splash screen. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
