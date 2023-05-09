@@ -280,7 +280,7 @@ window.RufflePlayer.config = {
     "wmode": "window",
     "letterbox": "fullscreen",
     "warnOnUnsupportedContent": true,
-    "contextMenu": true,
+    "contextMenu": "on",
     "showSwfDownload": false,
     "upgradeToHttps": window.location.protocol === "https:",
     "maxExecutionDuration": 15,
@@ -337,7 +337,10 @@ player.config = {
 
 `warnOnUnsupportedContent` A boolean, indicating whether an overlay with a warning message is displayed when loading a movie with unsupported content. At the time of writing, this message applies to movies made with ActionScript 3 (running on AVM2).
 
-`contextMenu` A boolean, indicating whether a context menu should be shown when right-clicking a Ruffle instance.
+`contextMenu` A string with a default value of "on", indicating whether a context menu should be shown when right-clicking or, on touch devices, long-pressing a Ruffle instance. Possible values are:
+- "on": A context menu should be shown when right-clicking or, on touch devices, long-pressing a Ruffle instance.
+- "rightClickOnly": A context menu should be shown when right-clicking a Ruffle instance, but not when long-pressing a Ruffle instance on touch devices.
+- "off": A context menu should not be shown when right-clicking or, on touch devices, long-pressing a Ruffle instance.
 
 `showSwfDownload` A boolean, indicating whether to show an option in the context menu to download the loaded movie.
 
