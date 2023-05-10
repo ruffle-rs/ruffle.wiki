@@ -12,6 +12,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [JPEXS AVM2 Instruction List](https://jindrapetrik.github.io/as3_pcode_instructions.en.html): List of AVM2 instructions (including undocumented).
 * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
 * [`wasm-bindgen` documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
+* [Flash Player release notes](https://web.archive.org/web/*/https://helpx.adobe.com/flash-player/release-note/*): Official Adobe release notes for each Flash Player version
 
 ## Tools
 
