@@ -13,6 +13,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
 * [`wasm-bindgen` documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
 * [Flash Player release notes](https://web.archive.org/web/*/https://helpx.adobe.com/flash-player/release-note/*): Official Adobe release notes for each Flash Player version
+* [Pixel Bender developer center](https://web.archive.org/web/20190816105337/https://www.adobe.com/devnet/archive/pixelbender.html)
 
 ## Tools
 
