@@ -21,7 +21,7 @@ If you’re wondering why ActionScript 3 support is taking a long time to develo
 ### What if I really want to play this content?
 
 While you can no longer run Flash Player in modern browsers, you can still run SWF files in the [official desktop Flash Player](http://web.archive.org/web/20220331041116/https://www.adobe.com/support/flashplayer/debug_downloads.html). You can also research other projects like [Flashpoint](https://bluemaxima.org/flashpoint/) or [Lightspark](https://lightspark.github.io/).  
-To obtain the SWF file from an online Ruffle emulator, right click the emulator and copy debug info, and locate the URL to the hosted SWF file.  
+To obtain the SWF file from an online Ruffle emulator, open the context menu on the Ruffle container, then click "Copy Debug Info"- the SWF URL should be included in the debug info. Alternatively, the Ruffle extension has a toggle to show a "Download SWF" button in the context menu.
 
 ### Can I install Ruffle on my mobile device?
 
