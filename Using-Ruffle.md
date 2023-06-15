@@ -296,6 +296,7 @@ window.RufflePlayer.config = {
     "preferredRenderer": null,
     "openUrlMode": "allow",
     "allowNetworking": "all",
+    "favorFlash": true,
 };
 ```
 
@@ -388,6 +389,8 @@ player.config = {
 * "deny": Prevent Flash content from opening website URLs.
 
 `allowNetworking` A string with a default value of "all" that can be used to [restrict Flash content from accessing certain networking APIs](https://help.adobe.com/en_US/as3/dev/WS1EFE2EDA-026D-4d14-864E-79DFD56F87C6.html). Currently in Ruffle, the values "internal" and "none" behave identically, only preventing the use of `getURL()` (AS2), `navigateToURL()` (AS3), and `ExternalInterface.call()` (AS2/AS3).
+
+`favorFlash` A boolean with a default value of true indicating whether to favor using the real Adobe Flash Player over Ruffle if the browser supports it.
 
 There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the splash screen when this is set to true:
 * `--splash-screen-background`: The background for the splash screen. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
