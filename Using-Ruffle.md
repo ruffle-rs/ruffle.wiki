@@ -288,6 +288,7 @@ window.RufflePlayer.config = {
     "base": null,
     "menu": true,
     "salign": "",
+    "forceAlign": false,
     "scale": "showAll",
     "forceScale": false,
     "frameRate": null,
@@ -356,6 +357,8 @@ player.config = {
 `menu` A boolean, default true, which specifies if movie playback controls are available in the context menu.
 
 `salign` A string with a default value of "". This controls the position of the movie after scaling to fill the viewport and crops it as needed. The default alignment is centered. T, L, B, and R mean top, left, bottom, and right respectively. Can technically be any number of T's, L's, B's, and R's in any order, but the logical choices are "", "T", "L", "B", "R", "TL"/"LT", "TR"/"RT", "BL"/"LB", or "BR"/"RB". If you use some strange combination with both T's and B's or both L's and R's, keep in mind the precedence is L > R > "" and T > B > "".
+
+`forceAlign` A boolean, default false, which prevents movies from changing the stage alignment (salign) when set to true.
  
 `scale` A string with a default value of "showAll". This control's the movie's initial stage scale mode. The options are:
 * "showAll": Makes the entire SWF file visible in the specified area without distortion, while maintaining the original aspect ratio of the movie. Borders can appear on two sides of the movie.
