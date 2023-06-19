@@ -274,6 +274,7 @@ window.RufflePlayer.config = {
     "polyfills": true,
 
     // Options affecting files only
+    "allowScriptAccess": false,
     "autoplay": "auto",
     "unmuteOverlay": "visible",
     "backgroundColor": null,
@@ -316,6 +317,8 @@ player.config = {
 `publicPath` A string, automatically set by Ruffle on initialization to be wherever `ruffle.js` is included from. This option should only be specified if you encounter issues loading Ruffle. Note that the path must NOT include any file name.
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
+
+`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust.
 
 `autoplay` A string with a default value of "auto", indicating how files should start playing. Possible values are:
 - "auto": Ruffle checks if the user's browser allows audio autoplay. If it does, then the file is automatically played, otherwise a button is displayed.
