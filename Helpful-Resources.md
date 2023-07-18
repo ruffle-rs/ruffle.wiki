@@ -9,6 +9,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [AMF0 Specification](https://web.archive.org/web/20220122035929if_/https://www.adobe.com/content/dam/acom/en/devnet/pdf/amf0-file-format-specification.pdf): Adobe's official documentation of Action Message Format used in AVM1's `SharedObject`.
 * [AMF3 Specification](https://web.archive.org/web/20220122035930if_/https://www.adobe.com/content/dam/acom/en/devnet/pdf/amf-file-format-spec.pdf): Adobe's official documentation of Action Message Format used in AVM2's `flash.net.SharedObject`, `ByteArray.readObject` and `ByteArray.writeObject`.
 * [FLV Specification](http://download.macromedia.com/f4v/video_file_format_spec_v10_1.pdf): Adobe's official documentation of the Flash Video file format.
+* [Cross-domain policy file specification](https://web.archive.org/web/20200720090306/https://www.adobe.com/devnet/articles/crossdomain_policy_file_spec.html): Adobe's official documentation of the `crossdomain.xml` standard.
 * [JPEXS AVM2 Instruction List](https://jindrapetrik.github.io/as3_pcode_instructions.en.html): List of AVM2 instructions (including undocumented).
 * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
 * [`wasm-bindgen` documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
