@@ -39,7 +39,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [GNU Gnash](https://www.gnu.org/software/gnash/) (started in 2005): Open-source, written in C++. Focused on AS1/2, but has basic AS3 support.
 * [Mozilla Shumway](https://github.com/mozilla/shumway) (started in 2012): Open-source, written in TypeScript.
 * [AwayFL](https://awayfl.org/): Open-source, written in TypeScript. Focuses on early AS3 content.
-* [swf2js](https://swf2js.com/en/) (started in 2013): Written in JavaScript. Has a paid version that supports more features.
+* [swf2js](https://swf2js.com/en/) (started in 2013): Written in JavaScript. Has a paid version that supports more features. The open-source [Next2D](https://next2d.app/) animation library is based upon the paid version of swf2js.
 * [swfdec](https://github.com/mltframework/swfdec) (open-source since 2002): Written in C. Supports only AS1/2.
 * [WAFlash](https://vidkidz.github.io/): Closed-source. Supports both AS1/2 and AS3 well.
 * [OpenFL](https://github.com/openfl/openfl/): An open-source implementation of most Flash APIs, written in Haxe.
