@@ -48,7 +48,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 ## SWF resources
 
 * [Newgrounds.com](https://www.newgrounds.com/portal): Many historic SWF files.
-* [BlueMaxima's Flashpoint](https://bluemaxima.org/flashpoint/): The largest archive of SWF content available.
+* [Flashpoint Archive](https://flashpointarchive.org/): The largest archive of SWF content available.
 
 ## Pages in this Wiki
 
