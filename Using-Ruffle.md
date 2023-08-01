@@ -400,7 +400,7 @@ player.config = {
 
 `allowNetworking` A string with a default value of "all" that can be used to [restrict Flash content from accessing certain networking APIs](https://help.adobe.com/en_US/as3/dev/WS1EFE2EDA-026D-4d14-864E-79DFD56F87C6.html). Currently in Ruffle, the values "internal" and "none" behave identically, only preventing the use of `getURL()` (AS2), `navigateToURL()` (AS3), and `ExternalInterface.call()` (AS2/AS3).
 
-`favorFlash` A boolean with a default value of true indicating whether to favor using the real Adobe Flash Player over Ruffle if the browser supports it.
+`favorFlash` A boolean with a default value of true indicating whether to skip polyfilling Flash embeds if the user's browser has the real Adobe Flash Player plugin installed.
 
 ## Configure CORS Header
 
