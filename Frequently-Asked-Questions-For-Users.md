@@ -5,13 +5,7 @@
 Flash Player has been [removed from browsers in 2021](https://www.adobe.com/products/flashplayer/end-of-life.html). As of now, the only ways of using the official player is using desktop players, alternative browsers or obsolete versions of browsers.
 Ruffle is a project that allows running Flash content in the browser without the official player.
 
-### Why did I get a message about unsupported content?
-
-Currently Ruffle only supports games written in ActionScript 1 and 2. This includes all games before 2006 and only some games released later.
-
-Unfortunately, your content was using ActionScript 3, which Ruffle does not yet support.
-
-### When will this work?
+### When will the game I want to play work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
 There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (April 2023), Ruffle supports several simple and even some slightly more complex AS3 games, but further support is still being developed. See the [ActionScript 3 API Implementation page](https://ruffle.rs/avm2.html) for advanced implementation details of current API support.
