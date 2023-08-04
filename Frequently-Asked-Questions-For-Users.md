@@ -9,7 +9,7 @@ Ruffle is a project that allows running Flash content in the browser without the
 
 Currently Ruffle only supports games written in ActionScript 1 and 2. This includes all games before 2006 and only some games released later.
 
-Unfortunately, your content was using Actionscript 3, which Ruffle does not yet support.
+Unfortunately, your content was using ActionScript 3, which Ruffle does not yet support.
 
 ### When will this work?
 
