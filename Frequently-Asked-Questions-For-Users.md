@@ -8,7 +8,7 @@ Ruffle is a project that allows running Flash content in the browser without the
 ### When will the game I want to play work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (April 2023), Ruffle supports several simple and even some slightly more complex AS3 games, but further support is still being developed. See the [ActionScript 3 API Implementation page](https://ruffle.rs/avm2.html) for advanced implementation details of current API support.
+There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (August 2023), Ruffle now has decent support for AVM 2, and it's our experience that most games will work well enough to be played. We're still rapidly improving in this area though, so bug reports about any broken content are always welcome! See the [ActionScript 3 API Implementation page](https://ruffle.rs/avm2.html) for advanced implementation details of current API support.
 
 If you’re wondering why ActionScript 3 support is taking a long time to develop, see [this comment](https://github.com/ruffle-rs/ruffle/issues/4537#issuecomment-870982834) for an in-depth explanation.
 
