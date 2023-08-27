@@ -357,7 +357,7 @@ player.config = {
 
 `logLevel` A string with a default value of "error", indicating the logging level inside the browser's console. Possible values are: "error", "warn", "info", "debug" and "trace".
 
-`base` A string which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful when your SWF file is kept in a different directory from your other files.
+`base` A string which specifies the base directory or URL used to resolve all relative path statements in the SWF file. Helpful for when your Flash files are kept in a separate directory from your webpages.
 
 `menu` A boolean, default true, which specifies if movie playback controls are available in the context menu.
 
