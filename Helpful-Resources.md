@@ -16,6 +16,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flash Player release notes](https://web.archive.org/web/*/https://helpx.adobe.com/flash-player/release-note/*): Official Adobe release notes for each Flash Player version
 * [Pixel Bender developer center](https://web.archive.org/web/20190816105337/https://www.adobe.com/devnet/archive/pixelbender.html)
 * [AIR SDK setup](https://helpx.adobe.com/animate/kb/get-started-with-latest-airsdk.html): Instructions for adding AIR SDK to Adobe animate.
+* [Adobe Texture Format (ATF) spec](https://web.archive.org/web/20170725052219/https://www.adobe.com/devnet/archive/flashruntimes/articles/atf-file-format.html): Spec for the ATF format used with Stage3D
 
 ## Tools
 
