@@ -50,9 +50,17 @@ If Ruffle is still running on a website after you uninstalled the extension, tha
 
 
 <a name="hardware-acceleration"></a>
-### Ruffle is laggy or slow in Chrome specifically.
+### Ruffle is laggy or slow in Chrome specifically, even when playing simple SWFs. What can I do?
 
-We have seen many cases where for one reason or another, the hardware acceleration settings in Chrome get disabled or never enabled in the first place, without the user's awareness. You can type chrome://settings/system in the address bar, enable the "Use hardware acceleration when available" toggle and then relaunch the browser.
+This can happen when hardware acceleration is disabled in Chrome. To enable hardware acceleration, follow these steps:
+1. Click the menu button at the top-right of your Chrome window, then click Settings.
+
+![image](https://github.com/ruffle-rs/ruffle/assets/71368227/c9af3408-3bdb-4c2b-a6ee-984e4f5d9575)
+
+2. On the left sidebar, click System.
+3. Turn on "Use hardware acceleration when available."
+
+![image](https://github.com/ruffle-rs/ruffle/assets/71368227/2fa82d4d-6610-433e-b458-d8bde3172d53)
 
 <a name="wayback"></a>
 ### When browsing the Wayback Machine, I see a box saying "Adobe Flash Player is no longer supported."
