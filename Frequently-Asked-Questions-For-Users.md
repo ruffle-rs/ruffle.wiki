@@ -48,6 +48,12 @@ The extension can be uninstalled by right-clicking on the extension and selectin
 
 If Ruffle is still running on a website after you uninstalled the extension, that means that the site is self-hosting Ruffle - it’s already part of the website itself. If you don't want to use Ruffle, you'll have to visit a different website.
 
+
+<a name="hardware-acceleration"></a>
+### Ruffle is laggy or slow in Chrome specifically.
+
+We have seen many cases where for one reason or another, the hardware acceleration settings in Chrome get disabled or never enabled in the first place, without the user's awareness. You can type chrome://settings/system in the address bar, enable the "Use hardware acceleration when available" toggle and then relaunch the browser.
+
 <a name="wayback"></a>
 ### When browsing the Wayback Machine, I see a box saying "Adobe Flash Player is no longer supported."
 In Chrome, Edge and other Chromium-based browsers, the Ruffle extension sometimes cannot load early enough to play Flash content on the page. To fix the issue, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
@@ -79,11 +85,6 @@ window.RufflePlayer.config = {
     "splashScreen": false,
 }
 ```
-
-<a name="hardware-acceleration"></a>
-### Ruffle is laggy or slow in Chrome specifically.
-
-We have seen many cases where for one reason or another, the hardware acceleration settings in Chrome get disabled or never enabled in the first place, without the user's awareness. You can type chrome://settings/system in the address bar, enable the "Use hardware acceleration when available" toggle and then relaunch the browser.
 
 ### How do I sponsor this project?
 
