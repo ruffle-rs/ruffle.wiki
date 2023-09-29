@@ -80,6 +80,11 @@ window.RufflePlayer.config = {
 }
 ```
 
+<a name="hardware-acceleration"></a>
+### Ruffle is laggy or slow in Chrome specifically.
+
+We have seen many cases where for one reason or another, the hardware acceleration settings in Chrome get disabled or never enabled in the first place, without the user's awareness. You can type chrome://settings/system in the address bar, enable the "Use hardware acceleration when available" toggle and then relaunch the browser.
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
