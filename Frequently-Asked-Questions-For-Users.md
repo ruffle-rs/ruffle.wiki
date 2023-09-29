@@ -49,7 +49,7 @@ The extension can be uninstalled by right-clicking on the extension and selectin
 If Ruffle is still running on a website after you uninstalled the extension, that means that the site is self-hosting Ruffle - it’s already part of the website itself. If you don't want to use Ruffle, you'll have to visit a different website.
 
 
-<a name="hardware-acceleration"></a>
+<a name="chrome-hardware-acceleration"></a>
 ### Ruffle is laggy or slow in Chrome specifically, even when playing simple SWFs. What can I do?
 
 This can happen when hardware acceleration is disabled in Chrome. To enable hardware acceleration, follow these steps:
