@@ -156,9 +156,16 @@ If you'd prefer to use the automatically updating CDN release, you can include t
 <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 ```
 
-If you embed SWF content using JavaScript libraries such as SWFObject, then this tag should be placed as the first script tag in the `<head>`, so Ruffle will be able to install its plugin spoof in time. In any other case, it's good practice to add the script before the closing `</body>` tag .
+If you embed SWF content using JavaScript libraries such as SWFObject, then this tag should be placed as the first script tag in the `<head>`, so Ruffle will be able to install its plugin spoof in time. In any other case, it's good practice to add the script before the closing `</body>` tag. Here is a simple example of a Flash embed in an HTML file:
+```html
+<body>
+    <object>
+        <embed src="path/to/movie.swf" width="550" height="400" />
+    </object>
 
-Any Flash embed on the page should now be replaced with Ruffle. If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</body>
+```
 
 ## JavaScript API
 
@@ -181,17 +188,6 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
 ```
 
 `player` is a DOM object which can be attached and resized as desired using native JavaScript features. For instance, to create a player with a width of 600px and an height of 400px, all you need to do is: `player.style.width = "600px"; player.style.height = "400px";`
-
-Alternatively, you can just embed your file as an `<object>` element in your HTML:
-```html
-<body>
-    <object>
-        <embed src="path/to/movie.swf" width="1000" height="600" />
-    </object>
-
-    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
-</body>
-```
 
 If Ruffle fails to load, you may need to specify the `publicPath` setting: please see the <a href="#configuration-options">Configuration Options</a> below for further details.
 
