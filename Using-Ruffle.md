@@ -328,7 +328,7 @@ player.config = {
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
 
-`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust.
+`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust. Note that [Flash's options are more granular](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html); Ruffle's `true` and `false` values correspond to Flash's "always" and "never" values, respectively.
 
 `autoplay` A string with a default value of "auto", indicating how files should start playing. Possible values are:
 - "auto": Ruffle checks if the user's browser allows audio autoplay. If it does, then the file is automatically played, otherwise a button is displayed.
