@@ -46,7 +46,7 @@ The audio backend controls the playback, mixing, and dynamic control of audio fr
 
 Current audio backends:
 * [`NullAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/audio.rs)
-* [`CpalAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/audio.rs) (desktop, using [`cpal`](https://github.com/RustAudio/cpal))
+* [`CpalAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/backends/audio.rs) (desktop, using [`cpal`](https://github.com/RustAudio/cpal))
 * [`WebAudioBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/audio.rs) (web, using [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)).
 
 Potential future changes:
@@ -59,7 +59,7 @@ The user interface backend handles things such as keyboard and mouse events and 
 
 Current UI backends:
 * [`NullUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/ui.rs)
-* [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/ui.rs) (desktop)
+* [`DesktopUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/backends/ui.rs) (desktop)
 * [`WebUiBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/ui.rs) (web)
 
 Potential future changes:
@@ -71,5 +71,5 @@ The navigator backend handles things such as loading external content, HTTP call
 
 Current navigator backends:
 * [`NullNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/navigator.rs)
-* [`ExternalNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/navigator.rs) (desktop)
+* [`ExternalNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/backends/navigator.rs) (desktop)
 * [`WebNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/navigator.rs) (web)
