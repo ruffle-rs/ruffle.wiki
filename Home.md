@@ -23,6 +23,7 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Waterfox G3
     * Kiwi Browser
     * Yandex Browser (extension has issues, see [#7279](https://github.com/ruffle-rs/ruffle/issues/7279) for more information)
+    * Older versions of officially supported browsers
  * Not officially supported, and does not work:
     * Internet Explorer
     * Waterfox Classic
