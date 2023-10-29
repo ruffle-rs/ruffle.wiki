@@ -103,6 +103,15 @@ Reserved           UB[4]
 SendVarsFlag       UB[2]
 ```
 
+## BevelFilter
+(SWF19 pp.46-47)
+
+The `ShadowColor` and `HighlightColor` variables are listed in reverse. This is the correct order:
+```
+HighlightColor     RGBA
+ShadowColor        RGBA
+```
+
 # AVM2
 
 ## Variable-length encoding and `s32`
