@@ -91,6 +91,39 @@ window.RufflePlayer.config = {
 }
 ```
 
+### How do I change the fonts used by Flash on my website?
+Unfortunately we aren't able to use users actual device fonts, and we only provide one font ourselves currently (Noto Sans) - so a lot of content that relied on device fonts may look slightly wrong, or in some cases not render any characters at all (such as CJK texts).
+
+To workaround this, you can provide your own fonts and configure ruffle to treat these as if they were device fonts.
+
+For now we only support SWFs containing fonts, but in the future we'll allow actual font files too (such as ttf).
+
+1. Create a new document in Flash Pro or Animate, make sure it's ActionScript 3 ([screenshot](https://user-images.githubusercontent.com/317625/276370374-94a0cbf1-1ba4-4492-a3e3-f9c0ec718418.png))
+2. On the right hand side, click the Library tab and right click somewhere in the big empty space, and hit New Font ([screenshot](https://user-images.githubusercontent.com/317625/276368789-98bd0c2a-64c7-4fd3-bb5a-06f003489efc.png))
+3. Set the name, pick the font and style from the list, and then choose which characters you want to embed. Only these characters will be available to use from this font. ([screenshot](https://user-images.githubusercontent.com/317625/276369505-9f2a09b3-bdf6-42d6-8ea9-7c9d5e22c3b0.png))
+4. In the ActionScript tab, check "Export for ActionScript" to make sure it stays inside the swf, and make sure it's "DF3" not "DF4" ([screenshot](https://user-images.githubusercontent.com/317625/276369812-36a07d8f-c5ff-4ac4-b923-d3d6b683a578.png))
+5. Export the SWF. Make sure you export it as a SWF. ([screenshot 1](https://user-images.githubusercontent.com/317625/276370545-095e0de5-6b88-41a4-90b7-d115967e4177.png) [screenshot 2](https://user-images.githubusercontent.com/317625/276371108-3041462a-504d-4a10-910b-2a7827e072f5.png))
+6. Configure Ruffle to load that SWF as a font source.
+
+```javascript
+window.RufflePlayer.config = {
+    fontSources: ["my-big-fonts.swf"]
+}
+```
+
+If you need to override one of the default fonts, you can use `defaultFonts` in addition to `fontSources` to change the default font definition. There are 3 default fonts in Flash, `_sans` `_serif` and `_typewriter` - in Ruffle they are normally all set to Noto Sans, but you can replace it such as:
+
+```javascript
+window.RufflePlayer.config = {
+    fontSources: ["fonts.swf"], // load up fonts here
+    defaultFonts: {
+        sans: ["Caveat"], // then replace them here.
+        // serif: ["Font Name 1", "Font Name 2"], // Multiple fonts can be provided
+        // typewriter: ["Noto Sans"], // typewriter is normally a monospace font
+    }
+}
+```
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
