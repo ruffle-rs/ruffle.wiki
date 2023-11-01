@@ -124,6 +124,36 @@ window.RufflePlayer.config = {
 }
 ```
 
+### How can I connect to a TCPSocket or XMLSocket from the web?
+Browsers do not allow arbitrary TCP connections, so whilst we support this normally on Desktop, on Web this doesn't work out of the box due to browser limitations.
+
+Fortunately, we provide a workaround to allow you to proxy all traffic through a websocket connection, satisfying Browser security limitations whilst being completely invisible to the Flash content.
+
+We recommend installing [Websockify](https://github.com/novnc/websockify) as the proxy, but you may use similar software or even modify your existing game servers to take in Websocket connections.
+
+#### Websockify example
+For the purposes of this example, we'll assume that your normal game server is example.org on port 1234. This will create a proxy server on localhost, port 8181.
+
+1. Make sure Python 3 is installed and available.
+2. [Download the latest release of Websockify](https://github.com/novnc/websockify/releases/latest) and extract it somewhere.
+3. Run `python3 setup.py install` from within the Websockify folder.
+4. Start the server with: `websockify 8181 example.org:1234`
+5. Configure ruffle to proxy any connections with the following snippet:
+
+```javascript
+window.RufflePlayer.config = {
+  socketProxy: [
+    {
+      host: "example.org", // The address of the server that Flash tries to connect to
+      port: 1234, // The port that Flash tries to connect to
+      proxyUrl: "ws://localhost:8181", // The actual proxy that Ruffle will connect to, instead of the above server
+    },
+  ],
+};
+```
+
+For long term use, you can tell websockify to run in the background with `-D`, or consider using their docker image. Consult [the Websockify documentation](https://github.com/novnc/websockify#readme) for full details, including how to run the websocket over SSL.
+
 ### How do I sponsor this project?
 
 You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
