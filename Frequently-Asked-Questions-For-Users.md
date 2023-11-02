@@ -147,12 +147,43 @@ window.RufflePlayer.config = {
       host: "example.org", // The address of the server that Flash tries to connect to
       port: 1234, // The port that Flash tries to connect to
       proxyUrl: "ws://localhost:8181", // The actual proxy that Ruffle will connect to, instead of the above server
-    },
-  ],
+    }
+  ]
 };
 ```
 
 For long term use, you can tell websockify to run in the background with `-D`, or consider using their docker image. Consult [the Websockify documentation](https://github.com/novnc/websockify#readme) for full details, including how to run the websocket over SSL.
+
+#### Multiple servers through Websockify
+If you have multiple servers you need to proxy to, instead of hosting 1 Websockify instance per server, you can configure it to proxy based on the URL of the websocket.
+
+For this example, we'll assume you have two servers, `example.org:1111` and `example.com:2222`. We'll make a proxy on localhost, port 8181, that will redirect the traffic as needed.
+
+First make a file `servers.txt` and write the contents like such:
+```
+game1: example.org:1111
+game2: example.com:2222
+```
+
+Then start up websockify with the following command: `websockify --token-plugin ReadOnlyTokenFile --token-source servers.txt 8181`
+
+And finally, configure Ruffle to use it:
+```javascript
+window.RufflePlayer.config = {
+  socketProxy: [
+    {
+      host: "example.org",
+      port: 1111,
+      proxyUrl: "ws://localhost:8181/?token=game1", // The token argument is the name of the server, as defined in servers.txt
+    },
+    {
+      host: "example.com",
+      port: 2222,
+      proxyUrl: "ws://localhost:8181/?token=game2",
+    }
+  ]
+};
+```
 
 ### How do I sponsor this project?
 
