@@ -309,6 +309,7 @@ window.RufflePlayer.config = {
     "openUrlMode": "allow",
     "allowNetworking": "all",
     "favorFlash": true,
+    "credentialAllowList": [],
 };
 ```
 
@@ -411,6 +412,8 @@ player.config = {
 `allowNetworking` A string with a default value of "all" that can be used to [restrict Flash content from accessing certain networking APIs](https://help.adobe.com/en_US/as3/dev/WS1EFE2EDA-026D-4d14-864E-79DFD56F87C6.html). Currently in Ruffle, the values "internal" and "none" behave identically, only preventing the use of `getURL()` (AS2), `navigateToURL()` (AS3), and `ExternalInterface.call()` (AS2/AS3).
 
 `favorFlash` A boolean with a default value of true indicating whether to skip polyfilling Flash embeds if the user's browser has the real Adobe Flash Player plugin installed.
+
+`credentialAllowList`: An array of origins that credentials may be sent to. Credentials are cookies, authorization headers, or TLS client certificates. The origin of the page that is showing the swf is automatically allowed, this only affects other origins. Entries must include protocol and and host, for example `http://subdomain.example.org`. If you configure this to send cookies to an origin but [that origin does not configure CORS to allow it](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials), then requests will start failing due to CORS.
 
 ## Configure CORS Header
 
