@@ -287,7 +287,7 @@ window.RufflePlayer.config = {
     "polyfills": true,
 
     // Options affecting files only
-    "allowScriptAccess": false,
+    "allowScriptAccess": false, // Polyfill elements have a different default value, see the allowScriptAccess section
     "autoplay": "auto",
     "unmuteOverlay": "visible",
     "backgroundColor": null,
@@ -334,7 +334,8 @@ Configuration settings given to a specific embed (either via the Ruffle JavaScri
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
 
-`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust. Note that [Flash's options are more granular](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html); Ruffle's `true` and `false` values correspond to Flash's "always" and "never" values, respectively.
+`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust. Note that [Flash's options are more granular](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html); Ruffle's `true` and `false` values correspond to Flash's "always" and "never" values, respectively.  
+The default `allowScriptAccess` value **for polyfill elements** equals its default value in Flash, "sameDomain". This means that it's true if the website embedding the SWF file has the same domain as the SWF file itself and false otherwise.
 
 `autoplay` A string with a default value of "auto", indicating how files should start playing. Possible values are:
 - "auto": Ruffle checks if the user's browser allows audio autoplay. If it does, then the file is automatically played, otherwise a button is displayed.
