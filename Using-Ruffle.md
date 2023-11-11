@@ -140,7 +140,7 @@ Alternatively, Ruffle is [packaged with npm](https://www.npmjs.com/package/@ruff
 
 You can also use a version-aliased file from [jsDelivr](https://www.jsdelivr.com/package/npm/@ruffle-rs/ruffle), but only unpkg can automatically update without caching concerns.
 
-You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly.
+You may then use Ruffle as a polyfill for legacy Flash embeds, or use the Ruffle JavaScript API directly. The [configuration settings](#configuration-options) apply to both polyfill embeds and JavaScript API embeds.
 
 ## Polyfill
 
@@ -157,6 +157,7 @@ If you'd prefer to use the automatically updating CDN release, you can include t
 ```
 
 If you embed SWF content using JavaScript libraries such as SWFObject, then this tag should be placed as the first script tag in the `<head>`, so Ruffle will be able to install its plugin spoof in time. In any other case, it's good practice to add the script before the closing `</body>` tag. Here is a simple example of a Flash embed in an HTML file:
+
 ```html
 <body>
     <object>
@@ -166,6 +167,8 @@ If you embed SWF content using JavaScript libraries such as SWFObject, then this
     <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 </body>
 ```
+
+The [configuration settings](#configuration-options) apply to polyfill elements. The corresponding flash parameters overwrite the global configuration for the specific embed.
 
 ## JavaScript API
 
@@ -194,12 +197,12 @@ If Ruffle fails to load, you may need to specify the `publicPath` setting: pleas
 
 ### Advanced usage
 
-The `load` method also accepts a JavaScript object as an argument. The example below lists all of the valid keys with their default values:
+The `load` method also accepts custom configuration settings as an argument. All valid configuration options with their default values are listed in [the configuration options section](#configuration-options). These configuration settings overwrite the global and (if existing) the per-instance configuration for the specific embed.
 
 ```javascript
 player.load({
+    // These are only a few example options:
     url: "", // A string, indicating the SWF file to load (e.g. "movie.swf").
-    parameters: "", // Also known as "flashvars", this is a string indicating values that may be passed to and loaded by the movie (e.g. "key1=value1&key2=value2").
     allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
 });
 ```
@@ -272,7 +275,7 @@ player.addEventListener('loadedmetadata', () => {
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
 
-To specify configuration option values, simply initialize the `window.RufflePlayer` object as usual, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page.
+To specify configuration settings, simply initialize the `window.RufflePlayer` object in JavScript, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page. The configuration settings apply to both polyfill embeds and JavaScript API embeds.
 
 The example below lists all of the available options with their default values:
 
@@ -322,6 +325,8 @@ player.config = {
     // and so on...
 };
 ```
+
+Configuration settings given to a specific embed (either via the Ruffle JavaScript API or via the corresponding flash parameters) will overwrite the global and (if existing) the per-instance configuration for the specific embed.
 
 ### List of Options
 
