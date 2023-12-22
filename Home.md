@@ -31,6 +31,8 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Basilisk
     * Epic Privacy Browser
     * PlayStation 4 browser
+    * Nintendo 3DS browser
+    * Nintendo DSI browser
 
 A [browser extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#browser-extension) for Chrome and Firefox is also available that will use Ruffle to play Flash content on web pages without any Flash plugin.
 
