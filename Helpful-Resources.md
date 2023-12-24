@@ -35,6 +35,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Pixel Bender Tools for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe Pixel Bender bytecode. This is based off of the same Haxe code, and contains unit tests that assemble and run a shader: https://jamesward.com/2009/04/29/announcing-pbjas-an-actionscript-3-pixel-bender-shader-library/
 * [ATF-Encoder](https://github.com/plepers/ATF-Encoder): An ActionScript library for encoding/decoding ATF textures
 * [dds2atf](https://github.com/adobe/dds2atf): Adobe tool for creating ATF files from DDS textures
+* [dpbj / apbj](https://web.archive.org/web/20100223210221/http://www.kaourantin.net/2008/09/pixel-bender-pbj-files.html): PixelBender assembler/disassembler
 
 ## Similar projects
 
