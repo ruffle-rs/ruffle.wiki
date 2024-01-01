@@ -313,6 +313,7 @@ window.RufflePlayer.config = {
     "allowNetworking": "all",
     "favorFlash": true,
     "credentialAllowList": [],
+    "playerRuntime": "flashPlayer",
 };
 ```
 
@@ -420,6 +421,12 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 `favorFlash` A boolean with a default value of true indicating whether to skip polyfilling Flash embeds if the user's browser has the real Adobe Flash Player plugin installed.
 
 `credentialAllowList`: An array of origins that credentials may be sent to. Credentials are cookies, authorization headers, or TLS client certificates. The origin of the page that is showing the swf is automatically allowed, this only affects other origins. Entries must include protocol and and host, for example `http://subdomain.example.org`. If you configure this to send cookies to an origin but [that origin does not configure CORS to allow it](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials), then requests will start failing due to CORS.
+
+`playerRuntime`: A string with a default value of "flashPlayer" indicating which runtime you wish for Ruffle to emulate. The options are:
+- "flashPlayer": Emulate Adobe Flash Player.
+- "air": Emulate Adobe AIR.
+
+**Important Note**: While this configuration option can be used to make Ruffle attempt to emulate Adobe AIR, Ruffle's support for AIR-only classes is very limited at the moment, so most AIR-games probably will not yet work with Ruffle even after setting this option. Improvements will be forthcoming over time, but Ruffle's main priority for the foreseeable future will continue to be improvements to Adobe Flash Player emulation.
 
 ## Configure CORS Header
 
