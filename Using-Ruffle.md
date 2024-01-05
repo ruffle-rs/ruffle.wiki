@@ -108,7 +108,7 @@ Or if you're a developer, you can save some time by following these instructions
 
 The easiest way to install Ruffle is to [get it from the Firefox Add-ons site](https://addons.mozilla.org/firefox/addon/ruffle_rs/).
 
-If you have and Android device, you can [get it from the Firefox for Android Add-ons site](https://addons.mozilla.org/en-US/android/addon/ruffle_rs/)
+If you have and Android device, you can [get it from the Firefox for Android Add-ons site](https://addons.mozilla.org/en-US/android/addon/ruffle_rs/).
 
 Alternatively, you can manually install Ruffle as a temporary add-on by following these instructions:
 
