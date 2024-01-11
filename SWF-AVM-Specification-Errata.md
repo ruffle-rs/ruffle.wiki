@@ -2,6 +2,7 @@ This page lists errata and undocumented information from the official Flash spec
  * [SWF File Format Specification v19](http://web.archive.org/web/20220205011833/https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf) (SWF19)
  * [ActionScript Virtual Machine 2 (AVM2) Overview](http://web.archive.org/web/20220110030016/https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf) (AVM2)
  * Video File Format Specification v10
+ * ActionScript 2.0 Language Reference
 
 (TODO: Jot down anything I vaguely remember being incorrect)
 
@@ -149,3 +150,11 @@ Script data allows the use of a structure called a `SCRIPTDATAOBJECT`, which is 
 Since `SCRIPTDATAOBJECT` is intended to provide arbitrary ActionScript data, this is a recursively nested type. The FLV spec designers, in the name of development time economy, have the actual list of methods to call be a `SCRIPTDATAOBJECT`. This implies that a method being called with an object should have two `00 00 09` terminators at the end.
 
 Every script data I have only has one terminator; which implies that the whole data block is terminated by it's length and not by an explicit terminator. Further testing will be necessary to determine if Flash Player is tolerant to missing terminators in other cases.
+
+# ActionScript 2.0
+
+## An empty string in `TextField.restrict`
+
+The documentation claims that an empty string means that no characters may be entered.
+In reality, it is equivalent to `null` and means that any character may be entered.
+This has been fixed in AVM2.
