@@ -14,6 +14,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [AVM2 Instructions](https://web.archive.org/web/20160215185222if_/https://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html): Another list of AVM2 instructions with descriptions.
 * [`wasm-bindgen` documentation](https://rustwasm.github.io/wasm-bindgen/): Docs and examples for `wasm-bindgen`, the tool used for interop between Rust and WebAssembly.
 * [Flash Player release notes](https://web.archive.org/web/*/https://helpx.adobe.com/flash-player/release-note/*): Official Adobe release notes for each Flash Player version
+* [Flash Player and Adobe AIR feature list](https://web.archive.org/web/20210420120406/https://www.adobe.com/devnet/articles/flashplayer-air-feature-list.html): Lists new features introduced in Flash and AIR by SWF version
 * [Pixel Bender developer center](https://web.archive.org/web/20190816105337/https://www.adobe.com/devnet/archive/pixelbender.html)
 * [AIR SDK setup](https://helpx.adobe.com/animate/kb/get-started-with-latest-airsdk.html): Instructions for adding AIR SDK to Adobe animate.
 * [Adobe Texture Format (ATF) spec](https://web.archive.org/web/20170725052219/https://www.adobe.com/devnet/archive/flashruntimes/articles/atf-file-format.html): Spec for the ATF format used with Stage3D
