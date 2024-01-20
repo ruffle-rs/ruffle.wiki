@@ -314,6 +314,9 @@ window.RufflePlayer.config = {
     "openUrlMode": "allow",
     "allowNetworking": "all",
     "favorFlash": true,
+    "socketProxy": [];
+    "fontSources": [];
+    "defaultFonts": {}; 
     "credentialAllowList": [],
     "playerRuntime": "flashPlayer",
 };
@@ -421,6 +424,12 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 `allowNetworking` A string with a default value of "all" that can be used to [restrict Flash content from accessing certain networking APIs](https://help.adobe.com/en_US/as3/dev/WS1EFE2EDA-026D-4d14-864E-79DFD56F87C6.html). Currently in Ruffle, the values "internal" and "none" behave identically, only preventing the use of `getURL()` (AS2), `navigateToURL()` (AS3), and `ExternalInterface.call()` (AS2/AS3).
 
 `favorFlash` A boolean with a default value of true indicating whether to skip polyfilling Flash embeds if the user's browser has the real Adobe Flash Player plugin installed.
+
+`socketProxy` An array of objects that tell Ruffle how to connect to your proxy server for socket connections. Setting up this configuration and proxy server allows Flash games that originally used XMLSocket or TCPSocket to run on the web again using WebSockets. [See our FAQ to learn how to set this up](https://github.com/ruffle-rs/ruffle/wiki/Frequently-Asked-Questions-For-Users#how-can-i-connect-to-a-tcpsocket-or-xmlsocket-from-the-web).
+
+`fontSources` An array of SWF URLs for Ruffle to load and use as font sources. Ruffle will use the fonts embedded within these SWFs as device fonts. Since Ruffle cannot load fonts from a user's device on the web, this allows website owners to provide copies of the device fonts that their content requires. [See our FAQ for more information](https://github.com/ruffle-rs/ruffle/wiki/Frequently-Asked-Questions-For-Users#how-do-i-change-the-fonts-used-by-flash-on-my-website).
+
+`defaultFonts` An object that defines the names of fonts to use for each "default" Flash device font. If multiple font names are provided, Ruffle will use the first one that is available. For example, defining `sans: ["Helvetica", "Arial"]` would use Helvetica if present, before trying Arial. [See our FAQ for more information](https://github.com/ruffle-rs/ruffle/wiki/Frequently-Asked-Questions-For-Users#how-do-i-change-the-fonts-used-by-flash-on-my-website).
 
 `credentialAllowList`: An array of origins that credentials may be sent to. Credentials are cookies, authorization headers, or TLS client certificates. The origin of the page that is showing the swf is automatically allowed, this only affects other origins. Entries must include protocol and and host, for example `http://subdomain.example.org`. If you configure this to send cookies to an origin but [that origin does not configure CORS to allow it](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials), then requests will start failing due to CORS.
 
