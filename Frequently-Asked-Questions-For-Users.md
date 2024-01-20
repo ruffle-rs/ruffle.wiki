@@ -187,4 +187,4 @@ window.RufflePlayer.config = {
 
 ### How do I sponsor this project?
 
-You can sponsor us by visiting [this page](https://github.com/sponsors/ruffle-rs).
+You can sponsor us via [OpenCollective](https://opencollective.com/ruffle) or [GitHub Sponsors](https://github.com/sponsors/ruffle-rs). Thank you!
