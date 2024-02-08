@@ -277,7 +277,7 @@ player.addEventListener('loadedmetadata', () => {
 
 Different configuration options exist, affecting playback of specific files or Ruffle's overall behavior.
 
-To specify configuration settings, simply initialize the `window.RufflePlayer` object in JavScript, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page. The configuration settings apply to both polyfill embeds and JavaScript API embeds.
+To specify configuration settings, simply initialize the `window.RufflePlayer` object in JavaScript, then set `window.RufflePlayer.config` to a JavaScript literal object with the values you'd like to use. This is a global setting and as such, it will affect all files hosted on the current page. The configuration settings apply to both polyfill embeds and JavaScript API embeds.
 
 The example below lists all of the available options with their default values:
 
