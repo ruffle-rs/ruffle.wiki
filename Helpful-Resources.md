@@ -2,7 +2,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 
 ## Documentation
 
-* [Adobe SWF File Format Specification](https://web.archive.org/web/20220205011833if_/https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf): The official SWF spec. Also lists all AVM1 opcodes. This is referred to as SWF19 in Ruffle code documentation.
+* [Adobe SWF File Format Specification](https://web.archive.org/web/20220205011833if_/https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf): The official SWF spec. Also lists all AVM1 opcodes. This is referred to as **SWF19** in Ruffle code documentation.
 * [AVM2 Overview](https://web.archive.org/web/20220110030016if_/https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf): High level overview and AVM2 opcode list (initial release of AVM2, so does not include later features).
 * [ActionScript 2.0 Language Reference](https://open-flash.github.io/mirrors/as2-language-reference/): Reference for all AVM1 (AS1/2) APIs.
 * [ActionScript 3.0 Language Reference](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/): Reference for all AVM2 (ActionScript 3) APIs.
