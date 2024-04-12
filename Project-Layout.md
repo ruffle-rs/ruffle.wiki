@@ -71,5 +71,5 @@ The navigator backend handles things such as loading external content, HTTP call
 
 Current navigator backends:
 * [`NullNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/core/src/backend/navigator.rs)
-* [`ExternalNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/desktop/src/backends/navigator.rs) (desktop)
+* [`ExternalNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/frontend-utils/src/backends/navigator.rs) (desktop)
 * [`WebNavigatorBackend`](https://github.com/ruffle-rs/ruffle/blob/master/web/src/navigator.rs) (web)
