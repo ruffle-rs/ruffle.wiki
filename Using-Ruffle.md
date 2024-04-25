@@ -319,6 +319,7 @@ window.RufflePlayer.config = {
     "defaultFonts": {},
     "credentialAllowList": [],
     "playerRuntime": "flashPlayer",
+    "allowFullscreen": false;
 };
 ```
 
@@ -438,6 +439,8 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 - "air": Emulate Adobe AIR.
 
 **Important Note**: While this configuration option can be used to make Ruffle attempt to emulate Adobe AIR, Ruffle's support for AIR-only classes is very limited at the moment, so most AIR-games probably will not yet work with Ruffle even after setting this option. Improvements will be forthcoming over time, but Ruffle's main priority for the foreseeable future will continue to be improvements to Adobe Flash Player emulation.
+
+`allowFullscreen` A boolean, default false, which allows the Stage's displayState to be changed when true. Corresponds to the embed/object attribute allowFullScreen.
 
 ## Configure CORS Header
 
