@@ -24,11 +24,11 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Kiwi Browser
     * Yandex Browser (extension has issues, see [#7279](https://github.com/ruffle-rs/ruffle/issues/7279) for more information)
     * Pale Moon
+    * Basilisk
     * Older versions of officially supported browsers
  * Not officially supported, and does not work:
     * Internet Explorer
     * Waterfox Classic
-    * Basilisk
     * Epic Privacy Browser
     * PlayStation 4 browser
     * Nintendo 3DS browser
