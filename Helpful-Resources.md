@@ -27,7 +27,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Apache Flex](https://flex.apache.org/): SDK for building Flash-based applications. Includes many utilities, notably an AS3 compiler. Open-sourced at [GitHub](https://github.com/apache/flex-sdk).
 * [Flash Player Debug Downloads](http://web.archive.org/web/20220401020702/https://www.adobe.com/support/flashplayer/debug_downloads.html): Standalone Flash Player projectors for Windows, MacOS, and Linux.
 * [Flash Player Archive](https://web.archive.org/web/20200522093623/http://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html): A list of versions of Flash Player projectors, plugins, and SWCs.
-* [MTASC](http://tech.motion-twin.com/mtasc.html): ActionScript 2.0 compiler.
+* [MTASC](https://web.archive.org/web/20230315095249/http://tech.motion-twin.com/mtasc.html#download): ActionScript 2.0 compiler.
 * [buraks.com](https://www.buraks.com/): A website with old utilities for SWF files.
 * [Flasm](http://www.nowrap.de/flasm.html): An old AVM1 (dis)assembler.
 * [Flare](http://www.nowrap.de/flare.html): An old AVM1 decompiler.
