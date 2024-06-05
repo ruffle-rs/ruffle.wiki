@@ -30,3 +30,7 @@ This depends on the version of the Flash Player, regardless of SWF version. It s
 `stage.x`, `stage.scaleX` throw an error when accessed. However, `stage.transform` is still accessible. Changing `stage.transform.matrix` does transform vector art on the stage, but other objects such as TextFields are not affected!
 
 Addtionally, `stage.transform.concatenatedMatrix` doesn't return an identity matrix by default. It returns a scale matrix depending on the stage quality level, e.g. High stage quality is 4x supersampling and results in a matrix that scales by 4x.
+
+## stage.tabChildren
+
+`stage.tabChildren` always returns `true` when read, but when set, it actually sets the value of `tabChildren` of the root movie clip. The weird thing is that the `tabChildren` of the root is set even when the root is removed (e.g. by `stage.removeChild(root)`).
