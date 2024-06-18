@@ -76,7 +76,7 @@ Additionally, unlike Flash Player, Ruffle currently does not support streamed lo
 
 However, all of that is just the default behavior. If your content is not meant to start playing audio before interaction anyway, the play button is unnecessary. Also, the splash screen could look strange on old-Flash based websites, and is not as necessary if the Flash content loads quickly anyway (though Ruffle itself can still take some time to load).
 
-If all of that is the case and you are using the extension: You can click the Ruffle symbol to enable the option "Play automatically without splash screen (then click to unmute)"
+If all of that is the case and you are using the extension: You can click the Ruffle symbol to enable the option "Autoplay Flash content (click to unmute)"
 
 If all of that is the case and you are self-hosting Ruffle, you can use these configuration options (see https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#configuration-options):
 
