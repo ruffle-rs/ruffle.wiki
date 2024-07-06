@@ -8,9 +8,7 @@ Ruffle is a project that allows running Flash content in the browser without the
 ### When will the game I want to play work?
 
 <!-- Update this date regularly, so that users know the information is up to date -->
-There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (August 2023), Ruffle now has decent support for AVM 2, and it's our experience that most games will work well enough to be played. We're still rapidly improving in this area though, so bug reports about any broken content are always welcome! See the [ActionScript 3 API Implementation page](https://ruffle.rs/compatibility/avm2) for advanced implementation details of current API support.
-
-If you’re wondering why ActionScript 3 support is taking a long time to develop, see [this comment](https://github.com/ruffle-rs/ruffle/issues/4537#issuecomment-870982834) for an in-depth explanation.
+There is no single release date. Development is in progress, and as it progresses, simple content will start working first, while more complex content will follow later. However, as of right now (July 2024), Ruffle now has good support for AVM2, and it's our experience that most games are playable. We're still rapidly improving in this area though, so [bug reports](https://github.com/ruffle-rs/ruffle/issues) about any broken content are always welcome! See the [ActionScript 3 API Implementation page](https://ruffle.rs/compatibility/avm2) for advanced implementation details of current API support.
 
 ### What if I really want to play this content?
 
@@ -19,11 +17,11 @@ To obtain the SWF file from an online Ruffle emulator, open the context menu on 
 
 ### Can I install Ruffle on my mobile device?
 
-Ruffle does not have any official mobile apps yet. But if you have an SWF file downloaded to your device, you can play the file in your web browser using the [Ruffle Web Demo](https://ruffle.rs/demo/). Websites that self-host content using Ruffle work on mobile devices too. For example, the Internet Archive has a constantly growing [collection of Flash files](https://archive.org/details/softwarelibrary_flash) running via Ruffle in your browser - no download required.
+[Ruffle now has an official Android app](https://github.com/ruffle-rs/ruffle-android#readme)! Development is still in the early stages though; you will need to manually download and install the APK, and some important quality-of-life features are missing. If you're on iOS or don't want to install an APK, you can still play Flash content using the [Ruffle Web Demo](https://ruffle.rs/demo/), assuming that you have SWF files downloaded to your device. Websites that self-host content using Ruffle work on mobile devices too. For example, the Internet Archive has a constantly growing [collection of Flash files](https://archive.org/details/softwarelibrary_flash) running via Ruffle in your browser - no download required.
 
-If you have an Android device, you may be able to install the Ruffle Chrome extension using the Kiwi Browser or install the Ruffle Firefox extension if using Firefox for Android - see [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome) for more details.
+Another option for Android users is to [install the Ruffle Firefox extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#firefox) or  [install the Ruffle Chrome extension using the Kiwi Browser](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome).
 
-The virtual keyboard should appear when you click an editable text field, but if a game has keyboard controls, functionality may be missing. You can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show an ongoing notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
+The virtual keyboard should appear when you click an editable text field, but keyboard controls in games may be unusable without a physical keyboard. You can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show a persistent notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
 
 ### How can I use Ruffle with local HTML files?
 
@@ -48,6 +46,8 @@ The extension can be uninstalled by right-clicking on the extension and selectin
 
 If Ruffle is still running on a website after you uninstalled the extension, that means that the site is self-hosting Ruffle - it’s already part of the website itself. If you don't want to use Ruffle, you'll have to visit a different website.
 
+### Why does Windows Defender warn me when I try to open Ruffle?
+Windows Defender takes some time to begin recognizing new files as safe to run. Because a new version of Ruffle is released every day, Windows Defender does not always have enough time to recognize that Ruffle is safe. The warning can be safely ignored - just click "More info", then "Run anyway."
 
 <a name="chrome-hardware-acceleration"></a>
 ### Ruffle is laggy or slow in Chrome specifically, even when playing simple SWFs. What can I do?
@@ -60,12 +60,11 @@ This can happen when hardware acceleration is disabled in Chrome. To enable hard
 ![image](https://github.com/ruffle-rs/ruffle/assets/71368227/2fa82d4d-6610-433e-b458-d8bde3172d53)
 
 <a name="wayback"></a>
-### When browsing the Wayback Machine, I see a box saying "Adobe Flash Player is no longer supported."
-In Chrome, Edge and other Chromium-based browsers, the Ruffle extension sometimes cannot load early enough to play Flash content on the page. To fix the issue, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
+### When browsing the Wayback Machine, I see an error screen instead of the expected Flash content:
+> Ruffle failed to load the Flash SWF file.
+> Access to fetch has likely been blocked by CORS policy.
 
-<a name="internetarchive"></a>
-### When I try to view Flash items on the Internet Archive, I always get a "Something went wrong" error.
-This can happen when a cached script interferes with Ruffle. To fix the problem, simply ["hard refresh" the page](https://www.howtogeek.com/672607/how-to-hard-refresh-your-web-browser-to-bypass-your-cache/) by holding down the Shift key while clicking the browser's Reload icon.
+On Wayback Machine specifically, this error message indicates that the content was unfortunately never archived. We hope to clarify this error message in the future. There is likely nothing you can do unless the content is available from another source.
 
 <a name="ruffle-autoplay"></a>
 ### How do I make Ruffle start playing content automatically when a page first loads like Flash Player?
