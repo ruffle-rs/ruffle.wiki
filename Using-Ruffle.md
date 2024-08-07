@@ -221,7 +221,7 @@ player.load("movie.swf").then(() => {
 
 Fullscreen toggling is done through the [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API), and is thus subject to the same restrictions. However, vendor prefixes are handled by the player's own code, and thus should not be needed.
 
-The `fullscreenEnabled` property indicates whether this player is allowed to be fullscreen by the browser. Only if it returns true can the `enterFullscreen()` method be used.
+The `fullscreenEnabled` property indicates whether this player is allowed to be fullscreen by the browser. Only if it is true can the `enterFullscreen()` method be used.
 
 The `isFullscreen` property indicates whether this player is currently fullscreen inside the browser.
 
