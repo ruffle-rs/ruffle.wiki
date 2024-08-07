@@ -221,17 +221,17 @@ player.load("movie.swf").then(() => {
 
 Fullscreen toggling is done through the [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API), and is thus subject to the same restrictions. However, vendor prefixes are handled by the player's own code, and thus should not be needed.
 
-The `fullscreenEnabled()` method checks if this player is allowed to be fullscreen by the browser. Only if it returns true can `enterFullscreen()` be used.
+The `player.fullscreenEnabled` method checks if this player is allowed to be fullscreen by the browser. Only if it returns `true` can `enterFullscreen()` be used.
 
-The `isFullscreen()` method checks if this player is currently fullscreen inside the browser.
+The `player.isFullscreen` method checks if this player is currently fullscreen(return `true`) inside the browser.
 
-The `enterFullscreen()` method requests the browser to make this player fullscreen.
+The `player.enterFullscreen()` method requests the browser to make this player fullscreen.
 
-The `exitFullscreen()` method requests the browser to make this player no longer fullscreen.
+The `player.exitFullscreen()` method requests the browser to make this player no longer fullscreen.
 
-The `pause()` method pauses this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
+The `player.pause()` method pauses this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
 
-The `play()` method plays or resumes the movie inside the player and hides the play button overlay.
+The `player.play()` method plays or resumes the movie inside the player and hides the play button overlay.
 
 The `displayMessage(message)` method can be used to show a custom dismissible message in front of the player.
 
