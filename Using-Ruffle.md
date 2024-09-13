@@ -233,6 +233,8 @@ The `pause()` method pauses this player, displaying the play button overlay and 
 
 The `play()` method plays or resumes the movie inside the player and hides the play button overlay.
 
+The `displayMessage(message)` method can be used to show a custom dismissible message in front of the player.
+
 The `metadata` property shows information about the swf currently loaded inside the player. It is an object which includes the following:
 - `width`: The width of the movie (not the player) in pixels.
 - `height`: The height of the movie (not the player) in pixels.
