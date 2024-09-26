@@ -500,7 +500,7 @@ Check to see if Ruffle works without any configuration changes. If you encounter
 <a name="configure-wasm-csp"></a>
 ## Configure Content Security Policy
 
-If your website uses a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), then you must ensure that the `script-src` directive includes `'unsafe-eval'`. Ruffle uses WebAssembly, and without `script-src: 'unsafe-eval'`, [Chrome will not allow WebAssembly compilation](https://github.com/WebAssembly/content-security-policy/issues/7).
+If your website uses a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), then you must ensure that the `script-src` directive includes `'wasm-unsafe-eval'`. Ruffle uses WebAssembly, and without `script-src: 'wasm-unsafe-eval'`, [Chrome will not allow WebAssembly compilation](https://github.com/WebAssembly/content-security-policy/issues/7). Furthermore, if you also restrict styles, you need `style-src: 'unsafe-inline'`.
 
 ## Addressing a CompileError
 
