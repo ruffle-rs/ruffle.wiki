@@ -319,7 +319,7 @@ window.RufflePlayer.config = {
     "defaultFonts": {},
     "credentialAllowList": [],
     "playerRuntime": "flashPlayer",
-    "allowFullscreen": false;
+    "allowFullscreen": false,
 };
 ```
 
