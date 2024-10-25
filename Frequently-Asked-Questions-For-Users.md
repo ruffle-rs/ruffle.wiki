@@ -95,7 +95,15 @@ Unfortunately we aren't able to use users actual device fonts, and we only provi
 
 To workaround this, you can provide your own fonts and configure ruffle to treat these as if they were device fonts.
 
-For now we only support SWFs containing fonts, but in the future we'll allow actual font files too (such as ttf).
+We support TTF, OTF, TTC, and OTC fonts, as well as SWFs containing fonts. To load TTF fonts, for example, you can do something like below:
+
+```javascript
+window.RufflePlayer.config = {
+    fontSources: ["NotoSans-Bold.ttf", "NotoSans-Italic.ttf"]
+}
+```
+
+To create an SWF containing fonts, you can do the following:
 
 1. Create a new document in Flash Pro or Animate, make sure it's ActionScript 3 ([screenshot](https://user-images.githubusercontent.com/317625/276370374-94a0cbf1-1ba4-4492-a3e3-f9c0ec718418.png))
 2. On the right hand side, click the Library tab and right click somewhere in the big empty space, and hit New Font ([screenshot](https://user-images.githubusercontent.com/317625/276368789-98bd0c2a-64c7-4fd3-bb5a-06f003489efc.png))
