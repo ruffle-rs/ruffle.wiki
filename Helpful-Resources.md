@@ -19,6 +19,8 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [AIR SDK setup](https://helpx.adobe.com/animate/kb/get-started-with-latest-airsdk.html): Instructions for adding AIR SDK to Adobe animate.
 * [Adobe Texture Format (ATF) spec](https://web.archive.org/web/20170725052219/https://www.adobe.com/devnet/archive/flashruntimes/articles/atf-file-format.html): Spec for the ATF format used with Stage3D
 * [Using Adobe Flex 4.6](https://help.adobe.com/archive/en_US/flex/using/flex_4.6_help.pdf)
+* [Gnash Wiki](https://web.archive.org/web/20151013182323/http://wiki.gnashdev.org/Main_Page): Information gathered by the GNU Gnash developers. Useful for understanding early SWFs; see in particular the [Timeline Control page](https://web.archive.org/web/20090212212743/http://wiki.gnashdev.org/TimelineControl).
+* [Alexis' SWF Reference](https://www.doc.ic.ac.uk/lab/labman/swwf/SWFalexref.html): An old but very detailed reference document, last updated in 2005.
 
 ## Tools
 
