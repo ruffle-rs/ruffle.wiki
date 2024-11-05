@@ -25,7 +25,7 @@ The virtual keyboard should appear when you click an editable text field, but ke
 
 ### How can I use Ruffle with local HTML files?
 
-Ruffle cannot run directly on local HTML files because of browser limitations, so you'll need to access the files via a local web server. If you use Chrome, the easiest option is to install the [Web Server for Chrome extension](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb). Or if you have Python, you can run this command from the folder containing your files: `python -m http.server`.
+Ruffle cannot run directly on local HTML files because of browser limitations, so you'll need to access the files via a local web server. One such turn-key option is to install [Simple Web Server](https://simplewebserver.org). Or if you have Python, you can run this command from the folder containing your files: `python -m http.server`.
 
 <a name="edge-webassembly-error"></a>
 ### I'm trying to use ruffle on Microsoft Edge, but it runs extremely slowly or I get a "Something went wrong" error.
