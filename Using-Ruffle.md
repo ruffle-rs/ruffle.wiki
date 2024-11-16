@@ -1,4 +1,4 @@
-~~[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
+[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
 
 You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
@@ -510,4 +510,4 @@ A CompileError occurs when Ruffle is unable to properly load the WebAssembly `.w
 
 1) If you are the website administrator: You can update your deployment of Ruffle. Ensure that you keep all the files needed to run Ruffle and that you do not rename them. If you are using file transferring software, ensure you know how to upload files in binary mode and that you are doing so for the `.wasm` file.
 
-2) If you are a website user: You can install the latest Ruffle extension for your browser from [Ruffle's downloads](https://ruffle.rs/downloads). The newest version of Ruffle will take precedence, so your version of Ruffle will likely circumvent the website's version.~~
+2) If you are a website user: You can install the latest Ruffle extension for your browser from [Ruffle's downloads](https://ruffle.rs/downloads). The newest version of Ruffle will take precedence, so your version of Ruffle will likely circumvent the website's version.
