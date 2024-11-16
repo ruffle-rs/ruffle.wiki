@@ -1,4 +1,4 @@
-[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
+~~[Nightly builds](https://github.com/ruffle-rs/ruffle/releases/) of Ruffle are available for all platforms. To download a build, click the Assets dropdown, then click the appropriate file for your platform.
 
 You will also need an SWF file to run; try some [Ruffle approved test SWFs](https://github.com/ruffle-rs/ruffle/wiki/Test-SWFs).
 
@@ -10,7 +10,7 @@ The [Internet Archive's Flash collection](https://archive.org/details/softwareli
 
 # Desktop
 
-Desktop builds of Ruffle are available for Windows, Mac and Linux. 
+Desktop builds of Ruffle are available for Windows, Mac and Linux.
 
 ## Windows
 
@@ -69,7 +69,7 @@ sudo install ruffle /usr/local/bin
 
 ## Command-line Usage
 
-After you have extracted the appropriate file for your platform, navigate to the extracted folder using your Terminal or Command Prompt. 
+After you have extracted the appropriate file for your platform, navigate to the extracted folder using your Terminal or Command Prompt.
 
 If you're on Windows, type `ruffle filename.swf` to run an SWF, or type `ruffle --help` to see the rest of the command-line options.
 
@@ -186,7 +186,7 @@ Here is an example of using the Ruffle JavaScript API to play back an SWF file c
         const player = ruffle.createPlayer();
         const container = document.getElementById("container");
         container.appendChild(player);
-        player.load("movie.swf");
+        player.ruffle().load("movie.swf");
     });
 </script>
 <script src="path/to/ruffle/ruffle.js"></script>
@@ -199,10 +199,12 @@ If Ruffle fails to load, you may need to specify the `publicPath` setting: pleas
 
 ### Advanced usage
 
+All methods and properties here are accessed by the `ruffle()` method on a player element. This is the recommended way to access the Ruffle API, but for backwards compatibility some methods and properties may exist on the player element itself.
+
 The `load` method also accepts custom configuration settings as an argument. All valid configuration options with their default values are listed in [the configuration options section](#configuration-options). These configuration settings overwrite the global and (if existing) the per-instance configuration for the specific embed.
 
 ```javascript
-player.load({
+player.ruffle().load({
     // These are only a few example options:
     url: "", // A string, indicating the SWF file to load (e.g. "movie.swf").
     allowScriptAccess: false, // A boolean indicating whether the file is allowed to interact with the page through JavaScript.
@@ -212,7 +214,7 @@ player.load({
 The `load` method returns a promise. This means you can do specific actions depending on the file loading succeeds or fails. Here's an example:
 
 ```javascript
-player.load("movie.swf").then(() => {
+player.ruffle().load("movie.swf").then(() => {
     console.info("Ruffle successfully loaded the file");
 }).catch((e) => {
     console.error(`Ruffle failed to load the file: ${e}`);
@@ -225,13 +227,13 @@ The `fullscreenEnabled` property indicates whether this player is allowed to be 
 
 The `isFullscreen` property indicates whether this player is currently fullscreen inside the browser.
 
-The `enterFullscreen()` method requests the browser to make this player fullscreen.
+The `requestFullscreen()` method requests the browser to make this player fullscreen.
 
 The `exitFullscreen()` method requests the browser to make this player no longer fullscreen.
 
-The `pause()` method pauses this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
+The `suspend()` method suspends this player, displaying the play button overlay and making it so no more frames, scripts or sounds will be executed and the movie will be considered inactive.
 
-The `play()` method plays or resumes the movie inside the player and hides the play button overlay.
+The `resume()` method plays or resumes the movie inside the player and hides the play button overlay.
 
 The `displayMessage(message)` method can be used to show a custom dismissible message in front of the player.
 
@@ -253,7 +255,7 @@ The `readyState` property indicates the readiness of the playing movie. It can h
 - 1: The movie is still loading, but it has started playback, and metadata is available.
 - 2: The movie has completely loaded.
 
-The `isPlaying` property indicates whether or not the movie is currently playing. It will be `true` if the movie is playing, and `false` if it's paused.
+The `suspended` property indicates whether or not the movie is currently suspended. It will be `true` if the movie is suspended, and `false` if it's playing.
 
 The `volume` property allows you to set the volume of the player. It can have any value between 0 and 1. For example, 0 will mute the player, 0.5 will set it to half volume, and 1 (the default value) is full volume.
 
@@ -263,13 +265,13 @@ For even more detailed information about Ruffle's JavaScript API, [see the TypeD
 
 ### How to get metadata?
 
-To get `metadata` you will need to use addEventListener to respond to the `loadedmetadata` event. 
+To get `metadata` you will need to use addEventListener to respond to the `loadedmetadata` event.
 
 For example, this is how you find out if the game is ActionScript3. It will return in the console `true` if the game is AS3 or `false` if the game is not AS3.
 
 ```javascript
 player.addEventListener('loadedmetadata', () => {
-  console.info(player.metadata.isActionScript3);
+  console.info(player.ruffle().metadata.isActionScript3);
 })
 ```
 
@@ -327,7 +329,7 @@ If you use the Ruffle JavaScript API, then it's also possible to specify a per-i
 
 ```javascript
 let player = ruffle.createPlayer();
-player.config = {
+player.ruffle().config = {
     autoplay: "auto",
     // and so on...
 };
@@ -386,7 +388,7 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 `salign` A string with a default value of "". This controls the position of the movie after scaling to fill the viewport and crops it as needed. The default alignment is centered. T, L, B, and R mean top, left, bottom, and right respectively. Can technically be any number of T's, L's, B's, and R's in any order, but the logical choices are "", "T", "L", "B", "R", "TL"/"LT", "TR"/"RT", "BL"/"LB", or "BR"/"RB". If you use some strange combination with both T's and B's or both L's and R's, keep in mind the precedence is L > R > "" and T > B > "".
 
 `forceAlign` A boolean, default false, which prevents movies from changing the stage alignment (salign) when set to true.
- 
+
 `scale` A string with a default value of "showAll". This control's the movie's initial stage scale mode. The options are:
 * "showAll": Makes the entire SWF file visible in the specified area without distortion, while maintaining the original aspect ratio of the movie. Borders can appear on two sides of the movie.
 * "noborder": Scales the SWF file to fill the specified area, while maintaining the original aspect ratio of the file. The content may be cropped, but no distortion occurs.
@@ -396,7 +398,7 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 `forceScale` A boolean, default false, which prevents movies from changing the stage scale mode when set to true.
 
 `frameRate` A number that can be used to force the player to run at a specific frame rate, overriding the movie's frame rate.
- 
+
 `quality` A string with a default value of "high". Affects MSAA in Ruffle (except on low-end devices that use fall-back rendering). The main options are:
 * "low": Prefer a sample count of 1 for MSAA.
 * "medium": Prefer a sample count of 2 for MSAA.
@@ -406,10 +408,10 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 `playerVersion` A number that controls the player version that is reported to the movie. If this is not set, Ruffle will default to the newest player version (32).
 
 `splashScreen` A boolean indicating whether to show the built-in Ruffle splash screen. When set to false, the area of the Flash animation will remain blank until the wasm and swf are ready to be displayed using Ruffle.
-  
-  There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the splash screen when this is set to true:
-  * `--splash-screen-background`: The background for the splash screen. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
-  * `--logo-display`: Whether to show the Ruffle logo in the splash screen. The default is `block`. The other suggested value is `none`, but this can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
+
+There are also two separate [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) that can be used for some minor control over the look of the splash screen when this is set to true:
+* `--splash-screen-background`: The background for the splash screen. The default is Ruffle's normal blue color. Suggested options are `none` or any valid [color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), but this can technically be any valid [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background).
+* `--logo-display`: Whether to show the Ruffle logo in the splash screen. The default is `block`. The other suggested value is `none`, but this can technically be any valid [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
 
 `preferredRenderer` A string which specifies the preferred render backend of the Ruffle player. By default, Ruffle chooses the most featureful backend supported by the user's system, falling back to more basic backends if necessary. The available backends are listed below in order of default preference. Warning: these may change in future Ruffle releases! If you use this option, you will need to test your content in each new Ruffle version before deployment to ensure that it continues to work as expected.
 * "wgpu-webgl": The most featureful and currently preferred backend. Rendering is done the same way as in the desktop app, then translated to WebGL on-the-fly.
@@ -504,8 +506,8 @@ If your website uses a [Content Security Policy](https://developer.mozilla.org/e
 
 ## Addressing a CompileError
 
-A CompileError occurs when Ruffle is unable to properly load the WebAssembly `.wasm` file that it uses to run Flash content. If you run into this error, it means you or the website administrator have not properly setup Ruffle, or the WebAssembly file became corrupted. 
+A CompileError occurs when Ruffle is unable to properly load the WebAssembly `.wasm` file that it uses to run Flash content. If you run into this error, it means you or the website administrator have not properly setup Ruffle, or the WebAssembly file became corrupted.
 
 1) If you are the website administrator: You can update your deployment of Ruffle. Ensure that you keep all the files needed to run Ruffle and that you do not rename them. If you are using file transferring software, ensure you know how to upload files in binary mode and that you are doing so for the `.wasm` file.
 
-2) If you are a website user: You can install the latest Ruffle extension for your browser from [Ruffle's downloads](https://ruffle.rs/downloads). The newest version of Ruffle will take precedence, so your version of Ruffle will likely circumvent the website's version.
+2) If you are a website user: You can install the latest Ruffle extension for your browser from [Ruffle's downloads](https://ruffle.rs/downloads). The newest version of Ruffle will take precedence, so your version of Ruffle will likely circumvent the website's version.~~
