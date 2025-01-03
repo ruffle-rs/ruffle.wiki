@@ -261,7 +261,7 @@ The `volume` property allows you to set the volume of the player. It can have an
 
 The `config` property indicates any configuration that should apply to this specific player.
 
-For even more detailed information about Ruffle's JavaScript API, [see the TypeDoc](https://ruffle.rs/js-docs/master/interfaces/Player.html#:~:text=Index).
+For even more detailed information about Ruffle's JavaScript API, [see the TypeDoc](https://ruffle.rs/js-docs/master/interfaces/Player.PlayerV1.html#:~:text=Index).
 
 ### How to get metadata?
 
