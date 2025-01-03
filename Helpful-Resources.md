@@ -52,6 +52,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [swfdec](https://github.com/mltframework/swfdec) (open-source since 2002): Written in C. Supports only AS1/2.
 * [WAFlash](https://vidkidz.github.io/): Closed-source. Supports both AS1/2 and AS3 well.
 * [OpenFL](https://github.com/openfl/openfl/): An open-source implementation of most Flash APIs, written in Haxe.
+* [DirPlayer](https://github.com/igorlira/dirplayer-rs): An open-source Adobe Director/Shockwave Player emulator, written in Rust.
 
 ## SWF resources
 
