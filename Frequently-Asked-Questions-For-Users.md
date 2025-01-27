@@ -118,7 +118,7 @@ window.RufflePlayer.config = {
 }
 ```
 
-Flash has a few default/"magic" font names that indicate a general style of font, allowing Flash Player to choose the specific font to use depending on what fonts the user has installed. The Ruffle desktop app attempts to replicate this behavior, but web builds of Ruffle cannot access a user's installed fonts and instead default to Noto Sans. You can override this using Ruffle's `defaultFonts` option, which allows you to specify which fonts from your `fontSources` Ruffle should choose for each default font name. Flash's default English font names are `_sans`, `_serif`, and `_typewriter` (a monospaced font); its Japanese default font names are `_ゴシック` (Gothic, equivalent to sans serif), and `_明朝` (Mincho/Ming-style, equivalent to serif), and `_等幅` (Gothic monospaced).
+Flash has a few default/"magic" font names that indicate a general style of font, allowing Flash Player to choose the specific font to use depending on what fonts the user has installed. The Ruffle desktop app attempts to replicate this behavior, but web builds of Ruffle cannot access a user's installed fonts and instead default to Noto Sans. You can override this using Ruffle's `defaultFonts` option, which allows you to specify which fonts from your `fontSources` Ruffle should choose for each default font name. Flash's default English font names are `_sans`, `_serif`, and `_typewriter` (a monospaced font); its default Japanese font names are `_ゴシック` (Gothic, equivalent to sans serif), `_明朝` (Mincho/Ming-style, equivalent to serif), and `_等幅` (Gothic monospaced).
 
 ```javascript
 window.RufflePlayer.config = {
