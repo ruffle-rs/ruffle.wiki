@@ -118,15 +118,18 @@ window.RufflePlayer.config = {
 }
 ```
 
-If you need to override one of the default fonts, you can use `defaultFonts` in addition to `fontSources` to change the default font definition. There are 3 default fonts in Flash, `_sans` `_serif` and `_typewriter` - in Ruffle they are normally all set to Noto Sans, but you can replace it such as:
+Flash has a few default/"magic" font names that indicate a general style of font, allowing Flash Player to choose the specific font to use depending on what fonts the user has installed. The Ruffle desktop app attempts to replicate this behavior, but web builds of Ruffle cannot access a user's installed fonts and instead default to Noto Sans. You can override this using Ruffle's `defaultFonts` option, which allows you to specify which fonts from your `fontSources` Ruffle should choose for each default font name. Flash's default English font names are `_sans`, `_serif`, and `_typewriter` (a monospaced font); its Japanese default font names are `_ゴシック` (Gothic, equivalent to sans serif), and `_明朝` (Mincho/Ming-style, equivalent to serif), and `_等幅` (Gothic monospaced).
 
 ```javascript
 window.RufflePlayer.config = {
-    fontSources: ["fonts.swf"], // load up fonts here
+    fontSources: ["fonts.swf", "Caveat.ttf"], // load up fonts here
     defaultFonts: {
         sans: ["Caveat"], // then replace them here.
         // serif: ["Font Name 1", "Font Name 2"], // Multiple fonts can be provided
-        // typewriter: ["Noto Sans"], // typewriter is normally a monospace font
+        // typewriter: ["Courier"],
+        // japaneseGothic?: ["MS PGothic"],
+        // japaneseGothicMono?: ["MS Gothic"],
+        // japaneseMincho?: ["MS Mincho"],
     }
 }
 ```
