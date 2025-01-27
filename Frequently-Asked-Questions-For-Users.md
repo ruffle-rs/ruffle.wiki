@@ -127,9 +127,9 @@ window.RufflePlayer.config = {
         sans: ["Caveat"], // then replace them here.
         // serif: ["Font Name 1", "Font Name 2"], // Multiple fonts can be provided
         // typewriter: ["Courier"],
-        // japaneseGothic?: ["MS PGothic"],
-        // japaneseGothicMono?: ["MS Gothic"],
-        // japaneseMincho?: ["MS Mincho"],
+        // japaneseGothic: ["MS PGothic"],
+        // japaneseGothicMono: ["MS Gothic"],
+        // japaneseMincho: ["MS Mincho"],
     }
 }
 ```
