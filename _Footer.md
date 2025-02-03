@@ -1,1 +1,1 @@
-&copy; 2023 Ruffle Wiki Contributors. [View license.](https://github.com/ruffle-rs/ruffle/blob/master/LICENSE.md)
+&copy; 2025 Ruffle Wiki Contributors. [View license.](https://github.com/ruffle-rs/ruffle/blob/master/LICENSE.md)
