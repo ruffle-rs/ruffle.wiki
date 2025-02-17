@@ -32,10 +32,10 @@ There have been existing efforts to re-implement the Flash Player, including Gna
 **At a glance:**
 |Feature  |% Complete|
 |---------|---------:|
-|AVM1     |~90       |
-|AVM2     |~60       |
-|AS1/2 API|~60       |
-|AS3 API  |~25        |
+|AVM1     |~95       |
+|AVM2     |~90       |
+|AS1/2 API|~79       |
+|AS3 API  |~76       |
 
 This is meant to give a <u>rough estimation</u> of where the project is currently at from a birds-eye view. Development for Ruffle is not necessarily linear and therefore you may notice a few milestones being worked on in parallel. For a more detailed overview of what is being worked on please refer to the [issues tracking page.](https://github.com/ruffle-rs/ruffle/issues?q=is%3Aissue+tracking+) Active [pull requests](https://github.com/ruffle-rs/ruffle/pulls) sometimes also reflect the real-time development status of some particular features.
 
