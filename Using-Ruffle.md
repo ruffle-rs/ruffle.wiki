@@ -322,6 +322,7 @@ window.RufflePlayer.config = {
     "credentialAllowList": [],
     "playerRuntime": "flashPlayer",
     "allowFullscreen": false,
+    "fullScreenAspectRatio": "",
 };
 ```
 
@@ -443,6 +444,8 @@ There are also two separate [CSS variables](https://developer.mozilla.org/en-US/
 **Important Note**: While this configuration option can be used to make Ruffle attempt to emulate Adobe AIR, Ruffle's support for AIR-only classes is very limited at the moment, so most AIR-games probably will not yet work with Ruffle even after setting this option. Improvements will be forthcoming over time, but Ruffle's main priority for the foreseeable future will continue to be improvements to Adobe Flash Player emulation.
 
 `allowFullscreen` A boolean, default false, which allows the Stage's displayState to be changed when true. Corresponds to the embed/object attribute allowFullScreen.
+
+`fullScreenAspectRatio`: A string, default "", with possible values "portrait", "landscape", or "any". If this attribute is specified and the device supports locking the orientation while in full screen mode, Ruffle uses the specified screen orientation when the SWF is viewed in full screen mode, regardless how the device is oriented. If "any" is used, which is not documented as supported for this attribute but is documented for the similar AIR-only method `Stage.setAspectRatio`, the screen orientation is locked to whatever orientation the device was in when full screen mode was first entered. If this attribute is not specified or is unsupported, orientation of content in full screen mode follows the screen orientation used by the browser.
 
 ## Configure CORS Header
 
