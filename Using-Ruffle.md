@@ -129,7 +129,7 @@ The Safari extension is built in with the Mac OS .tar.gz file
 - Enable `Develop > Allow Unsigned Extensions`.
 - Enable the extension by checking the box in `Safari > Preferences > Extensions`.
 
-**Note: Safari 14+ is required**
+**Note: Safari 16.4+ is required**
 
 # Web
 
