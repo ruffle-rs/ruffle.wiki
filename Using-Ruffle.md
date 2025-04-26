@@ -79,7 +79,7 @@ If you're on Mac, type `./Ruffle.app/Contents/MacOS/ruffle filename.swf` to run 
 
 # Browser Extension
 
-The browser extension works in Chrome, Firefox, and Safari 14+. Install the extension by following the instructions below.
+The browser extension works in Chrome, Firefox, and Safari 16.4+. Install the extension by following the instructions below.
 
 ### Chrome
 
