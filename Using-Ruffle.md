@@ -86,6 +86,25 @@ If you're on Linux (non-Flatpak), type `./ruffle filename.swf` to run an SWF, or
 
 If you're on Mac, type `./Ruffle.app/Contents/MacOS/ruffle filename.swf` to run an SWF, or type `./Ruffle.app/Contents/MacOS/ruffle --help` to see the rest of the command-line options.
 
+## Where Does Ruffle Store Files?
+
+* Linux, Flatpak
+    * Save files: `~/.var/app/rs.ruffle.Ruffle/data/ruffle/SharedObjects/`
+    * Config: `~/.var/app/rs.ruffle.Ruffle/config/ruffle/`
+    * Logs: `~/.var/app/rs.ruffle.Ruffle/cache/ruffle/log/`
+* Linux, non-Flatpak
+    * Save files: `~/.local/share/ruffle/SharedObjects/`
+    * Config: `~/.config/ruffle/`
+    * Logs: `~/.cache/ruffle/log/`
+* macOS
+    * Save files: `/Users/<username>/Library/Application Support/ruffle/SharedObjects/`
+    * Config: `/Users/<username>/Library/Application Support/ruffle/`
+    * Logs: `/Users/<username>/Library/Application Support/ruffle/log/`
+* Windows
+    * Save files: `C:\Users\<username>\AppData\Local\Ruffle\SharedObjects\`
+    * Config: `C:\Users\<username>\AppData\Local\ruffle\`
+    * Logs: `C:\Users\<username>\AppData\Local\Ruffle\logs\`
+
 # Browser Extension
 
 The browser extension works in Chrome, Firefox, and Safari 16.4+. Install the extension by following the instructions below.
