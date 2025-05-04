@@ -54,14 +54,21 @@ install ruffle /usr/local/bin
 
 ## Linux
 
+It's very likely Ruffle is available in your app manager — just install it from there. If it's not, see the options below.
+
+### Flatpak (recommended)
+
+The easiest and safest way of obtaining Ruffle on Linux is through Flatpak (https://flathub.org/apps/rs.ruffle.Ruffle). Just follow the instructions of how to set up Flatpak and Flathub (if it's not yet installed), and then install Ruffle from the marketplace by either downloading the `.flatpakref` file and opening it, or invoking the command `flatpak install flathub rs.ruffle.Ruffle`.
+
 ### Direct Download
 
 On the [Releases page](https://github.com/ruffle-rs/ruffle/releases/), click the link labeled `linux`. After the file has downloaded, extract it and run the `ruffle` executable. Use the file chooser that pops up to pick an SWF file on your computer.
 
-### Command Line
+#### Command Line
 
 If you prefer the command line, you can install Ruffle using the commands below:
-```bash
+
+```
 wget "https://github.com/ruffle-rs/ruffle/releases/download/nightly-$(date -u +%Y-%m-%d)/ruffle-nightly-$(date -u +%Y_%m_%d)-linux-x86_64.tar.gz"
 tar -xzvf "$(basename "$_")"
 sudo install ruffle /usr/local/bin
@@ -73,7 +80,9 @@ After you have extracted the appropriate file for your platform, navigate to the
 
 If you're on Windows, type `ruffle filename.swf` to run an SWF, or type `ruffle --help` to see the rest of the command-line options.
 
-If you're on Linux, type `./ruffle filename.swf` to run an SWF, or type `./ruffle --help` to see the rest of the command-line options.
+If you're on Linux (Flatpak), type `flatpak run rs.ruffle.Ruffle filename.swf` to run an SWF, or type `flatpak run rs.ruffle.Ruffle --help` to see the rest of the command-line options.
+
+If you're on Linux (non-Flatpak), type `./ruffle filename.swf` to run an SWF, or type `./ruffle --help` to see the rest of the command-line options.
 
 If you're on Mac, type `./Ruffle.app/Contents/MacOS/ruffle filename.swf` to run an SWF, or type `./Ruffle.app/Contents/MacOS/ruffle --help` to see the rest of the command-line options.
 
