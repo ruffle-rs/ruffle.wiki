@@ -372,7 +372,7 @@ Configuration settings given to a specific embed (either via the Ruffle JavaScri
 
 `polyfills` A boolean, indicating whether Ruffle should detect Flash `object` and `embed` tags and replace them with compatible Ruffle elements. If you use the Ruffle JavaScript API, then you probably won't need this.
 
-`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust. Note that [Flash's options are more granular](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html); Ruffle's `true` and `false` values correspond to Flash's "always" and "never" values, respectively.  
+`allowScriptAccess` A boolean, default false, indicating whether the movie is allowed to interact with the page through JavaScript, using a flash concept called `ExternalInterface`. This should only be enabled for movies you trust. Note that [Flash's options are more granular](https://web.archive.org/web/20240223031352/https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html); Ruffle's `true` and `false` values correspond to Flash's "always" and "never" values, respectively.  
 The default `allowScriptAccess` value **for polyfill elements** equals its default value in Flash, "sameDomain". This means that it's true if the website embedding the SWF file has the same domain as the SWF file itself and false otherwise.
 
 `autoplay` A string with a default value of "auto", indicating how files should start playing. Possible values are:
@@ -386,7 +386,7 @@ The default `allowScriptAccess` value **for polyfill elements** equals its defau
 
 `backgroundColor` A string that controls the background color of the player. The value must be an HTML color (e.g. "#FFFFFF"), as CSS colors are not allowed (e.g. "white"). If not specified, then the background color of the SWF file is used.
 
-`wmode`: A string, controlling the [window mode](https://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html#main_Using_Window_Mode__wmode__values_) of the player. Values supported by Ruffle are listed below. All other values (including the default value "window") are treated the same as "opaque" by Ruffle.
+`wmode`: A string, controlling the [window mode](https://web.archive.org/web/20241219215832/https://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html#main_Using_Window_Mode__wmode__values_) of the player. Values supported by Ruffle are listed below. All other values (including the default value "window") are treated the same as "opaque" by Ruffle.
 - "opaque": The Flash content is layered together with other HTML elements, and the stage color is opaque. Content can render above or below Ruffle based on CSS rendering order.
 - "transparent": The Flash content is layered together with other HTML elements, and the stage color is transparent. Content beneath Ruffle will be visible through transparent areas.
 
