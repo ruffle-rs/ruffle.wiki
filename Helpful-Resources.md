@@ -34,6 +34,7 @@ Here are miscellaneous links to resources that will be helpful for Ruffle develo
 * [Flasm](http://www.nowrap.de/flasm.html): An old AVM1 (dis)assembler.
 * [Flare](http://www.nowrap.de/flare.html): An old AVM1 decompiler.
 * [RABCDAsm](https://github.com/CyberShadow/RABCDAsm): AVM2 (dis)assembler.
+* [pbasm](https://github.com/ruffle-rs/pbasm): Ruffle's Pixel Bender assembler
 * [OpenFL SWF](https://github.com/openfl/swf): SWF parser written in Haxe.
 * [Haxe support for Pixel Bender bytecode](https://github.com/HaxeFoundation/format/tree/master/format/pbj): The Haxe project's code for parsing Adobe Pixel Bender bytecode.
 * [Pixel Bender Tools for ActionScript](https://github.com/jamesward/pbjas): An ActionScript library for reading/writing Adobe Pixel Bender bytecode. This is based off of the same Haxe code, and contains unit tests that assemble and run a shader: https://jamesward.com/2009/04/29/announcing-pbjas-an-actionscript-3-pixel-bender-shader-library/
