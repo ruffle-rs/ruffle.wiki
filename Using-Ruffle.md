@@ -314,6 +314,9 @@ The example below lists all of the available options with their default values:
 ```javascript
 window.RufflePlayer = window.RufflePlayer || {};
 window.RufflePlayer.config = {
+    // Merge with any existing config, such as the user's extension config. Options you set below will have priority.
+    ...window.RufflePlayer.config,
+
     // Options affecting the whole page
     "publicPath": undefined,
     "polyfills": true,
