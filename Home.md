@@ -12,7 +12,6 @@ Ruffle reads [SWF files](https://en.wikipedia.org/wiki/SWF) and attempts to play
     * Chrome v87 or higher
     * Edge v87 or higher (much slower with the "Enhance your security on the web" setting, [see the FAQ](https://github.com/ruffle-rs/ruffle/wiki/Frequently-Asked-Questions-For-Users#edge-webassembly-error))
     * Firefox v94 or higher
-    * Comet v138 or higher
     * Safari v14.1 or higher on macOS
     * Safari v14.1 or higher on iOS and iPadOS
     * Chrome on Android
