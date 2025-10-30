@@ -126,6 +126,14 @@ When reading an variable-length encoded `s32`, no sign-extension is done. The va
 
 `0b1000_0000 0b1000_0000 0b1000_0000 0b1000_0000 0b0000_1000` is `-2147483648`.
 
+## `callmethod` bytecode op
+
+Including the `callmethod` op in any method bytecode will always throw a VerifyError, despite the specification claiming that it can be used to "invoke object instance methods" and can "optimize method dispatch".
+
+## Exception variable names
+
+The specification claims that exception variable names (the `var_name` field of `exception_info` structures) will be strings, but they are actually Multinames.
+
 # Video
 
 ## FLV type flags are specified backwards
