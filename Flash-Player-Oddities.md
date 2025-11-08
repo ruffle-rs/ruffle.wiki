@@ -23,6 +23,10 @@ This depends on the version of the Flash Player, regardless of SWF version. It s
 
 `trace(o)` will print `null` instead of the expected `undefined`.
 
+## `Trace` (opcode) != `trace` (`_global` function)
+
+The opcode `Trace` will output to flashlog.txt, but `_global.trace` will **not** (instead, only showing up in the debugger console)
+
 # AVM2
 
 ## stage.transform
