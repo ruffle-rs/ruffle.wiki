@@ -19,9 +19,14 @@ https://play.rust-lang.org/?version=stable&mode=debug&edition=2018&gist=95ff82ad
 
 This depends on the version of the Flash Player, regardless of SWF version. It seems to occur Flash Player 7? and higher. Flash Player 6 and below prints `0` for all non-decimal bases. Currently Ruffle returns 0 in this case, but we may want to make this a setting in the future.
 
+<a name="o-is-null"></a>
 ## `o` is `null`
 
-`trace(o)` will print `null` instead of the expected `undefined`.
+`trace(o)` will print `null` instead of the expected `undefined`. It's because `var o` is used in globals for assigning various objects and operating on them. At the very end, there's `o = null;`.
+
+## There is `_global.flash.text.TextRenderer` and `_global.textRenderer`
+
+`_global.textRenderer` exists likely due to a mistake in globals. Instead of `_global.flash.text.TextRenderer` being assigned to `var o` (see <a href="#o-is-null">above</a>), it was assigned to `var textRenderer`. It's also available in SWFs where `_global.flash.text.TextRenderer` isn't.
 
 ## `Trace` (opcode) != `trace` (`_global` function)
 
