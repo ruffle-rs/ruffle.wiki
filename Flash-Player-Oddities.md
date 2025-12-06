@@ -32,6 +32,17 @@ This depends on the version of the Flash Player, regardless of SWF version. It s
 
 The opcode `Trace` will output to flashlog.txt, but `_global.trace` will **not** (instead, only showing up in the debugger console)
 
+## Some built-in operators behave differently on frame 1 than on other frames
+
+For example, the following code prints `false` when placed on frame 1, but hangs the player when placed on frame 2:
+```js
+a = {};
+b = {};
+a.__proto__ = b;
+b.__proto__ = a;
+trace(a instanceof b);
+```
+
 # AVM2
 
 ## stage.transform
