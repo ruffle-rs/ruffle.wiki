@@ -19,9 +19,9 @@ To obtain the SWF file from an online Ruffle emulator, open the context menu on 
 
 [Ruffle now has an official Android app](https://github.com/ruffle-rs/ruffle-android#readme)! Development is still in the early stages though; you will need to manually download and install the APK, and some important quality-of-life features are missing. If you're on iOS or don't want to install an APK, you can still play Flash content using the [Ruffle Web Demo](https://ruffle.rs/demo/), assuming that you have SWF files downloaded to your device. Websites that self-host content using Ruffle work on mobile devices too. For example, the Internet Archive has a constantly growing [collection of Flash files](https://archive.org/details/softwarelibrary_flash) running via Ruffle in your browser - no download required.
 
-Another option for Android users is to [install the Ruffle Firefox extension](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#firefox) or  [install the Ruffle Chrome extension using the Kiwi Browser](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#chrome).
+Another option for Android users is to [install the Ruffle Firefox extension](https://addons.mozilla.org/android/addon/ruffle_rs/).
 
-The virtual keyboard should appear when you click an editable text field, but keyboard controls in games may be unusable without a physical keyboard. You can work around this by opening the touch keyboard from the taskbar on Windows or by using [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) on older versions of Android. You must then enable 'use permanent notification' in its settings. It will then show a persistent notification which you can tap on to invoke the keyboard at any point. But this does not work anymore in Android 12!
+The virtual keyboard should appear when you click an editable text field, but keyboard controls in games may be unusable without a physical keyboard.
 
 ### How can I use Ruffle with local HTML files?
 
