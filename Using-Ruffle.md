@@ -115,7 +115,7 @@ These instructions also apply to Chromium-based browsers such as Edge, Opera and
 
 The easiest way to install Ruffle is to [get it from the Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc).
 
-If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as the [Kiwi Browser](https://kiwibrowser.com/).
+If you have an Android device, you will need to use a Chromium-based browser that supports extensions, such as [Quetta](https://www.quetta.net/features/extensions).
 
 Alternatively, you can manually install the extension by following these instructions:
 
