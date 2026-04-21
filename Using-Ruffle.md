@@ -354,6 +354,7 @@ window.RufflePlayer.config = {
     "playerRuntime": "flashPlayer",
     "allowFullscreen": false,
     "fullScreenAspectRatio": "",
+    "backgroundExecutionMode": "none",
 };
 ```
 
@@ -477,6 +478,10 @@ There are also two separate [CSS variables](https://developer.mozilla.org/en-US/
 `allowFullscreen` A boolean, default false, which allows the Stage's displayState to be changed when true. Corresponds to the embed/object attribute allowFullScreen.
 
 `fullScreenAspectRatio`: A string, default "", with possible values "portrait", "landscape", or "any". If this attribute is specified and the device supports locking the orientation while in full screen mode, Ruffle uses the specified screen orientation when the SWF is viewed in full screen mode, regardless how the device is oriented. If "any" is used, which is not documented as supported for this attribute but is documented for the similar AIR-only method `Stage.setAspectRatio`, the screen orientation is locked to whatever orientation the device was in when full screen mode was first entered. If this attribute is not specified or is unsupported, orientation of content in full screen mode follows the screen orientation used by the browser.
+
+`backgroundExecutionMode`: A string with a default value of "none" indicating the background playback behavior when a tab with Flash content is unfocused. The options are:
+- "none": Disable background execution entirely.
+- "mainThread": Use a Web Worker tick loop when the tab is hidden, keeping the player running. Some browsers may still auto-suspend audio in background tabs, but this should keep server connections alive and will delegate what to do about audio content to the browser itself.
 
 ## Configure CORS Header
 
