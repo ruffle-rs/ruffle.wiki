@@ -347,6 +347,7 @@ window.RufflePlayer.config = {
     "openUrlMode": "allow",
     "allowNetworking": "all",
     "favorFlash": true,
+    "playerVersion": 32,
     "socketProxy": [],
     "fontSources": [],
     "defaultFonts": {},
