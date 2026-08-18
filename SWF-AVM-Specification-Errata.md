@@ -118,6 +118,13 @@ ShadowColor        RGBA
 
 This tag actually supports 15-bit RGB images, despite what the specification says.
 
+## DoAbc
+(SWF19 p.117)
+
+The documented variant of this tag has tag code 82, but there is an undocumented variant of this tag with tag code 72. The undocumented variant holds only ABC data, with no name or flags.
+
+In Ruffle and FFDEC, the documented variant is referred to as "DoAbc2", while the undocumented variant is referred to as "DoAbc".
+
 # AVM2
 
 ## Variable-length encoding and `s32`
