@@ -113,6 +113,11 @@ HighlightColor     RGBA
 ShadowColor        RGBA
 ```
 
+## DefineBitsLossless2
+(SWF19 p.142)
+
+This tag actually supports 15-bit RGB images, despite what the specification says.
+
 # AVM2
 
 ## Variable-length encoding and `s32`
