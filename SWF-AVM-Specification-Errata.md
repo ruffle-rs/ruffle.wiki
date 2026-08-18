@@ -4,8 +4,6 @@ This page lists errata and undocumented information from the official Flash spec
  * Video File Format Specification v10
  * ActionScript 2.0 Language Reference
 
-(TODO: Jot down anything I vaguely remember being incorrect)
-
 # SWF19
 
 ## `DefineFunction2`
