@@ -356,6 +356,7 @@ window.RufflePlayer.config = {
     "allowFullscreen": false,
     "fullScreenAspectRatio": "",
     "backgroundExecutionMode": "none",
+    "bfcacheBehavior": "restore-and-inform",
 };
 ```
 
@@ -483,6 +484,12 @@ There are also two separate [CSS variables](https://developer.mozilla.org/en-US/
 `backgroundExecutionMode`: A string with a default value of "none" indicating the background playback behavior when a tab with Flash content is unfocused. The options are:
 - "none": Disable background execution entirely.
 - "mainThread": Use a Web Worker tick loop when the tab is hidden, keeping the player running. Some browsers may still auto-suspend audio in background tabs, but this should keep server connections alive and will delegate what to do about audio content to the browser itself.
+
+`bfcacheBehavior`: A string with a default value of "restore-and-inform" indicating the preferred behavior when the bfcache takes effect:
+
+- "restore-and-inform": Restore the content from the bfcache and inform the user that it was restored.
+- "restore": Restore the content from the bfcache without a message.
+- "reload": Reload the content so it starts fresh if the bfcache takes effect.
 
 ## Configure CORS Header
 
